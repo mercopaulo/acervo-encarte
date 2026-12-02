@@ -1,0 +1,6 @@
+descricao: Batata palha Yoki tradicional leve 105g pague 90g
+marca: Yoki
+conteudo: 105 g
+origem: cosmos
+autorizacao: 
+enviado_por: Bluesoft
