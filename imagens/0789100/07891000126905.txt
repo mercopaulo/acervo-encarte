@@ -1,0 +1,6 @@
+descricao: Creme de leite Nestlé 200g
+marca: Nestlé
+conteudo: 200 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Bluesoft
