@@ -53,6 +53,7 @@ mortadela-tradicao-pif-paf,frios,Mortadela Tradição Pif Paf,MORTADELA PIF PAF 
 presunto-pif-paf-retangular,frios,Presunto Pif Paf retangular,Presunto Pif Paf; PRESUNTO PIF PAF RETANG.KG,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,granel/frios/presunto-pif-paf-retangular.webp
 salsicha-hot-dog-pif-paf,frios,Salsicha hot dog Pif Paf,SALSICHA HOT DOG PIF PAF KG L,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,granel/frios/salsicha-hot-dog-pif-paf.webp
 abacaxi,hortifruti,Abacaxi,Abacaxi graúdo; Abacaxi pérola,a confirmar,,Mercopaulo,granel/hortifruti/abacaxi.webp
+abobora-italiana,hortifruti,Abóbora italiana,Abobrinha italiana; Abobrinha; Abóbora italiana kg,ia,,Comercial Oliveira,granel/hortifruti/abobora-italiana.webp
 alho-roxo-graudo,hortifruti,Alho roxo graúdo,Alho roxo nº 7; Alho roxo n°7 graudo cada 100g,ia,,Comercial Oliveira,granel/hortifruti/alho-roxo-graudo.webp
 alho-roxo-no-4,hortifruti,Alho roxo nº 4,Alho roxo nº4 cada 100g,ia,,Comercial Oliveira,granel/hortifruti/alho-roxo-no-4.webp
 banana-caturra,hortifruti,Banana caturra,Banana catura; Banana nanica; Banana catura kg,ia,,Comercial Oliveira,granel/hortifruti/banana-caturra.webp
@@ -61,6 +62,8 @@ batata-doce-branca,hortifruti,Batata doce branca,Batata doce branca kg,ia,,Comer
 batata-doce-roxa,hortifruti,Batata doce roxa,Batata doce roxa kg,ia,,Comercial Oliveira,granel/hortifruti/batata-doce-roxa.webp
 batata-inglesa,hortifruti,Batata inglesa,Batata inglesa kg,ia,,Comercial Oliveira,granel/hortifruti/batata-inglesa.webp
 batata-lavada,hortifruti,Batata lavada,Batata inglesa lavada; Batata kg,a confirmar,,Mercopaulo,granel/hortifruti/batata-lavada.webp
+berinjela,hortifruti,Berinjela,Berinjela kg,ia,,Comercial Oliveira,granel/hortifruti/berinjela.webp
+beterraba,hortifruti,Beterraba,Beterraba kg,ia,,Comercial Oliveira,granel/hortifruti/beterraba.webp
 cebola-branca-media,hortifruti,Cebola branca média,Cebola branca; Cebola branca media kg,ia,,Comercial Oliveira,granel/hortifruti/cebola-branca-media.webp
 cebola-cocao,hortifruti,Cebola cocão,Cebola cocão kg,ia,,Comercial Oliveira,granel/hortifruti/cebola-cocao.webp
 cebola-roxa,hortifruti,Cebola roxa,Cebola roxa kg,ia,,Comercial Oliveira,granel/hortifruti/cebola-roxa.webp
@@ -81,6 +84,8 @@ maracuja,hortifruti,Maracujá,Maracujá azedo; Maracujá kg,ia,,Mercopaulo,grane
 melancia,hortifruti,Melancia,Melancia kg; Melancia inteira,a confirmar,,Mercopaulo,granel/hortifruti/melancia.webp
 melao-amarelo,hortifruti,Melão amarelo,Melão amarelo peça kg,ia,,Comercial Oliveira,granel/hortifruti/melao-amarelo.webp
 moranga-japonesa,hortifruti,Moranga japonesa,Abóbora japonesa; Abóbora cabotiá; Moranga cabotiá,a confirmar,,Mercopaulo,granel/hortifruti/moranga-japonesa.webp
+pepino-caipira,hortifruti,Pepino caipira,Pepino caipira kg,ia,,Comercial Oliveira,granel/hortifruti/pepino-caipira.webp
+pessego,hortifruti,Pêssego,Pessego kg,ia,,Comercial Oliveira,granel/hortifruti/pessego.webp
 pimentao-verde,hortifruti,Pimentão verde,Pimentão verde kg,ia,,Comercial Oliveira,granel/hortifruti/pimentao-verde.webp
 quiabo-bandeja,hortifruti,quiabo bandeja,,a confirmar,,Diego,granel/hortifruti/quiabo-bandeja.webp
 repolho-roxo,hortifruti,Repolho roxo,Repolho roxo kg,ia,,Comercial Oliveira,granel/hortifruti/repolho-roxo.webp
@@ -92,3 +97,4 @@ uva-rosada,hortifruti,Uva rosada,Uva rosada bandeja; Uva rosada kg,a confirmar,,
 uva-rubi-nubia,hortifruti,Uva rubi núbia,Uva rubi nubia bd,ia,,Comercial Oliveira,granel/hortifruti/uva-rubi-nubia.webp
 uva-thompson,hortifruti,Uva Thompson,Uva Thompson bandeja; Uva verde sem semente,ia,,Mercopaulo,granel/hortifruti/uva-thompson.webp
 ovo-branco-cartela-20-unidades,outros,Ovo branco cartela 20 unidades,Ovo branco extra cartela 20 unidades; Ovos brancos cartela 20,a confirmar,,Mercopaulo,granel/outros/ovo-branco-cartela-20-unidades.webp
+ovo-branco-cartela-30-unidades,outros,Ovo branco cartela 30 unidades,Ovos brancos cartela 30; Ovos brancos enc c/30,ia,,Comercial Oliveira,granel/outros/ovo-branco-cartela-30-unidades.webp
