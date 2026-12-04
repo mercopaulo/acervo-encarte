@@ -1,0 +1,4 @@
+nome: Ameixa
+apelidos: Ameixa cada 100g
+origem: ia
+enviado_por: Comercial Oliveira

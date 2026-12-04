@@ -1,0 +1,4 @@
+nome: Batata fritura
+apelidos: Batata para fritura; Batata para fritar; Batata fritura kg
+origem: ia
+enviado_por: Comercial Oliveira

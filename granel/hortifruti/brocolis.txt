@@ -1,0 +1,4 @@
+nome: Brócolis
+apelidos: Brocolis und
+origem: ia
+enviado_por: Comercial Oliveira
