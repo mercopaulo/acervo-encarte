@@ -1,0 +1,4 @@
+nome: Pimentão misto bandeja
+apelidos: 
+origem: ia
+enviado_por: Comercial Oliveira
