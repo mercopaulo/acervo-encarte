@@ -1,0 +1,4 @@
+nome: Kiwi
+apelidos: Kiwi cada 100g
+origem: ia
+enviado_por: Comercial Oliveira
