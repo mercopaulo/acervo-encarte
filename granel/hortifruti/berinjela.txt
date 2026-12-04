@@ -1,0 +1,4 @@
+nome: Berinjela
+apelidos: Berinjela kg
+origem: ia
+enviado_por: Comercial Oliveira
