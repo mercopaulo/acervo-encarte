@@ -1,0 +1,4 @@
+nome: Maçã verde
+apelidos: Maçã verde cada 100g
+origem: ia
+enviado_por: Comercial Oliveira

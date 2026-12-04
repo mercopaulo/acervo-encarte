@@ -1,0 +1,4 @@
+nome: Pimentão verde
+apelidos: Pimentão verde kg
+origem: ia
+enviado_por: Comercial Oliveira

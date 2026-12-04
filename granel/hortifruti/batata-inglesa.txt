@@ -1,0 +1,4 @@
+nome: Batata inglesa
+apelidos: Batata inglesa kg
+origem: ia
+enviado_por: Comercial Oliveira
