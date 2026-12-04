@@ -1,0 +1,4 @@
+nome: Maçã argentina
+apelidos: Maçã argentina cada 100g
+origem: ia
+enviado_por: Comercial Oliveira

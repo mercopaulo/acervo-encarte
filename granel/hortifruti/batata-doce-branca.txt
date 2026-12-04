@@ -1,0 +1,4 @@
+nome: Batata doce branca
+apelidos: Batata doce branca kg
+origem: ia
+enviado_por: Comercial Oliveira

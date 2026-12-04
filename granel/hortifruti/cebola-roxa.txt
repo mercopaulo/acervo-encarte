@@ -1,0 +1,4 @@
+nome: Cebola roxa
+apelidos: Cebola roxa kg
+origem: ia
+enviado_por: Comercial Oliveira

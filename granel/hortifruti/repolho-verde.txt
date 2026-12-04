@@ -1,0 +1,4 @@
+nome: Repolho verde
+apelidos: Repolho; Repolho verde kg
+origem: ia
+enviado_por: Comercial Oliveira
