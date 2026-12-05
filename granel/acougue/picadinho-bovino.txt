@@ -1,0 +1,4 @@
+nome: Picadinho bovino
+apelidos: Carne bovina picadinho kg
+origem: ia
+enviado_por: Comercial Oliveira
