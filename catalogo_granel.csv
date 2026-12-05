@@ -1,4 +1,5 @@
 id,categoria,nome,apelidos,origem,autorizacao,enviado_por,imagem
+acem-com-osso,acougue,Acém com osso,Carne bovina acem com osso kg,ia,,Comercial Oliveira,granel/acougue/acem-com-osso.webp
 acem-paleta-ou-peito-reserva,acougue,"Acém, paleta ou peito reserva","Acém, paleta ou peito reserva peça/pedaço; Acém; Paleta bovina; Peito reserva",ia,,Mercopaulo,granel/acougue/acem-paleta-ou-peito-reserva.webp
 alcatra-suina-temperada-apreciatta-saudali,acougue,Alcatra suína temperada Apreciatta Saudali,Alcatra Temperada Resfriada Saudali Kg,a confirmar,,site Saudali (ampliada por IA),granel/acougue/alcatra-suina-temperada-apreciatta-saudali.webp
 bacon-de-paleta-ciacarne,acougue,Bacon de paleta Ciacarne,Paleta Defumada Cia Carne Kg; Paleta defumada Ciacarne,a confirmar,,site Ciacarne,granel/acougue/bacon-de-paleta-ciacarne.webp
@@ -11,6 +12,7 @@ costela-bovina-resfriada,acougue,Costela bovina resfriada,Costela bovina; Costel
 costela-do-chef-pif-paf,acougue,Costela do Chef Pif Paf,Costela suína Pif Paf; CARNE SUINA-COSTELA PIF PAF TP KG,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,granel/acougue/costela-do-chef-pif-paf.webp
 costela-suina-resfriada,acougue,Costela suína resfriada,Costela suína; Costela de porco,ia,,Mercopaulo,granel/acougue/costela-suina-resfriada.webp
 costelinha-suina-defumada-apreciatta-saudali,acougue,Costelinha suína defumada Apreciatta Saudali,Costela Defumada Saudali Kg,a confirmar,,site Saudali (ampliada por IA),granel/acougue/costelinha-suina-defumada-apreciatta-saudali.webp
+coxao-duro,acougue,Coxão duro,Carne bovina coxao duro kg,ia,,Comercial Oliveira,granel/acougue/coxao-duro.webp
 coxao-mole-resfriado,acougue,Coxão mole resfriado,Coxão mole; Coxão mole reserva peça/pedaço; Chã de dentro,a confirmar,,Mercopaulo,granel/acougue/coxao-mole-resfriado.webp
 figado-bovino,acougue,Fígado bovino,Figado de Boi Kg; Fígado de boi,a confirmar,,site Tenda Atacado,granel/acougue/figado-bovino.webp
 fraldinha-friboi,acougue,Fraldinha Friboi,Fraldinha resfriada Friboi; Fralda Friboi,a confirmar,,Mercopaulo,granel/acougue/fraldinha-friboi.webp
@@ -23,6 +25,7 @@ linguica-de-costela-carapreta,acougue,Linguiça de costela Carapreta,Linguica de
 linguica-suina-com-provolone-frinni,acougue,Linguiça suína com provolone Frinni,Linguiça Mineirinha C/mussarela Kg da Casa; Linguiça com queijo,a confirmar,,site Super Pague Menos,granel/acougue/linguica-suina-com-provolone-frinni.webp
 linguica-suina-fina-crua,acougue,Linguiça suína fina crua,Linguica Mineirinha Kg; Linguiça mineirinha; Linguiça fina,a confirmar,,site Super Pague Menos,granel/acougue/linguica-suina-fina-crua.webp
 linguica-toscana-ciacarne,acougue,Linguiça toscana Ciacarne,Linguiça toscana Ciacarne kg,a confirmar,,Mercopaulo,granel/acougue/linguica-toscana-ciacarne.webp
+linguica-toscana-dimelhor,acougue,Linguiça toscana Dimelhor,Linguica toscana dimelhor kg,ia,,Comercial Oliveira,granel/acougue/linguica-toscana-dimelhor.webp
 lombo-suino-resfriado,acougue,Lombo suíno resfriado,Lombo suíno; Lombo de porco,ia,,Mercopaulo,granel/acougue/lombo-suino-resfriado.webp
 maca-de-peito-bovina,acougue,Maçã de peito bovina,Maca de Peito Bovino Kg; Maca de Peito Bovino Kg Peca Pedaco; Maçã de peito,a confirmar,,site Tenda Atacado,granel/acougue/maca-de-peito-bovina.webp
 maminha-da-alcatra-bovina,acougue,Maminha da alcatra bovina,Maminha da Alcatra Bovino Friboi Kg; Maminha,a confirmar,,site Tenda Atacado,granel/acougue/maminha-da-alcatra-bovina.webp
@@ -30,6 +33,7 @@ miolo-da-alcatra-bovino,acougue,Miolo da alcatra bovino,Miolo do Alcatra Kg; Mio
 musculo-bovino,acougue,Músculo bovino,Músculo bovino peça/pedaço; Músculo,ia,,Mercopaulo,granel/acougue/musculo-bovino.webp
 patinho-bovino-resfriado,acougue,Patinho bovino resfriado,Patinho bovino; Patinho,a confirmar,,Mercopaulo,granel/acougue/patinho-bovino-resfriado.webp
 pernil-suino-resfriado,acougue,Pernil suíno resfriado,Pernil suíno; Pernil suíno peça/pedaço; Pernil de porco,a confirmar,,Mercopaulo,granel/acougue/pernil-suino-resfriado.webp
+picadinho-bovino,acougue,Picadinho bovino,Carne bovina picadinho kg,ia,,Comercial Oliveira,granel/acougue/picadinho-bovino.webp
 picanha-friboi,acougue,Picanha Friboi,Picanha resfriada Friboi,a confirmar,,Mercopaulo,granel/acougue/picanha-friboi.webp
 picanha-suina-defumada-apreciatta-saudali,acougue,Picanha suína defumada Apreciatta Saudali,Picanha Defumada Saudali Kg,a confirmar,,site Saudali (ampliada por IA),granel/acougue/picanha-suina-defumada-apreciatta-saudali.webp
 picanha-suina-temperada-apreciatta-saudali,acougue,Picanha suína temperada Apreciatta Saudali,Picanha Suina Temperada Saudali Kg,a confirmar,,site Saudali (ampliada por IA),granel/acougue/picanha-suina-temperada-apreciatta-saudali.webp
@@ -52,6 +56,7 @@ mortadela-de-frango-pif-paf,frios,Mortadela de frango Pif Paf,MORTADELA PIF PAF 
 mortadela-tradicao-pif-paf,frios,Mortadela Tradição Pif Paf,MORTADELA PIF PAF TRADICAO KG,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,granel/frios/mortadela-tradicao-pif-paf.webp
 presunto-pif-paf-retangular,frios,Presunto Pif Paf retangular,Presunto Pif Paf; PRESUNTO PIF PAF RETANG.KG,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,granel/frios/presunto-pif-paf-retangular.webp
 salsicha-hot-dog-pif-paf,frios,Salsicha hot dog Pif Paf,SALSICHA HOT DOG PIF PAF KG L,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,granel/frios/salsicha-hot-dog-pif-paf.webp
+abacate,hortifruti,Abacate,Abacate kg,ia,,Comercial Oliveira,granel/hortifruti/abacate.webp
 abacaxi,hortifruti,Abacaxi,Abacaxi graúdo; Abacaxi pérola,a confirmar,,Mercopaulo,granel/hortifruti/abacaxi.webp
 abobora-italiana,hortifruti,Abóbora italiana,Abobrinha italiana; Abobrinha; Abóbora italiana kg,ia,,Comercial Oliveira,granel/hortifruti/abobora-italiana.webp
 alho-roxo-graudo,hortifruti,Alho roxo graúdo,Alho roxo nº 7; Alho roxo n°7 graudo cada 100g,ia,,Comercial Oliveira,granel/hortifruti/alho-roxo-graudo.webp
@@ -101,6 +106,7 @@ pessego,hortifruti,Pêssego,Pessego kg,ia,,Comercial Oliveira,granel/hortifruti/
 pimenta-dedo-de-moca,hortifruti,Pimenta dedo de moça,Pimenta dedo de moça und,ia,,Comercial Oliveira,granel/hortifruti/pimenta-dedo-de-moca.webp
 pimentao-misto-bandeja,hortifruti,Pimentão misto bandeja,,ia,,Comercial Oliveira,granel/hortifruti/pimentao-misto-bandeja.webp
 pimentao-verde,hortifruti,Pimentão verde,Pimentão verde kg,ia,,Comercial Oliveira,granel/hortifruti/pimentao-verde.webp
+pitaia,hortifruti,Pitaia,Pitaya; Pitaia kg,ia,,Comercial Oliveira,granel/hortifruti/pitaia.webp
 quiabo-bandeja,hortifruti,quiabo bandeja,,a confirmar,,Diego,granel/hortifruti/quiabo-bandeja.webp
 repolho-roxo,hortifruti,Repolho roxo,Repolho roxo kg,ia,,Comercial Oliveira,granel/hortifruti/repolho-roxo.webp
 repolho-verde,hortifruti,Repolho verde,Repolho; Repolho verde kg,ia,,Comercial Oliveira,granel/hortifruti/repolho-verde.webp
