@@ -1,0 +1,4 @@
+nome: Língua bovina
+apelidos: Carne bovina lingua kg
+origem: ia
+enviado_por: Comercial Oliveira

@@ -1,0 +1,4 @@
+nome: Dobradinha bovina
+apelidos: Carne bovina dobradinha kg
+origem: ia
+enviado_por: Comercial Oliveira

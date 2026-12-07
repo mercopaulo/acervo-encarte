@@ -1,0 +1,4 @@
+nome: Rabada bovina
+apelidos: Carne bovina rabada kg
+origem: ia
+enviado_por: Comercial Oliveira

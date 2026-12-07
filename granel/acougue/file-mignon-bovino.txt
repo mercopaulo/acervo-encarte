@@ -1,0 +1,4 @@
+nome: Filé mignon bovino
+apelidos: Carne bovina file mignon kg
+origem: ia
+enviado_por: Comercial Oliveira

@@ -1,0 +1,4 @@
+nome: Alcatra bovina
+apelidos: Carne bovina alcatra kg
+origem: ia
+enviado_por: Comercial Oliveira
