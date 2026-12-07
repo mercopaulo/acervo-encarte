@@ -1,6 +1,7 @@
 id,categoria,nome,apelidos,origem,autorizacao,enviado_por,imagem
 acem-com-osso,acougue,Acém com osso,Carne bovina acem com osso kg,ia,,Comercial Oliveira,granel/acougue/acem-com-osso.webp
 acem-paleta-ou-peito-reserva,acougue,"Acém, paleta ou peito reserva","Acém, paleta ou peito reserva peça/pedaço; Acém; Paleta bovina; Peito reserva",ia,,Mercopaulo,granel/acougue/acem-paleta-ou-peito-reserva.webp
+alcatra-bovina,acougue,Alcatra bovina,Carne bovina alcatra kg,ia,,Comercial Oliveira,granel/acougue/alcatra-bovina.webp
 alcatra-suina-temperada-apreciatta-saudali,acougue,Alcatra suína temperada Apreciatta Saudali,Alcatra Temperada Resfriada Saudali Kg,a confirmar,,site Saudali (ampliada por IA),granel/acougue/alcatra-suina-temperada-apreciatta-saudali.webp
 bacon-de-paleta-ciacarne,acougue,Bacon de paleta Ciacarne,Paleta Defumada Cia Carne Kg; Paleta defumada Ciacarne,a confirmar,,site Ciacarne,granel/acougue/bacon-de-paleta-ciacarne.webp
 bacon-de-pernil-ciacarne,acougue,Bacon de pernil Ciacarne,Bacon de Pernil Kg,a confirmar,,site Ciacarne,granel/acougue/bacon-de-pernil-ciacarne.webp
@@ -8,17 +9,22 @@ barriga-suina-temperada-apreciatta-saudali,acougue,Barriga suína temperada Apre
 barriga-suina-temperada,acougue,Barriga suína temperada,Barriga Temperada Sabor Mineiro Kg,a confirmar,,site Carrefour,granel/acougue/barriga-suina-temperada.webp
 bife-ancho-maturatta-friboi,acougue,Bife ancho Maturatta Friboi,Bife ancho resfriado Maturatta; Entrecôte Maturatta,a confirmar,,Mercopaulo,granel/acougue/bife-ancho-maturatta-friboi.webp
 contra-file-resfriado,acougue,Contra filé resfriado,Contra filé; Contra filé peça/pedaço; Contra filé do Cheff,a confirmar,,Mercopaulo,granel/acougue/contra-file-resfriado.webp
+coracao-bovino,acougue,Coração bovino,Carne bovina coracao kg,ia,,Comercial Oliveira,granel/acougue/coracao-bovino.webp
 costela-bovina-resfriada,acougue,Costela bovina resfriada,Costela bovina; Costela de boi,ia,,Mercopaulo,granel/acougue/costela-bovina-resfriada.webp
 costela-do-chef-pif-paf,acougue,Costela do Chef Pif Paf,Costela suína Pif Paf; CARNE SUINA-COSTELA PIF PAF TP KG,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,granel/acougue/costela-do-chef-pif-paf.webp
 costela-suina-resfriada,acougue,Costela suína resfriada,Costela suína; Costela de porco,ia,,Mercopaulo,granel/acougue/costela-suina-resfriada.webp
 costelinha-suina-defumada-apreciatta-saudali,acougue,Costelinha suína defumada Apreciatta Saudali,Costela Defumada Saudali Kg,a confirmar,,site Saudali (ampliada por IA),granel/acougue/costelinha-suina-defumada-apreciatta-saudali.webp
 coxao-duro,acougue,Coxão duro,Carne bovina coxao duro kg,ia,,Comercial Oliveira,granel/acougue/coxao-duro.webp
 coxao-mole-resfriado,acougue,Coxão mole resfriado,Coxão mole; Coxão mole reserva peça/pedaço; Chã de dentro,a confirmar,,Mercopaulo,granel/acougue/coxao-mole-resfriado.webp
+dobradinha-bovina,acougue,Dobradinha bovina,Carne bovina dobradinha kg,ia,,Comercial Oliveira,granel/acougue/dobradinha-bovina.webp
 figado-bovino,acougue,Fígado bovino,Figado de Boi Kg; Fígado de boi,a confirmar,,site Tenda Atacado,granel/acougue/figado-bovino.webp
+file-mignon-bovino,acougue,Filé mignon bovino,Carne bovina file mignon kg,ia,,Comercial Oliveira,granel/acougue/file-mignon-bovino.webp
+fraldinha-bovina,acougue,Fraldinha bovina,Carne bovina fraldinha kg,ia,,Comercial Oliveira,granel/acougue/fraldinha-bovina.webp
 fraldinha-friboi,acougue,Fraldinha Friboi,Fraldinha resfriada Friboi; Fralda Friboi,a confirmar,,Mercopaulo,granel/acougue/fraldinha-friboi.webp
 fraldinha-suina-temperada-apreciatta-saudali,acougue,Fraldinha suína temperada Apreciatta Saudali,Fraldinha Saudali Temperada Kg Apreciatta,a confirmar,,site Saudali (ampliada por IA),granel/acougue/fraldinha-suina-temperada-apreciatta-saudali.webp
 hamburguer-bovino-cru-na-tabua,acougue,Hambúrguer bovino cru na tábua,Hambúrguer bovino cru,a confirmar,,site Super Pague Menos,granel/acougue/hamburguer-bovino-cru-na-tabua.webp
 hamburguer-de-carne-bovina-carapreta,acougue,Hambúrguer de carne bovina Carapreta,Hamburguer Artesanal Kg da Casa; Hambúrguer bovino,a confirmar,,site Supernosso,granel/acougue/hamburguer-de-carne-bovina-carapreta.webp
+lingua-bovina,acougue,Língua bovina,Carne bovina lingua kg,ia,,Comercial Oliveira,granel/acougue/lingua-bovina.webp
 linguica-calabresa-fina-pif-paf,acougue,Linguiça calabresa fina Pif Paf,LING.PIF PAF TP.CALABRESA FINA KG,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,granel/acougue/linguica-calabresa-fina-pif-paf.webp
 linguica-calabresa-saudali-cozida-e-defumada,acougue,Linguiça calabresa Saudali cozida e defumada,Linguica Calabresa Saudali Cozida e Defumada Kg; Linguiça Calabresa Saudali 3 Gomos 500g,a confirmar,,site Saudali,granel/acougue/linguica-calabresa-saudali-cozida-e-defumada.webp
 linguica-de-costela-carapreta,acougue,Linguiça de costela Carapreta,Linguica de Costela da Casa Kg; Linguiça de costela,a confirmar,,site Supernosso,granel/acougue/linguica-de-costela-carapreta.webp
@@ -29,15 +35,20 @@ linguica-toscana-dimelhor,acougue,Linguiça toscana Dimelhor,Linguica toscana di
 lombo-suino-resfriado,acougue,Lombo suíno resfriado,Lombo suíno; Lombo de porco,ia,,Mercopaulo,granel/acougue/lombo-suino-resfriado.webp
 maca-de-peito-bovina,acougue,Maçã de peito bovina,Maca de Peito Bovino Kg; Maca de Peito Bovino Kg Peca Pedaco; Maçã de peito,a confirmar,,site Tenda Atacado,granel/acougue/maca-de-peito-bovina.webp
 maminha-da-alcatra-bovina,acougue,Maminha da alcatra bovina,Maminha da Alcatra Bovino Friboi Kg; Maminha,a confirmar,,site Tenda Atacado,granel/acougue/maminha-da-alcatra-bovina.webp
+meia-suanzinha-suina,acougue,Meia suanzinha suína,Carne suina meia suanzinha kg,ia,,Comercial Oliveira,granel/acougue/meia-suanzinha-suina.webp
 miolo-da-alcatra-bovino,acougue,Miolo da alcatra bovino,Miolo do Alcatra Kg; Miolo da alcatra,a confirmar,,site Tenda Atacado,granel/acougue/miolo-da-alcatra-bovino.webp
 musculo-bovino,acougue,Músculo bovino,Músculo bovino peça/pedaço; Músculo,ia,,Mercopaulo,granel/acougue/musculo-bovino.webp
+orelha-suina,acougue,Orelha suína,Carne suina orelha kg,ia,,Comercial Oliveira,granel/acougue/orelha-suina.webp
 patinho-bovino-resfriado,acougue,Patinho bovino resfriado,Patinho bovino; Patinho,a confirmar,,Mercopaulo,granel/acougue/patinho-bovino-resfriado.webp
 pernil-suino-resfriado,acougue,Pernil suíno resfriado,Pernil suíno; Pernil suíno peça/pedaço; Pernil de porco,a confirmar,,Mercopaulo,granel/acougue/pernil-suino-resfriado.webp
+pezinho-suino,acougue,Pezinho suíno,Carne suina pezinho kg,ia,,Comercial Oliveira,granel/acougue/pezinho-suino.webp
 picadinho-bovino,acougue,Picadinho bovino,Carne bovina picadinho kg,ia,,Comercial Oliveira,granel/acougue/picadinho-bovino.webp
+picanha-bovina,acougue,Picanha bovina,Carne bovina picanha kg,ia,,Comercial Oliveira,granel/acougue/picanha-bovina.webp
 picanha-friboi,acougue,Picanha Friboi,Picanha resfriada Friboi,a confirmar,,Mercopaulo,granel/acougue/picanha-friboi.webp
 picanha-suina-defumada-apreciatta-saudali,acougue,Picanha suína defumada Apreciatta Saudali,Picanha Defumada Saudali Kg,a confirmar,,site Saudali (ampliada por IA),granel/acougue/picanha-suina-defumada-apreciatta-saudali.webp
 picanha-suina-temperada-apreciatta-saudali,acougue,Picanha suína temperada Apreciatta Saudali,Picanha Suina Temperada Saudali Kg,a confirmar,,site Saudali (ampliada por IA),granel/acougue/picanha-suina-temperada-apreciatta-saudali.webp
 picanha-suina-temperada,acougue,Picanha suína temperada,Picanha Suina Temperada Sabor Mineiro Kg,a confirmar,,site Carrefour,granel/acougue/picanha-suina-temperada.webp
+rabada-bovina,acougue,Rabada bovina,Carne bovina rabada kg,ia,,Comercial Oliveira,granel/acougue/rabada-bovina.webp
 sobrepaleta-suina-resfriada,acougue,Sobrepaleta suína resfriada,Sobrepaleta Suina Kg; Sobrepaleta suína,a confirmar,,site Supernosso,granel/acougue/sobrepaleta-suina-resfriada.webp
 sobrepaleta-suina-temperada-apreciatta-saudali,acougue,Sobrepaleta suína temperada Apreciatta Saudali,Sobrepaleta Apreciatta Temperada Saudali Kg,a confirmar,,site Saudali (ampliada por IA),granel/acougue/sobrepaleta-suina-temperada-apreciatta-saudali.webp
 sua-suina-resfriada,acougue,Suã suína resfriada,Suan Suina; Suã suína; Espinhaço suíno,a confirmar,,site Super Pague Menos,granel/acougue/sua-suina-resfriada.webp
@@ -50,6 +61,7 @@ file-de-frango-empanado-a-milanesa-seara,aves,Filé de frango empanado à milane
 file-de-frango-empanado-cru-na-tabua,aves,Filé de frango empanado cru na tábua,Filé de frango empanado cru,a confirmar,,site Super Pague Menos,granel/aves/file-de-frango-empanado-cru-na-tabua.webp
 file-de-peito-resfriado,aves,Filé de peito resfriado,Filé de peito; Filé de frango; Peito de frango sem osso,ia,,Mercopaulo,granel/aves/file-de-peito-resfriado.webp
 frango-a-passarinho,aves,Frango à passarinho,Frango a Passarinho Kg,a confirmar,,site Tenda Atacado,granel/aves/frango-a-passarinho.webp
+peito-de-frango-congelado,aves,Peito de frango congelado,Peito frango congelado kg,ia,,Comercial Oliveira,granel/aves/peito-de-frango-congelado.webp
 apresuntado-pif-paf-retangular,frios,Apresuntado Pif Paf retangular,Apresuntado Pif Paf; APRESUNTADO PIF PAF RETANGULAR KG,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,granel/frios/apresuntado-pif-paf-retangular.webp
 mortadela-bonella-defumada-pif-paf,frios,Mortadela Bonella defumada Pif Paf,Mortadela Bonella; MORTADELA PIF PAF BONELLA DEF.KG,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,granel/frios/mortadela-bonella-defumada-pif-paf.webp
 mortadela-de-frango-pif-paf,frios,Mortadela de frango Pif Paf,MORTADELA PIF PAF FRANGO KG,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,granel/frios/mortadela-de-frango-pif-paf.webp
