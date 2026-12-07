@@ -1,0 +1,4 @@
+nome: Peito de frango congelado
+apelidos: Peito frango congelado kg
+origem: ia
+enviado_por: Comercial Oliveira

@@ -1,0 +1,4 @@
+nome: Picanha bovina
+apelidos: Carne bovina picanha kg
+origem: ia
+enviado_por: Comercial Oliveira

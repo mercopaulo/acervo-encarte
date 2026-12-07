@@ -1,0 +1,4 @@
+nome: Pezinho suíno
+apelidos: Carne suina pezinho kg
+origem: ia
+enviado_por: Comercial Oliveira
