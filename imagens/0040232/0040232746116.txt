@@ -1,0 +1,6 @@
+descricao: Arroz branco tipo 1 Recanto 5kg
+marca: Recanto
+conteudo: 5 kg
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira
