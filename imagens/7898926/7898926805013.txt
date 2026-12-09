@@ -1,0 +1,6 @@
+descricao: Açúcar cristal Euroçúcar 5kg
+marca: Euroçúcar
+conteudo: 5 kg
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira
