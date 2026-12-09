@@ -1,0 +1,6 @@
+descricao: Cerveja Petra Puro Malte lata 473ml
+marca: Petra
+conteudo: 473 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Bluesoft
