@@ -1,0 +1,6 @@
+descricao: Cerveja Brahma Chopp pack 12 latas 473ml
+marca: Brahma
+conteudo: 12 x 473ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira
