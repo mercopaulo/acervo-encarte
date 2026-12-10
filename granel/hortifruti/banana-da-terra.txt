@@ -1,0 +1,4 @@
+nome: Banana da terra
+apelidos: Banana terra; Banana terra (fritura) kg
+origem: ia
+enviado_por: Comercial Oliveira
