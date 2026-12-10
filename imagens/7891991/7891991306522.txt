@@ -1,0 +1,6 @@
+descricao: Cerveja Antarctica Pilsen pack 12 latas 473ml
+marca: Antarctica
+conteudo: 12 x 473ml
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira
