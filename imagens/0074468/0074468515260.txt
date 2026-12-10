@@ -1,0 +1,6 @@
+descricao: Coxinha tradicional Casa di Vó 500g
+marca: Casa di Vó
+conteudo: 500g
+origem: propria
+autorizacao: 
+enviado_por: Comercial Oliveira
