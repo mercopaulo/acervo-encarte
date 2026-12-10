@@ -1,0 +1,6 @@
+descricao: Pão de queijo pré-assado Casa di Vó 400g
+marca: Casa di Vó
+conteudo: 400g
+origem: propria
+autorizacao: 
+enviado_por: Comercial Oliveira
