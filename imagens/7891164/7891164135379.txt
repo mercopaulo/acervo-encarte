@@ -1,0 +1,6 @@
+descricao: Batata palito pré-frita congelada Nobre 2kg
+marca: Nobre
+conteudo: 2 kg
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Leite UHT desnatado Camponesa 1L
+marca: Camponesa
+conteudo: 1 L
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Batata palha Leve 300g
+marca: Leve
+conteudo: 300 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira
