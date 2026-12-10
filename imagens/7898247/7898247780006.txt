@@ -1,0 +1,6 @@
+descricao: Óleo de soja Vila Velha pet 900ml
+marca: Vila Velha
+conteudo: 900ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira
