@@ -1,0 +1,6 @@
+descricao: Linguiça tipo calabresa Perdigão 400g
+marca: Perdigão
+conteudo: 400 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira
