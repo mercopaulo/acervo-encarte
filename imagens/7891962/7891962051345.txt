@@ -1,0 +1,6 @@
+descricao: Pão de forma Visconti Integral 400g
+marca: Visconti
+conteudo: 400 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira
