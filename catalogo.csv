@@ -22,6 +22,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891024034781,Sabonete Palmolive Naturals Nutricao Intensiva Karite 85g,Palmolive,85 g,cosmos,,Bluesoft,imagens/7891024/7891024034781.webp
 7891024034804,Sabonete Palmolive Leite e Pétalas de Rosas 85g,Palmolive,85 g,cosmos,,Bluesoft,imagens/7891024/7891024034804.webp
 7891024034880,Sabonete Palmolive Naturals Esfoliacao Delicada 85g,Palmolive,85 g,cosmos,,Bluesoft,imagens/7891024/7891024034880.webp
+7891025125860,Iogurte natural desnatado Danone 340g,Danone,340 g,cosmos,,Comercial Oliveira,imagens/7891025/7891025125860.webp
 7891037744257,Creme dental Close Up Menthol Paradise 90g,Close Up,90 g,a confirmar,,bot de encarte,imagens/7891037/7891037744257.webp
 7891079000038,Macarrão instantâneo Nissin Lámen sabor Galinha Caipira 85g,Nissin,85g,cosmos,,"Claude (VPS), foto da Bluesoft",imagens/7891079/7891079000038.webp
 7891080000317,Farinha de trigo Boa Sorte tradicional tipo 1 1kg,Boa Sorte,1 kg,a confirmar,,Diego,imagens/7891080/7891080000317.webp
@@ -37,6 +38,8 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891150029002,Maionese Hellmann's pouch 1kg,Hellmann's,1 kg,a confirmar,,Mercopaulo,imagens/7891150/7891150029002.webp
 7891150049888,Creme dental Close Up Triple Hortelã 70g,Close Up,70 g,a confirmar,,Mercopaulo,imagens/7891150/7891150049888.webp
 7891164135379,Batata palito pré-frita congelada Nobre 2kg,Nobre,2 kg,cosmos,,Comercial Oliveira,imagens/7891164/7891164135379.webp
+7891193012030,Pão de forma Seven Boys castanha e nozes 400g,Seven Boys,400 g,cosmos,,Comercial Oliveira,imagens/7891193/7891193012030.webp
+7891193012054,Pão de forma Seven Boys milho 450g,Seven Boys,450 g,cosmos,,Comercial Oliveira,imagens/7891193/7891193012054.webp
 7891515434311,Mortadela Ouro Perdigão defumada fatiada 200g,Perdigão,200 g,a confirmar,,bot de encarte,imagens/7891515/7891515434311.webp
 7891515977511,Linguiça tipo calabresa Perdigão 400g,Perdigão,400 g,cosmos,,Comercial Oliveira,imagens/7891515/7891515977511.webp
 7891910000197,Açúcar refinado União 1kg,União,1 kg,a confirmar,,Mercopaulo,imagens/7891910/7891910000197.webp
@@ -83,6 +86,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7892840812881,"Refrigerante H2OH! Limoneto PET 1,5L",H2OH!,"1,5 L",a confirmar,,Mercopaulo,imagens/7892840/7892840812881.webp
 7892840820695,Isotônico Gatorade Zero laranja-lima garrafa 350ml,Gatorade,350 ml,a confirmar,,site Amazon,imagens/7892840/7892840820695.webp
 7892840822019,Gatorade Berry Blue 500ml,Gatorade,500 ml,a confirmar,,André,imagens/7892840/7892840822019.webp
+7893333325000,Cream cheese Philadelphia Original 150g,Philadelphia,150 g,cosmos,,Comercial Oliveira,imagens/7893333/7893333325000.webp
 78939301,Bombom Sonho de Valsa Lacta unidade 20g,Lacta,20 g,a confirmar,,Mercopaulo,imagens/7893930/78939301.webp
 78939318,Bombom Ouro Branco Lacta unidade 20g (foto refeita por IA),Lacta,20 g,a confirmar,,Mercopaulo,imagens/7893931/78939318.webp
 7894000050027,Maionese Hellmann's 250g,Hellmann's,250 g,a confirmar,,Mercopaulo,imagens/7894000/7894000050027.webp
@@ -105,6 +109,9 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896045505340,CERVEJA AMSTEL LT 473ML P.MALTE,,473 ml,site,gerente comercial Jeremias,Rede Valente,imagens/7896045/7896045505340.webp
 7896045506248,Cerveja Heineken lata 473ml,Heineken,473 ml,cosmos,,Comercial Oliveira,imagens/7896045/7896045506248.webp
 7896051111016,Leite UHT Itambé Integral 1L,Itambé,1 L,cosmos,,Comercial Oliveira,imagens/7896051/7896051111016.webp
+7896051164159,Iogurte Itambé Fit Kids 510g,Itambé,510 g,cosmos,,Comercial Oliveira,imagens/7896051/7896051164159.webp
+7896051167969,Iogurte Itambé Fit pedaços de morango 450g,Itambé,450 g,cosmos,,Comercial Oliveira,imagens/7896051/7896051167969.webp
+7896051168881,Iogurte Itambé Natural Milk morango 160g,Itambé,160 g,cosmos,,Comercial Oliveira,imagens/7896051/7896051168881.webp
 7896058200300,Biscoito wafer Aymoré chocolate 105g,Aymoré,105 g,a confirmar,,Mercopaulo,imagens/7896058/7896058200300.webp
 7896058257618,Biscoito Aymoré Tortini chocolate 90g,Aymoré,90 g,a confirmar,,site Supernosso,imagens/7896058/7896058257618.webp
 7896058257625,Biscoito Aymoré Tortini morango 90g,Aymoré,90 g,a confirmar,,site Supernosso,imagens/7896058/7896058257625.webp
@@ -113,6 +120,9 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896058259872,Biscoito recheado Aymoré chococreme 86g,Aymoré,86 g,a confirmar,,site Supernosso,imagens/7896058/7896058259872.webp
 7896058259889,Biscoito recheado Aymoré morango 86g,Aymoré,86 g,a confirmar,,site Supernosso,imagens/7896058/7896058259889.webp
 7896058259896,Biscoito recheado Aymoré brigadeiro 86g,Aymoré,86 g,a confirmar,,site Supernosso,imagens/7896058/7896058259896.webp
+7896066301143,Pão de forma Wickbold 5 Zeros fibras 400g,Wickbold,400 g,cosmos,,Comercial Oliveira,imagens/7896066/7896066301143.webp
+7896066301464,Pão de forma Wickbold Do Forno Australiano 500g,Wickbold,500 g,cosmos,,Comercial Oliveira,imagens/7896066/7896066301464.webp
+7896066303192,Tortilha Wickbold integral 270g,Wickbold,270 g,cosmos,,Comercial Oliveira,imagens/7896066/7896066303192.webp
 7896075990727,Amaciante Baby Soft Toque de Carinho 2L,Baby Soft,2 L,a confirmar,,Mercopaulo,imagens/7896075/7896075990727.webp
 7896098909522,"Lava-roupas em pó Tixan Ypê Primavera 1,6kg",Ypê,"1,6 kg",a confirmar,,Mercopaulo,imagens/7896098/7896098909522.webp
 7896098909744,Sabao em po Tixan Ype Primavera 800g,Ype,800 g,cosmos,,Bluesoft,imagens/7896098/7896098909744.webp
@@ -120,6 +130,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896122300516,Manteiga Porto Alegre com sal pote 200g,Porto Alegre,200 g,cosmos,,Bluesoft,imagens/7896122/7896122300516.webp
 7896122301247,Requeijão Cremoso Porto Alegre 200g,Porto Alegre,200 g,a confirmar,,site Supernosso,imagens/7896122/7896122301247.webp
 7896122301254,Requeijão cremoso Porto Alegre light 200g,Porto Alegre,200 g,a confirmar,,site Supernosso,imagens/7896122/7896122301254.webp
+7896122302305,Iogurte natural desnatado Porto Alegre 160g,Porto Alegre,160 g,cosmos,,Comercial Oliveira,imagens/7896122/7896122302305.webp
 7896122302503,Queijo mussarela fatiado Porto Alegre 150g,Porto Alegre,150 g,a confirmar,,Mercopaulo,imagens/7896122/7896122302503.webp
 7896183202187,Leite UHT integral Quatá 1L,Quatá,1 L,cosmos-ampliada,,Comercial Oliveira,imagens/7896183/7896183202187.webp
 7896259412861,Leite UHT integral Camponesa 1L,Camponesa,1 L,cosmos,,Comercial Oliveira,imagens/7896259/7896259412861.webp
@@ -222,6 +233,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896581359902,PEIXE DESF.SAITHE SC 300GR POLACA,,300 g,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,imagens/7896581/7896581359902.webp
 7897177401258,SALAME PIF PAF ITALIANO ART.FAT.90G,Pif Paf,90 g,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,imagens/7897177/7897177401258.webp
 7897177454032,BACON DEFUMADO PIF PAF 200GR CUBOS,Pif Paf,200 g,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,imagens/7897177/7897177454032.webp
+7897179000251,Pãozinho de batata Vale do Sol 300g,Vale do Sol,300 g,cosmos,,Comercial Oliveira,imagens/7897179/7897179000251.webp
 7897395099695,Cerveja Petra Puro Malte lata 473ml,Petra,473 ml,a confirmar,,Bluesoft,imagens/7897395/7897395099695.webp
 7897398200302,CLORO GEL MAGICO MAYOR 2LT,,2 L,industria,"Barbalho Alimentos / Mayor Química, banco de imagens para clientes",Rede Valente,imagens/7897398/7897398200302.webp
 7897398200821,LIMP.MAYOR CLEAN 2LT LIMPEZA PROFU.,,2 L,industria,"Barbalho Alimentos / Mayor Química, banco de imagens para clientes",Rede Valente,imagens/7897398/7897398200821.webp
@@ -265,7 +277,9 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7898938707411,CORACAO FRANGO UNIAVES PC 700G T.CH,,700 g,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,imagens/7898938/7898938707411.webp
 7898938890076,Energetico Monster Energy Zero Acucar 473ml,Monster,473 ml,cosmos,,Bluesoft,imagens/7898938/7898938890076.webp
 7898938890120,Energético Monster Juice Rio Punch 473ml,Monster,473 ml,a confirmar,,site Supernosso,imagens/7898938/7898938890120.webp
+7898942261022,Pão para hambúrguer Pan Neves 600g,Pan Neves,600 g,cosmos,,Comercial Oliveira,imagens/7898942/7898942261022.webp
 7898942261039,Pão para hot dog Pan Neves 600g,Pan Neves,600 g,a confirmar,,Mercopaulo,imagens/7898942/7898942261039.webp
+7898942261077,Pão de forma Pan Neves leite 450g,Pan Neves,450 g,cosmos,,Comercial Oliveira,imagens/7898942/7898942261077.webp
 7898958038809,Molho de Pequi com Pimenta Massalho 150ml,Massalho,150 ml,a confirmar,,Mercopaulo,imagens/7898958/7898958038809.webp
 7898969406963,Cerveja Baixa Gastronomia Bruder 473ml,Bruder,473 ml,cosmos-ampliada,,Bluesoft,imagens/7898969/7898969406963.webp
 9002490225094,Energético Red Bull Sugarfree lata 250ml,Red Bull,250 ml,a confirmar,,Mercopaulo,imagens/9002490/9002490225094.webp
