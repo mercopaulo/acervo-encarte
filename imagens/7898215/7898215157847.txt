@@ -1,0 +1,6 @@
+descricao: Bebida láctea Piracanjuba Pro Force morango 250ml
+marca: Piracanjuba
+conteudo: 250 ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira
