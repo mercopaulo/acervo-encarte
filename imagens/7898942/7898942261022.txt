@@ -1,0 +1,6 @@
+descricao: Pão para hambúrguer Pan Neves 600g
+marca: Pan Neves
+conteudo: 600 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

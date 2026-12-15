@@ -1,0 +1,6 @@
+descricao: Iogurte natural desnatado Danone 340g
+marca: Danone
+conteudo: 340 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

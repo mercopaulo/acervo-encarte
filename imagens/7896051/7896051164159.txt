@@ -1,0 +1,6 @@
+descricao: Iogurte Itambé Fit Kids 510g
+marca: Itambé
+conteudo: 510 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Iogurte Itambé Fit pedaços de morango 450g
+marca: Itambé
+conteudo: 450 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira
