@@ -1,0 +1,6 @@
+descricao: Biscoito Piraquê Leite Maltado Black cobertura chocolate 80g
+marca: Piraquê
+conteudo: 80 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

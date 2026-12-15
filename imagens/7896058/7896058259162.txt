@@ -1,0 +1,6 @@
+descricao: Biscoito Aymoré Maizena chocolate 170g
+marca: Aymoré
+conteudo: 170 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira
