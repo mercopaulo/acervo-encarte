@@ -1,0 +1,6 @@
+descricao: Cream cheese Philadelphia Original 150g
+marca: Philadelphia
+conteudo: 150 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

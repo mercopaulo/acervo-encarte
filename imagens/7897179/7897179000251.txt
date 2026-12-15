@@ -1,0 +1,6 @@
+descricao: Pãozinho de batata Vale do Sol 300g
+marca: Vale do Sol
+conteudo: 300 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

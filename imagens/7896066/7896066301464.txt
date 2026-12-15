@@ -1,0 +1,6 @@
+descricao: Pão de forma Wickbold Do Forno Australiano 500g
+marca: Wickbold
+conteudo: 500 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

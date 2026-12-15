@@ -1,0 +1,6 @@
+descricao: Pão de forma Pan Neves leite 450g
+marca: Pan Neves
+conteudo: 450 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

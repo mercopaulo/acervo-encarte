@@ -1,0 +1,6 @@
+descricao: Iogurte Itambé Natural Milk morango 160g
+marca: Itambé
+conteudo: 160 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

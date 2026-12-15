@@ -1,0 +1,6 @@
+descricao: Pão de forma Seven Boys milho 450g
+marca: Seven Boys
+conteudo: 450 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

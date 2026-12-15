@@ -1,0 +1,6 @@
+descricao: Tortilha Wickbold integral 270g
+marca: Wickbold
+conteudo: 270 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

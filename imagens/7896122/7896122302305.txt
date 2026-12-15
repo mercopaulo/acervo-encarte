@@ -1,0 +1,6 @@
+descricao: Iogurte natural desnatado Porto Alegre 160g
+marca: Porto Alegre
+conteudo: 160 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

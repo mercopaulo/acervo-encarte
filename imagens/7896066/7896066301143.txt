@@ -1,0 +1,6 @@
+descricao: Pão de forma Wickbold 5 Zeros fibras 400g
+marca: Wickbold
+conteudo: 400 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira
