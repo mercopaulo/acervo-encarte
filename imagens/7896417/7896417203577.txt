@@ -1,0 +1,6 @@
+descricao: Massa para lasanha Vilma sêmola 500g
+marca: Vilma
+conteudo: 500 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

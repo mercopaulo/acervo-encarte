@@ -1,0 +1,6 @@
+descricao: Rosquinha Kerus leite 300g
+marca: Kerus
+conteudo: 300 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira
