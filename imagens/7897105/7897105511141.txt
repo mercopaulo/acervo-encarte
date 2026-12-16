@@ -1,0 +1,6 @@
+descricao: Arroz Codisul tipo 1 5kg
+marca: Codisul
+conteudo: 5 kg
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

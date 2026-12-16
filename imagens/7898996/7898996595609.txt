@@ -1,0 +1,6 @@
+descricao: Cachaça Risadinha ouro 600ml
+marca: Risadinha
+conteudo: 600 ml
+origem: propria
+autorizacao: 
+enviado_por: Comercial Oliveira

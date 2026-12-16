@@ -1,0 +1,6 @@
+descricao: Manteiga Suaçuí com sal 500g
+marca: Suaçuí
+conteudo: 500 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

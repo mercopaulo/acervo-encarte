@@ -1,0 +1,6 @@
+descricao: Sidra Pullman maçã 660ml
+marca: Pullman
+conteudo: 660 ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

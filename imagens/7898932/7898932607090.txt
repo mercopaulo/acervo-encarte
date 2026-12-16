@@ -1,0 +1,6 @@
+descricao: Cachaça Vale Piranga ouro carvalho 750ml
+marca: Vale Piranga
+conteudo: 750 ml
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

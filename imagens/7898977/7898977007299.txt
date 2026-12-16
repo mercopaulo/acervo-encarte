@@ -1,0 +1,6 @@
+descricao: Torradinha Villemix cebola 150g
+marca: Villemix
+conteudo: 150 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

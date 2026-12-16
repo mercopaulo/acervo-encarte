@@ -1,0 +1,6 @@
+descricao: Sabonete Albany rosa aveludada 85g
+marca: Albany
+conteudo: 85 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Café Pontal extra forte 500g
+marca: Pontal
+conteudo: 500 g
+origem: propria
+autorizacao: 
+enviado_por: Comercial Oliveira

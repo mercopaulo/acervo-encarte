@@ -1,0 +1,6 @@
+descricao: Rosquinha Kerus coco 300g
+marca: Kerus
+conteudo: 300 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira
