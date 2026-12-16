@@ -1,0 +1,6 @@
+descricao: Cachaça Guaraciaba jequitibá branca 970ml
+marca: Guaraciaba
+conteudo: 970 ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

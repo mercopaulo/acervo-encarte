@@ -1,0 +1,6 @@
+descricao: Batata chips Mix tradicional 480g
+marca: Mix
+conteudo: 480 g
+origem: propria
+autorizacao: 
+enviado_por: Comercial Oliveira

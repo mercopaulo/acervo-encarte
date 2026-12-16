@@ -1,0 +1,6 @@
+descricao: Cachaça Guaraciaba Premium 671ml
+marca: Guaraciaba
+conteudo: 671 ml
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

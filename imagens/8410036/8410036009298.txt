@@ -1,0 +1,6 @@
+descricao: Espumante Freixenet Cordon Negro 200ml
+marca: Freixenet
+conteudo: 200 ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

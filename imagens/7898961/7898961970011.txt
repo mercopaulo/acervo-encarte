@@ -1,0 +1,6 @@
+descricao: Café Novo Sabor extra forte 500g
+marca: Novo Sabor
+conteudo: 500 g
+origem: propria
+autorizacao: 
+enviado_por: Comercial Oliveira

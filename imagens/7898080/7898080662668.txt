@@ -1,0 +1,6 @@
+descricao: Energético Baly tradicional 2L
+marca: Baly
+conteudo: 2 L
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Vinho frisante Almadén moscatel rosé 750ml
+marca: Almadén
+conteudo: 750 ml
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

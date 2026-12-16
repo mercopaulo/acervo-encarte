@@ -1,0 +1,6 @@
+descricao: Doce de leite Vovó Ana tradicional 800g
+marca: Vovó Ana
+conteudo: 800 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira
