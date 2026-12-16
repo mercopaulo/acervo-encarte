@@ -1,0 +1,6 @@
+descricao: Cream cheese Porto Alegre 150g
+marca: Porto Alegre
+conteudo: 150 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

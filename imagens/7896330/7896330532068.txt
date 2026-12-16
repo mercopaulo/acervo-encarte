@@ -1,0 +1,6 @@
+descricao: Tempero completo Pirata sem pimenta 300g
+marca: Pirata
+conteudo: 300 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

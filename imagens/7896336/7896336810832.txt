@@ -1,0 +1,6 @@
+descricao: Vinho tinto Cantina da Serra 750ml
+marca: Cantina da Serra
+conteudo: 750 ml
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

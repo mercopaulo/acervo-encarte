@@ -1,0 +1,6 @@
+descricao: Vinho rosé Granja União Merlot 750ml
+marca: Granja União
+conteudo: 750 ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

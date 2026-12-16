@@ -1,0 +1,6 @@
+descricao: Vinho tinto Granja União Cabernet Sauvignon 750ml
+marca: Granja União
+conteudo: 750 ml
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

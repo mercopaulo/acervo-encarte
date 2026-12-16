@@ -1,0 +1,6 @@
+descricao: Néctar Tial uva 200ml
+marca: Tial
+conteudo: 200 ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Iogurte Porto Alegre coco 540g
+marca: Porto Alegre
+conteudo: 540 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

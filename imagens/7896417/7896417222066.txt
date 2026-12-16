@@ -1,0 +1,6 @@
+descricao: Macarrão Pai Nosso Semolão 1kg
+marca: Semolão
+conteudo: 1 kg
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

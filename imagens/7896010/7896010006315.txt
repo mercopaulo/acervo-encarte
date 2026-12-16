@@ -1,0 +1,6 @@
+descricao: Aperitivo Campari 998ml
+marca: Campari
+conteudo: 998 ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

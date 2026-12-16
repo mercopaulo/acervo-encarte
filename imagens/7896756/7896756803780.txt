@@ -1,0 +1,6 @@
+descricao: Vinho tinto suave Almadén Cabernet Sauvignon 750ml
+marca: Almadén
+conteudo: 750 ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

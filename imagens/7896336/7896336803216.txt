@@ -1,0 +1,6 @@
+descricao: Bebida mista Syn Lemon Ice 300ml
+marca: Syn
+conteudo: 300 ml
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

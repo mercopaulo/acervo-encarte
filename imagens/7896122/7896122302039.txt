@@ -1,0 +1,6 @@
+descricao: Iogurte Porto Alegre morango e coco 540g
+marca: Porto Alegre
+conteudo: 540 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

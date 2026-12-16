@@ -1,0 +1,6 @@
+descricao: Doce de leite Viçosa com coco 800g
+marca: Viçosa
+conteudo: 800 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

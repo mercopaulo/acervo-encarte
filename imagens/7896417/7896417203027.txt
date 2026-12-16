@@ -1,0 +1,6 @@
+descricao: Macarrão espaguete nº 8 Semolão 1kg
+marca: Semolão
+conteudo: 1 kg
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

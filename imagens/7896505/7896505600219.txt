@@ -1,0 +1,6 @@
+descricao: Amendoim Anchieta branco 500g
+marca: Anchieta
+conteudo: 500 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira
