@@ -1,0 +1,6 @@
+descricao: Vinho tinto seco Almadén Cabernet Sauvignon 750ml
+marca: Almadén
+conteudo: 750 ml
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

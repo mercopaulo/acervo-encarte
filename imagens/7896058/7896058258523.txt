@@ -1,0 +1,6 @@
+descricao: Biscoito Aymoré Maizena 345g
+marca: Aymoré
+conteudo: 345 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Molho de tomate refogado Predilecta sachê 300g
+marca: Predilecta
+conteudo: 300 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Vinho tinto suave Granja União Cabernet Franc 750ml
+marca: Granja União
+conteudo: 750 ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

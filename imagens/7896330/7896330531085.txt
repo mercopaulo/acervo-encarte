@@ -1,0 +1,6 @@
+descricao: Tempero completo Pirata com pimenta 500g
+marca: Pirata
+conteudo: 500 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

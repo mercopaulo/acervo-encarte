@@ -1,0 +1,6 @@
+descricao: Espumante Garibaldi Prímicias demi-sec 660ml
+marca: Garibaldi
+conteudo: 660 ml
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

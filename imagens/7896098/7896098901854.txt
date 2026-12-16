@@ -1,0 +1,6 @@
+descricao: Amaciante Ypê Aconchego 2L
+marca: Ypê
+conteudo: 2 L
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

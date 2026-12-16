@@ -1,0 +1,6 @@
+descricao: Pêssego em calda Schramm 450g
+marca: Schramm
+conteudo: 450 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

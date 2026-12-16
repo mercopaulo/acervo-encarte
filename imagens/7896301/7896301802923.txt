@@ -1,0 +1,6 @@
+descricao: Papel higiênico Cotton folha dupla 12 rolos 30m
+marca: Cotton
+conteudo: 12 rolos de 30 m
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Vinho tinto suave Di Bartolo 750ml
+marca: Di Bartolo
+conteudo: 750 ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

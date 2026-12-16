@@ -1,0 +1,6 @@
+descricao: Doce de leite Viçosa chocolate 800g
+marca: Viçosa
+conteudo: 800 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

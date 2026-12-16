@@ -1,0 +1,6 @@
+descricao: Suco de uva tinto integral Garibaldi 1,5L
+marca: Garibaldi
+conteudo: 1,5 L
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira
