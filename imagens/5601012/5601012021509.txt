@@ -1,0 +1,6 @@
+descricao: Vinho branco Mateus White 750ml
+marca: Mateus
+conteudo: 750 ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

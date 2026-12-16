@@ -1,0 +1,6 @@
+descricao: Energético Jack Power 2L
+marca: Jack Power
+conteudo: 2 L
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

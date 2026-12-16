@@ -1,0 +1,6 @@
+descricao: Desinfetante para roupas Uau Sports 500ml
+marca: Uau
+conteudo: 500 ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

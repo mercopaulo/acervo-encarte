@@ -1,0 +1,6 @@
+descricao: Taça de vidro para champanhe Nadir 180ml
+marca: Nadir
+conteudo: 180 ml
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

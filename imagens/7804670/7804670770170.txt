@@ -1,0 +1,6 @@
+descricao: Vinho tinto Foye Reserva Cabernet Sauvignon 750ml
+marca: Foye
+conteudo: 750 ml
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

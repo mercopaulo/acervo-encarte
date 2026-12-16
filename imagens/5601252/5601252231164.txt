@@ -1,0 +1,6 @@
+descricao: Azeite de oliva extra virgem Gallo 500ml
+marca: Gallo
+conteudo: 500 ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

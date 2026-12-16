@@ -1,0 +1,6 @@
+descricao: Steak de frango empanado Perdigão 100g
+marca: Perdigão
+conteudo: 100 g
+origem: propria
+autorizacao: 
+enviado_por: Comercial Oliveira
