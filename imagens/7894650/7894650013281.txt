@@ -1,0 +1,6 @@
+descricao: Refil Raid elétrico líquido 32,9ml
+marca: Raid
+conteudo: 32,9 ml
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Azeitona verde com caroço Fontini 500g
+marca: Fontini
+conteudo: 500 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

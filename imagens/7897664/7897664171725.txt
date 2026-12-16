@@ -1,0 +1,6 @@
+descricao: Sabonete Albany Hidratação Nutritiva 85g
+marca: Albany
+conteudo: 85 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira
