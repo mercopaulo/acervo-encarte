@@ -1,0 +1,6 @@
+descricao: Hambúrguer bovino Plena Toda Hora 56g
+marca: Plena
+conteudo: 56 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira
