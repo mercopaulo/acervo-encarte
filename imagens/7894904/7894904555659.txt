@@ -1,0 +1,6 @@
+descricao: Salame tipo italiano fatiado Seara Gourmet 100g
+marca: Seara
+conteudo: 100 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

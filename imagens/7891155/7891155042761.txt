@@ -1,0 +1,6 @@
+descricao: Assadeira retangular de vidro Marinex Seletta 3,5L
+marca: Marinex
+conteudo: 3,5 L
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

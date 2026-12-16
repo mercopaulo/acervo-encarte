@@ -1,0 +1,6 @@
+descricao: Morango congelado DH Foods 1kg
+marca: DH Foods
+conteudo: 1 kg
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

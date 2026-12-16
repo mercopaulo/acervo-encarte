@@ -1,0 +1,6 @@
+descricao: Caldo em pó Sazón costela 32,5g
+marca: Sazón
+conteudo: 32,5 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

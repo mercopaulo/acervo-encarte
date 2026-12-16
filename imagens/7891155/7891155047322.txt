@@ -1,0 +1,6 @@
+descricao: Tigela de vidro Nadir Americana 600ml
+marca: Nadir
+conteudo: 600 ml
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

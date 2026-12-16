@@ -1,0 +1,6 @@
+descricao: Cereal Sucrilhos Kellogg's original 240g
+marca: Kellogg's
+conteudo: 240 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

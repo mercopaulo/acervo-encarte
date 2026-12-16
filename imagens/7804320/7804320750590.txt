@@ -1,0 +1,6 @@
+descricao: Vinho rosé Casillero del Diablo Devil's Collection 750ml
+marca: Casillero del Diablo
+conteudo: 750 ml
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

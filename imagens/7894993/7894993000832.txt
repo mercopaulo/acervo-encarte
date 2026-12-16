@@ -1,0 +1,6 @@
+descricao: Prato fundo de vidro Duralex Astral
+marca: Duralex
+conteudo: 1 un
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

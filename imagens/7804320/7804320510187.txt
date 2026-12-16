@@ -1,0 +1,6 @@
+descricao: Vinho tinto Casillero del Diablo Malbec 750ml
+marca: Casillero del Diablo
+conteudo: 750 ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

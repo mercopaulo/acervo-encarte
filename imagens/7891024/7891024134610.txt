@@ -1,0 +1,6 @@
+descricao: Creme dental Colgate Máxima Proteção Anticáries 180g
+marca: Colgate
+conteudo: 180 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Salame italiano fatiado Perdigão Ouro 100g
+marca: Perdigão
+conteudo: 100 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

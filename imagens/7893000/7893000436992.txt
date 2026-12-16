@@ -1,0 +1,6 @@
+descricao: Asa de frango Sadia bandeja 1kg
+marca: Sadia
+conteudo: 1 kg
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

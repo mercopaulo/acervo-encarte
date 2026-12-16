@@ -1,0 +1,6 @@
+descricao: Meio da asa de frango temperado Seara 1kg
+marca: Seara
+conteudo: 1 kg
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

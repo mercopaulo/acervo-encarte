@@ -1,0 +1,6 @@
+descricao: Creme dental Colgate Tripla Ação menta 180g
+marca: Colgate
+conteudo: 180 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

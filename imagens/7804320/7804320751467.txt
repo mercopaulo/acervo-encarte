@@ -1,0 +1,6 @@
+descricao: Vinho branco Reservado Chardonnay 750ml
+marca: Reservado
+conteudo: 750 ml
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Vinho rosé meio seco Mateus 750ml
+marca: Mateus
+conteudo: 750 ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

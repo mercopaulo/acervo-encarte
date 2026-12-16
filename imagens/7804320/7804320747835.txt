@@ -1,0 +1,6 @@
+descricao: Vinho tinto suave Reservado Sweet Red 750ml
+marca: Reservado
+conteudo: 750 ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

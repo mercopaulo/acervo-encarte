@@ -1,0 +1,6 @@
+descricao: Água mineral Crystal com gás 500ml
+marca: Crystal
+conteudo: 500 ml
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira
