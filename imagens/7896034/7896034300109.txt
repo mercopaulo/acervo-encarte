@@ -1,0 +1,6 @@
+descricao: Vinho branco suave Di Bartolo 750ml
+marca: Di Bartolo
+conteudo: 750 ml
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira
