@@ -1,0 +1,6 @@
+descricao: Gelo saborizado Ice Drink água de coco 190g
+marca: Ice Drink
+conteudo: 190 g
+origem: propria
+autorizacao: 
+enviado_por: Comercial Oliveira
