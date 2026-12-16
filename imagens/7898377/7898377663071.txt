@@ -1,0 +1,6 @@
+descricao: Cerveja Petra Ultra sem glúten long neck 275ml
+marca: Petra
+conteudo: 275 ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira
