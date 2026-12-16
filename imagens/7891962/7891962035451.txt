@@ -1,0 +1,6 @@
+descricao: Biscoito Bauducco Champanhe 150g
+marca: Bauducco
+conteudo: 150 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira
