@@ -1,0 +1,6 @@
+descricao: Pão de queijo tradicional Casa di Vó 1kg
+marca: Casa di Vó
+conteudo: 1 kg
+origem: propria
+autorizacao: 
+enviado_por: Comercial Oliveira
