@@ -1,0 +1,6 @@
+descricao: Iogurte Verde Campo Kids Morango 170g
+marca: Verde Campo
+conteudo: 170 g
+origem: propria
+autorizacao: 
+enviado_por: Comercial Oliveira
