@@ -1,0 +1,6 @@
+descricao: Iogurte Verde Campo Natural Whey Coco Zero Lactose 250g
+marca: Verde Campo
+conteudo: 250 g
+origem: propria
+autorizacao: 
+enviado_por: Comercial Oliveira

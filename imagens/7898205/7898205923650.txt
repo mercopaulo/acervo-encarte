@@ -1,0 +1,6 @@
+descricao: Iogurte Verde Campo Lacfree Morango Zero Lactose 500g
+marca: Verde Campo
+conteudo: 500 g
+origem: propria
+autorizacao: 
+enviado_por: Comercial Oliveira

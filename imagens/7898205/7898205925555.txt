@@ -1,0 +1,6 @@
+descricao: Iogurte Verde Campo Natural Whey Abacaxi com Coco Zero Lactose 140g
+marca: Verde Campo
+conteudo: 140 g
+origem: propria
+autorizacao: 
+enviado_por: Comercial Oliveira
