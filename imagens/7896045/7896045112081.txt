@@ -1,6 +1,6 @@
 descricao: Refresco em pó Frisco laranja 18g
 marca: Frisco
 conteudo: 18 g
-origem: cosmos
+origem: cosmos-ampliada
 autorizacao: 
 enviado_por: Comercial Oliveira
