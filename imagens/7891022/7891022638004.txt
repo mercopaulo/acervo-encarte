@@ -1,0 +1,6 @@
+descricao: Detergente Limpol Neutro 500ml
+marca: Limpol
+conteudo: 500 ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

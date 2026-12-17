@@ -1,0 +1,6 @@
+descricao: Tempero Sazón Vermelho para Carnes 60g
+marca: Sazón
+conteudo: 60 g
+origem: cosmos-ampliada
+autorizacao: 
+enviado_por: Comercial Oliveira
