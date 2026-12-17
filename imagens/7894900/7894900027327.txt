@@ -1,0 +1,6 @@
+descricao: Kit Refrigerante Coca-Cola 2L + Fanta Laranja 2L
+marca: Coca-Cola
+conteudo: 2 x 2 L
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira

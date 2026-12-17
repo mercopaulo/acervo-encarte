@@ -1,0 +1,6 @@
+descricao: Bebida Láctea Verde Campo Natural Whey Chocolate Lacfree 250ml
+marca: Verde Campo
+conteudo: 250 ml
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira
