@@ -1,0 +1,6 @@
+descricao: Extrato de Tomate Cajamar 140g
+marca: Cajamar
+conteudo: 140 g
+origem: cosmos
+autorizacao: 
+enviado_por: Comercial Oliveira
