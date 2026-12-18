@@ -1,0 +1,6 @@
+descricao: Café Mulato Tradicional 500g
+marca: Mulato
+conteudo: 500 g
+origem: propria
+autorizacao: 
+enviado_por: Comercial Oliveira
