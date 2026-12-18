@@ -1,0 +1,6 @@
+descricao: Capa de canudo da Andrea 50 unidades
+marca: Andrea
+conteudo: 50 unidades
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
