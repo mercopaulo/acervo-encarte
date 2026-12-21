@@ -1,0 +1,6 @@
+descricao: Creme de Leite Quatá 200g
+marca: Quatá
+conteudo: 200 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

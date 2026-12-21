@@ -1,0 +1,6 @@
+descricao: Coquetel de Vinho Cantina da Serra 1,5L
+marca: Cantina Da Serra
+conteudo: 1,5 L
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

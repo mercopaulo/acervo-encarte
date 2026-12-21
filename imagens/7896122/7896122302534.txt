@@ -1,0 +1,6 @@
+descricao: Queijo Prato Porto Alegre 150g Fatiado
+marca: Porto Alegre
+conteudo: 150 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
