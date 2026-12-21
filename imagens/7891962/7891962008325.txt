@@ -1,0 +1,6 @@
+descricao: Biscoito Recheado Morango Bauducco 140g
+marca: Bauducco
+conteudo: 140 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

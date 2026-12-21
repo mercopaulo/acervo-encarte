@@ -1,0 +1,6 @@
+descricao: Biscoito Cereale Maçã e Uva-Passa Bauducco 141g
+marca: Bauducco
+conteudo: 141 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

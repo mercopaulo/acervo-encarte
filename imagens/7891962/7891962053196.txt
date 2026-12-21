@@ -1,0 +1,6 @@
+descricao: Torrada Integral Bauducco 142g
+marca: Bauducco
+conteudo: 142 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

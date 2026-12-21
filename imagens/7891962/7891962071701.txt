@@ -1,0 +1,6 @@
+descricao: Wafer Chocolate com Avelã Bauducco 92g
+marca: Bauducco
+conteudo: 92 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

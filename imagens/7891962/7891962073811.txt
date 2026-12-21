@@ -1,0 +1,6 @@
+descricao: Pão de Mel Chocolate Bauducco 180g
+marca: Bauducco
+conteudo: 180 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Bolo Duo Chocolate Bauducco 27g
+marca: Bauducco
+conteudo: 27 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
