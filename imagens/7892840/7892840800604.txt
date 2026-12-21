@@ -1,0 +1,6 @@
+descricao: Refrigerante Pepsi 3L Garrafa Pet
+marca: Pepsi
+conteudo: 3 L
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Chocolate GAROTO BATON Duo 16g
+marca: Baton
+conteudo: 16 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

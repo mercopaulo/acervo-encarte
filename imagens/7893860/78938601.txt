@@ -1,0 +1,6 @@
+descricao: Refrigerante Sprite Limão Zero Frasco 200ml
+marca: Sprite
+conteudo: 200 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

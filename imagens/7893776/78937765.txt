@@ -1,0 +1,6 @@
+descricao: Refrigerante de Guaraná Fanta Pet 200ml
+marca: Fanta
+conteudo: 200 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

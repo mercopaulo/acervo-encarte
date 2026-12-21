@@ -1,0 +1,6 @@
+descricao: Refrigerante H2OH! Citrus Zero Açúcar Garrafa 500ml
+marca: H2OH!
+conteudo: 500 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Bebida Láctea UHT Chocolate Toddynho 200ml
+marca: Toddynho
+conteudo: 200 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

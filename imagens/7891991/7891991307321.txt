@@ -1,0 +1,6 @@
+descricao: Cerveja Antarctica Original 473ml Pack com 12
+marca: Antarctica
+conteudo: 473 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

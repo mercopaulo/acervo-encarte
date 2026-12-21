@@ -1,0 +1,6 @@
+descricao: Arroz Polido Longo e Fino Tipo 1 Tio João 5kg
+marca: Tio João
+conteudo: 5 kg
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Refrigerante Guaraná Antarctica Garrafa 200ml
+marca: Antarctica
+conteudo: 200 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
