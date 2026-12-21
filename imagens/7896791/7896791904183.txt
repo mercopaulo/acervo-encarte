@@ -1,0 +1,6 @@
+descricao: Bebida Láctea Pulsi Salada de Frutas, Morango e Coco 480g
+marca: Pulsi
+conteudo: 480 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

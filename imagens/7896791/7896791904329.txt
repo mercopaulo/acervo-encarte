@@ -1,0 +1,6 @@
+descricao: Leite Fermentado Trevinho Tradicional 450g
+marca: Trevinho
+conteudo: 450 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

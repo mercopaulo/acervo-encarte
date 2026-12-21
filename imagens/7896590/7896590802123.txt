@@ -1,0 +1,6 @@
+descricao: Bebida Láctea Cemil Chocomil Chocolate 200ml
+marca: Cemil
+conteudo: 200 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

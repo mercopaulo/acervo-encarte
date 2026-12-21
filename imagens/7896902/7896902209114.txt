@@ -1,0 +1,6 @@
+descricao: Removedor de Esmalte Farmax com Acetona 100ml
+marca: Farmax
+conteudo: 100 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

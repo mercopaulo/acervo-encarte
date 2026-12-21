@@ -1,0 +1,6 @@
+descricao: Aperitivo Jurubeba Leão do Norte 600ml
+marca: Leão do Norte
+conteudo: 600 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

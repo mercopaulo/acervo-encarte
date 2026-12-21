@@ -1,0 +1,6 @@
+descricao: Coquetel Alcoólico Canelinha da Rocha 900ml
+marca: Da Rocha
+conteudo: 900 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
