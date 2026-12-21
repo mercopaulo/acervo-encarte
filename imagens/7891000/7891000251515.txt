@@ -1,0 +1,6 @@
+descricao: Caldo Tablete Carne Maggi Caixa 114g 12 Unidades
+marca: Maggi
+conteudo: 114 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

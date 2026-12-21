@@ -1,0 +1,6 @@
+descricao: Café Melitta Tradicional 500g
+marca: Melitta
+conteudo: 500 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

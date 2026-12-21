@@ -1,0 +1,6 @@
+descricao: Achocolatado Pó Nescau Lata 350g
+marca: Nescau
+conteudo: 350 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
