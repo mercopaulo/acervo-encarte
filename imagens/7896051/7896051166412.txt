@@ -1,0 +1,6 @@
+descricao: Bebida Láctea UHT Itambé Protein Zero Lactose Chocolate 250ml
+marca: Itambé
+conteudo: 250 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

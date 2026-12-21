@@ -1,0 +1,6 @@
+descricao: Manteiga Pasteurizada Itambé com Sal Pote 500g
+marca: Itambé
+conteudo: 500 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

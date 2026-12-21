@@ -1,0 +1,6 @@
+descricao: Bebida Láctea Fermentada Itambé Morango 540g
+marca: Itambé
+conteudo: 540 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
