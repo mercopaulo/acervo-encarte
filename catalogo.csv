@@ -510,9 +510,30 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7895800430002,Goma de Mascar Tutti Frutti Zero Açúcar Trident Envelope 8g 5 Unidades,Trident,8 g,a confirmar,,Comercial Oliveira,imagens/7895800/7895800430002.webp
 7895800911150,Chiclete Fresh Intense Trident 8g com 5 Unidades,Trident,8 g,a confirmar,,Comercial Oliveira,imagens/7895800/7895800911150.webp
 7896001004504,Esponja Multiuso Esfrebom,Esfrebom,1 unidade,a confirmar,,Comercial Oliveira,imagens/7896001/7896001004504.webp
+7896001004511,Esponja Bettanin Brilhus 451,Bettanin,1 unidade,a confirmar,,Comercial Oliveira,imagens/7896001/7896001004511.webp
+7896001045149,Esponja Multiuso Brilhus Leve 4 Pague 3 Unidades,Brilhus,4 unidades,a confirmar,,Comercial Oliveira,imagens/7896001/7896001045149.webp
+7896001045446,Esponja Esfrebom Multiuso Com 4 Unidades,Esfrebom,4 unidades,a confirmar,,Comercial Oliveira,imagens/7896001/7896001045446.webp
+7896003738780,Biscoito Marilan Tortinhas Chocolate 300g,Marilan,300 g,a confirmar,,Comercial Oliveira,imagens/7896003/7896003738780.webp
+7896003738827,Biscoito Marilan Tortinhas Limão 300g,Marilan,300 g,a confirmar,,Comercial Oliveira,imagens/7896003/7896003738827.webp
+7896003739336,Torrada Marilan Lev Magic Toast Original 110g com 6 Unidades,Marilan,110 g,a confirmar,,Comercial Oliveira,imagens/7896003/7896003739336.webp
+7896003739343,Torrada Integral Marilan Lev Magic Toast Pacote 110g 6 Unidades,Marilan,110 g,a confirmar,,Comercial Oliveira,imagens/7896003/7896003739343.webp
+7896003739770,Torrada Magic Toast Marilan Cacau Pacote 110g,Marilan,110 g,a confirmar,,Comercial Oliveira,imagens/7896003/7896003739770.webp
+7896003740172,Biscoito Cream Cracker Manteiga Marilan 300g,Marilan,300 g,a confirmar,,Comercial Oliveira,imagens/7896003/7896003740172.webp
+7896003740202,Biscoito salgado Marilan Cream Cracker 300g,Marilan,300 g,a confirmar,,Comercial Oliveira,imagens/7896003/7896003740202.webp
+7896003740226,Biscoito Marilan Maizena Pacote 300g,Marilan,300 g,a confirmar,,Comercial Oliveira,imagens/7896003/7896003740226.webp
+7896003740233,Biscoito Marilan Coco Pacote 300g,Marilan,300 g,a confirmar,,Comercial Oliveira,imagens/7896003/7896003740233.webp
+7896003740240,Biscoito de Leite Marilan Pacote 300g,Marilan,300 g,a confirmar,,Comercial Oliveira,imagens/7896003/7896003740240.webp
+7896003740264,Biscoito Marilan Manteiga Pacote 300g,Marilan,300 g,a confirmar,,Comercial Oliveira,imagens/7896003/7896003740264.webp
+7896003740271,Biscoito Maria Marilan Pacote 300g,Marilan,300 g,a confirmar,,Comercial Oliveira,imagens/7896003/7896003740271.webp
+7896004006239,Batata Creme e Cebola Pringles 109g,Pringles,109 g,a confirmar,,Comercial Oliveira,imagens/7896004/7896004006239.webp
 7896004006277,Batata Pringles Original 104g,Pringles,104 g,a confirmar,,Mercopaulo,imagens/7896004/7896004006277.webp
+7896004006406,Batata Pringles Churrasco 109g,Pringles,109 g,a confirmar,,Comercial Oliveira,imagens/7896004/7896004006406.webp
 7896004007427,Cereal Sucrilhos Kellogg's original 240g,Kellogg's,240 g,cosmos,,Comercial Oliveira,imagens/7896004/7896004007427.webp
 7896004007618,Cereal matinal Sucrilhos Kellogg's Original leve 240g pague 200g,Kellogg's,240 g,a confirmar,,Mercopaulo,imagens/7896004/7896004007618.webp
+7896004008998,Salgadinho de Batata Pringles Cheddar e Bacon Tubo 105g,Pringles,105 g,a confirmar,,Comercial Oliveira,imagens/7896004/7896004008998.webp
+7896005202074,Farinha de Trigo Dona Benta 1kg,Dona Benta,1 kg,a confirmar,,Comercial Oliveira,imagens/7896005/7896005202074.webp
+7896005232705,Farinha de Trigo com Fermento Dona Benta Pacote 1kg,Dona Benta,1 kg,a confirmar,,Comercial Oliveira,imagens/7896005/7896005232705.webp
+7896005271964,Fermento Biológico Seco Instantâneo Dona Benta Fermix Envelope 10g,Fermix,10 g,a confirmar,,Comercial Oliveira,imagens/7896005/7896005271964.webp
 7896005302002,Néctar Tial abacaxi 1L,Tial,1 L,cosmos,,Comercial Oliveira,imagens/7896005/7896005302002.webp
 7896005302019,Néctar Tial goiaba 1L,Tial,1 L,cosmos-ampliada,,Comercial Oliveira,imagens/7896005/7896005302019.webp
 7896005302033,Néctar Tial maracujá 1L,Tial,1 L,cosmos,,Comercial Oliveira,imagens/7896005/7896005302033.webp
@@ -520,16 +541,45 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896005302057,Néctar Tial manga 1L,Tial,1 L,cosmos,,Comercial Oliveira,imagens/7896005/7896005302057.webp
 7896005302064,Néctar Tial laranja 1L,Tial,1 L,cosmos,,Comercial Oliveira,imagens/7896005/7896005302064.webp
 7896005302255,Néctar Tial caju 1L,Tial,1 L,cosmos,,Comercial Oliveira,imagens/7896005/7896005302255.webp
+7896005309926,Néctar Tial Maracujá 200ml,Tial,200 ml,a confirmar,,Comercial Oliveira,imagens/7896005/7896005309926.webp
 7896005311653,Suco Tial integral morango 1L,Tial,1 L,cosmos,,Bluesoft,imagens/7896005/7896005311653.webp
 7896005311684,Suco Tial integral uva 1L,Tial,1 L,cosmos,,Bluesoft,imagens/7896005/7896005311684.webp
 7896005311707,Néctar Tial uva 200ml,Tial,200 ml,cosmos,,Comercial Oliveira,imagens/7896005/7896005311707.webp
 7896005311714,Néctar Tial uva 1L,Tial,1 L,cosmos,,Comercial Oliveira,imagens/7896005/7896005311714.webp
+7896005311769,Néctar Tial Manga 200ml,Tial,200 ml,a confirmar,,Comercial Oliveira,imagens/7896005/7896005311769.webp
+7896005311776,Néctar Tial Goiaba 200ml,Tial,200 ml,a confirmar,,Comercial Oliveira,imagens/7896005/7896005311776.webp
+7896005311783,Néctar Tial Laranja 200ml,Tial,200 ml,a confirmar,,Comercial Oliveira,imagens/7896005/7896005311783.webp
+7896005311790,Néctar Tial Pêssego 200ml,Tial,200 ml,a confirmar,,Comercial Oliveira,imagens/7896005/7896005311790.webp
 7896005311837,Suco Tial integral morango 1L,Tial,1 L,cosmos-ampliada,,Bluesoft,imagens/7896005/7896005311837.webp
+7896005400081,Suco Dafruta Concentrado Uva 500ml,Dafruta,500 ml,a confirmar,,Comercial Oliveira,imagens/7896005/7896005400081.webp
 7896005800010,Café 3 Corações Tradicional 500g,3 Corações,500 g,cosmos,,Bluesoft,imagens/7896005/7896005800010.webp
 7896005800027,Café 3 Corações Tradicional 250g,3 Corações,250 g,a confirmar,,Mercopaulo,imagens/7896005/7896005800027.webp
+7896005800546,Café 3 Corações Fort 500g,3 Corações,500 g,a confirmar,,Comercial Oliveira,imagens/7896005/7896005800546.webp
 7896005801512,Café 3 Corações Extraforte 250g,3 Corações,250 g,a confirmar,,Mercopaulo,imagens/7896005/7896005801512.webp
 7896005801529,Café 3 Corações extraforte 500g,3 Corações,500 g,a confirmar,,site Supernosso,imagens/7896005/7896005801529.webp
+7896005802397,Mistura para Preparo de Cappuccino Solúvel de Chocolate 3 Corações 20g,3 Corações,20 g,a confirmar,,Comercial Oliveira,imagens/7896005/7896005802397.webp
+7896005803721,Filtro de Papel 103 3 Corações Com 30 Unidades,3 Corações,30 unidades,a confirmar,,Comercial Oliveira,imagens/7896005/7896005803721.webp
+7896006711155,Arroz Branco Tipo 1 Camil 5kg,Camil,5 kg,a confirmar,,Comercial Oliveira,imagens/7896006/7896006711155.webp
+7896007912124,Fósforo de Segurança Fiat Lux Pinheiro 10 Unidades,Fiat Lux,10 unidades,a confirmar,,Comercial Oliveira,imagens/7896007/7896007912124.webp
+7896009301049,Sardinha Coqueiro com Óleo 125g,Coqueiro,125 g,a confirmar,,Comercial Oliveira,imagens/7896009/7896009301049.webp
+7896009301131,Atum Coqueiro Ralado com Óleo 170g,Coqueiro,170 g,a confirmar,,Comercial Oliveira,imagens/7896009/7896009301131.webp
+7896009724015,Pilha Rayovac Alcalina Palito AAA2 com 2Unidades,Rayovac,2 unidades,a confirmar,,Comercial Oliveira,imagens/7896009/7896009724015.webp
+7896009728013,Pilha Rayovac Alcalina Pequena AA2 com 2Unidades,Rayovac,2 unidades,a confirmar,,Comercial Oliveira,imagens/7896009/7896009728013.webp
+7896009863752,Arroz Branco Sepé Tipo1 2kg,Sepé,2 kg,a confirmar,,Comercial Oliveira,imagens/7896009/7896009863752.webp
+7896009865657,Arroz Branco Polido Sepé Tipo1 5kg,Sepé,5 kg,a confirmar,,Comercial Oliveira,imagens/7896009/7896009865657.webp
 7896010006315,Aperitivo Campari 998ml,Campari,998 ml,cosmos,,Comercial Oliveira,imagens/7896010/7896010006315.webp
+7896016601972,Água de Coco Ducoco 200ml,Ducoco,200 ml,a confirmar,,Comercial Oliveira,imagens/7896016/7896016601972.webp
+7896016608766,Água De Coco Ducoco 1L,Ducoco,1 L,a confirmar,,Comercial Oliveira,imagens/7896016/7896016608766.webp
+7896021300044,Macarrão Espaguete Ovos Santa Amália 500g,Santa Amália,500 g,a confirmar,,Comercial Oliveira,imagens/7896021/7896021300044.webp
+7896021300051,Massa com Ovos Santa Amália Espaguetinho N°9 500g,Santa Amália,500 g,a confirmar,,Comercial Oliveira,imagens/7896021/7896021300051.webp
+7896021300068,Massa Santa Amália Fidelinho com Ovos N10 500g,Santa Amália,500 g,a confirmar,,Comercial Oliveira,imagens/7896021/7896021300068.webp
+7896021300082,Macarrão St. Amália Sêmola Espaguete 500g,Santa Amália,500 g,a confirmar,,Comercial Oliveira,imagens/7896021/7896021300082.webp
+7896021300129,Macarrão com Ovos e Vegetais Santa Amália Parafuso Pacote 500g,Santa Amália,500 g,a confirmar,,Comercial Oliveira,imagens/7896021/7896021300129.webp
+7896021300419,Massa com Ovos Santa Amália Penne 500g,Santa Amália,500 g,a confirmar,,Comercial Oliveira,imagens/7896021/7896021300419.webp
+7896021300433,Macarrão Parafuso Ovos Santa Amália 500g,Santa Amália,500 g,a confirmar,,Comercial Oliveira,imagens/7896021/7896021300433.webp
+7896021300440,Massa com Ovos Santa Amália Padre Nosso Pacote 500g,Santa Amália,500 g,a confirmar,,Comercial Oliveira,imagens/7896021/7896021300440.webp
+7896021300495,Macarrão Santa Amália Padre Nosso Sêmola 500g,Santa Amália,500 g,a confirmar,,Comercial Oliveira,imagens/7896021/7896021300495.webp
+7896021300600,Macarrão Santa Amália Rigatoni com Ovos Pacote 500g,Santa Amália,500 g,a confirmar,,Comercial Oliveira,imagens/7896021/7896021300600.webp
 7896024761811,Biscoito Piraquê Leite Maltado Black cobertura chocolate 80g,Piraquê,80 g,cosmos-ampliada,,Comercial Oliveira,imagens/7896024/7896024761811.webp
 7896028014494,Leite de coco Menina vidro 200ml,Menina,200 ml,a confirmar,,Mercopaulo,imagens/7896028/7896028014494.webp
 7896034300109,Vinho branco suave Di Bartolo 750ml,Di Bartolo,750 ml,cosmos-ampliada,,Comercial Oliveira,imagens/7896034/7896034300109.webp
