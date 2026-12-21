@@ -1,0 +1,6 @@
+descricao: Chocolate Snickers Original 40g
+marca: Snickers
+conteudo: 40 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

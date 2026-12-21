@@ -1,0 +1,6 @@
+descricao: Macarrão Instantâneo Vilma Carne 85g
+marca: Vilma
+conteudo: 85 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

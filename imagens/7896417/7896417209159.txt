@@ -1,0 +1,6 @@
+descricao: Mistura para Bolo Vilma Coco 400g
+marca: Vilma
+conteudo: 400 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
