@@ -1,0 +1,6 @@
+descricao: Refrigerante Coca-Cola Lata 220ml
+marca: Coca-Cola
+conteudo: 220 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Água Mineral Natural com Gás Crystal Garrafa 1,5L
+marca: Crystal
+conteudo: 1,5 L
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

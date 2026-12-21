@@ -1,0 +1,6 @@
+descricao: Isotônico Powerade Uva 500ml
+marca: Powerade
+conteudo: 500 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

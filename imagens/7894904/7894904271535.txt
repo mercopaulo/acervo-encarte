@@ -1,0 +1,6 @@
+descricao: Margarina Delícia Com Sal 250g
+marca: Delícia
+conteudo: 250 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

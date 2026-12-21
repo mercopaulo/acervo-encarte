@@ -1,0 +1,6 @@
+descricao: Refrigerante Coca-Cola Lata 350ml
+marca: Coca-Cola
+conteudo: 350 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
