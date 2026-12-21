@@ -1,0 +1,6 @@
+descricao: Creme Dental Sorriso Dentes Brancos 90g
+marca: Sorriso
+conteudo: 90 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

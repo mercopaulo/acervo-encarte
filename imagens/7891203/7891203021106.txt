@@ -1,0 +1,6 @@
+descricao: Biscoito Rosquinha Panco 500g Coco
+marca: Panco
+conteudo: 500 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

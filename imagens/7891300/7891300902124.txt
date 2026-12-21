@@ -1,0 +1,6 @@
+descricao: Extrato de Tomate Cajamar Lata 350g
+marca: Cajamar
+conteudo: 350 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

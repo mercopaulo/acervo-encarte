@@ -1,0 +1,6 @@
+descricao: Torrada Visconti Integral 120g
+marca: Visconti
+conteudo: 120 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

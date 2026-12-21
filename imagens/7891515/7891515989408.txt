@@ -1,0 +1,6 @@
+descricao: Hambúrguer de Carne de Frango e Bovina Perdigão Pacote 56g
+marca: Perdigão
+conteudo: 56 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
