@@ -1,0 +1,6 @@
+descricao: Ração para Cão Pitty Carne Crocante 15kg
+marca: Pitty
+conteudo: 15 kg
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

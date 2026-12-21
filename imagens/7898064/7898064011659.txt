@@ -1,0 +1,6 @@
+descricao: Bebida Láctea Yobem 15g Proteína Banana Caixa 250ml
+marca: Yobem
+conteudo: 250 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

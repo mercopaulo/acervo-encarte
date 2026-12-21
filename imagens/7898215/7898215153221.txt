@@ -1,0 +1,6 @@
+descricao: Bebida Láctea Whey Piracanjuba Sem Lactose Cacau 250ml
+marca: Piracanjuba
+conteudo: 250 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

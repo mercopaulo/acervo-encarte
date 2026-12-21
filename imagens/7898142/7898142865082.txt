@@ -1,0 +1,6 @@
+descricao: Chocolate Arcor Tortuguita Brigadeiro 15.5g
+marca: Arcor
+conteudo: 15,5 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

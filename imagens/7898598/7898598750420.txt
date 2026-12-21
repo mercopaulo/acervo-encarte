@@ -1,0 +1,6 @@
+descricao: Bebida Láctea UHT Quatá Kids Chocolate Caixa 180ml
+marca: Quatá
+conteudo: 180 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

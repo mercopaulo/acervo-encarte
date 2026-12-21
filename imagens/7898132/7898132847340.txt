@@ -1,0 +1,6 @@
+descricao: Barra de Cereal Trio Morango e Chocolate 20g
+marca: Trio
+conteudo: 20 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

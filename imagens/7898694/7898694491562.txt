@@ -1,0 +1,6 @@
+descricao: Cerveja Lager Puro Malte sem Glúten Praya Garrafa 330ml
+marca: Praya
+conteudo: 330 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
