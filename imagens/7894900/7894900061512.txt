@@ -1,0 +1,6 @@
+descricao: Refrigerante Sprite Zero Pet 2L
+marca: Sprite
+conteudo: 2 L
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

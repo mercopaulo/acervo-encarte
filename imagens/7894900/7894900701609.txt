@@ -1,0 +1,6 @@
+descricao: Refrigerante Coca-Cola Zero 600ml
+marca: Coca-Cola
+conteudo: 600 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

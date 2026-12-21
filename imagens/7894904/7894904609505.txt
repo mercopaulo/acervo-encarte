@@ -1,0 +1,6 @@
+descricao: Margarina Delícia com Sal 500g Kit 2 potes
+marca: Delícia
+conteudo: 500 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

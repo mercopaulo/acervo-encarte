@@ -1,0 +1,6 @@
+descricao: Empanado Peito Frango Recheado Presunto Queijo Seara 110g
+marca: Seara
+conteudo: 110 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
