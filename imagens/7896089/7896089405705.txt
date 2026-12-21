@@ -1,0 +1,6 @@
+descricao: Papel Higiênico Neutro Folha Simples Bob 60m Leve 12 Pague 11
+marca: Bob
+conteudo: 12 unidades
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

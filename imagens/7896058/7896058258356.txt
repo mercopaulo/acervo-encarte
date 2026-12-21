@@ -1,0 +1,6 @@
+descricao: Biscoito Cereal Mix Banana e Canela 135g
+marca: Aymoré
+conteudo: 135 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

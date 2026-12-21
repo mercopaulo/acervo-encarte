@@ -1,0 +1,6 @@
+descricao: Biscoito Salgado Tradicional Aymoré Salpet Pacote 200g
+marca: Aymoré
+conteudo: 200 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

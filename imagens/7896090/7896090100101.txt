@@ -1,0 +1,6 @@
+descricao: Lã de Aço Assolan com 8 unidades 45g
+marca: Assolan
+conteudo: 8 unidades
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

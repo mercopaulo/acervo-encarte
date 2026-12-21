@@ -1,0 +1,6 @@
+descricao: Biscoito Recheado Danix Choco Choco 130g
+marca: Danix
+conteudo: 130 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

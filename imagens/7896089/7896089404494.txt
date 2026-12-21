@@ -1,0 +1,6 @@
+descricao: Papel Higiênico Bob Folha Dupla 30m com 12 Unidades
+marca: Bob
+conteudo: 12 unidades
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
