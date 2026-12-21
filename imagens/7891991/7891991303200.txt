@@ -1,0 +1,6 @@
+descricao: Cerveja Munich Helles Puro Malte Spaten Lata 473ml
+marca: Spaten
+conteudo: 473 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

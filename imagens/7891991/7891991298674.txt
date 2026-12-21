@@ -1,0 +1,6 @@
+descricao: Refrigerante Sukita Uva 200ml
+marca: Sukita
+conteudo: 200 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

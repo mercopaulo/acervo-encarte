@@ -1,0 +1,6 @@
+descricao: Refrigerante Guaraná Antarctica Garrafa 3L
+marca: Antarctica
+conteudo: 3 L
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

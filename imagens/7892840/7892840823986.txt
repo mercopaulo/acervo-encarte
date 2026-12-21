@@ -1,0 +1,6 @@
+descricao: Refrigerante Limoneto Zero Açúcar H2OH! Lata 350ml
+marca: H2OH!
+conteudo: 350 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

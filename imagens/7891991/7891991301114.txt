@@ -1,0 +1,6 @@
+descricao: Bebida Mista Alcoólica Gaseificada Gin & Tônica Skol Beats GT Garrafa 269ml
+marca: Skol Beats
+conteudo: 269 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Isotônico Gatorade Morango com Maracujá 500ml Garrafa
+marca: Gatorade
+conteudo: 500 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

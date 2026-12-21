@@ -1,0 +1,6 @@
+descricao: Bebida Limoneto H2OH 500ml
+marca: H2OH!
+conteudo: 500 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

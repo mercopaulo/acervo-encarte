@@ -1,0 +1,6 @@
+descricao: Salgadinho Doritos Queijo Nacho 32g
+marca: Doritos
+conteudo: 32 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
