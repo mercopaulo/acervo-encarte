@@ -1,0 +1,6 @@
+descricao: Refrigerante Coca-Cola Garrafa 200ml
+marca: Coca-Cola
+conteudo: 200 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
