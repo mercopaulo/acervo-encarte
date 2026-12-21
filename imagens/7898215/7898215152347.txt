@@ -1,0 +1,6 @@
+descricao: Leite em Pó Piracanjuba Integral 400g
+marca: Piracanjuba
+conteudo: 400 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

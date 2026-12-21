@@ -1,0 +1,6 @@
+descricao: Biscoito Wafer Nutella B-Ready Avelã 22g
+marca: Nutella
+conteudo: 22 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

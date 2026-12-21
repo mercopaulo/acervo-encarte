@@ -1,0 +1,6 @@
+descricao: Fermento Biológico Fleischmann 30g
+marca: Fleischmann
+conteudo: 30 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

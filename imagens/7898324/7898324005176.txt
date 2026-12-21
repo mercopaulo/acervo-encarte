@@ -1,0 +1,6 @@
+descricao: Lâmpada LED Ourolux 9W Luz Branca 6500K
+marca: Ourolux
+conteudo: 1 unidade
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
