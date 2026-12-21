@@ -1,0 +1,6 @@
+descricao: Chocolate ao Leite Garoto Pacote 80g
+marca: Garoto
+conteudo: 80 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

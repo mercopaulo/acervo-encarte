@@ -1,0 +1,6 @@
+descricao: Chocolate Prestígio Nestlé 33g
+marca: Nestlé
+conteudo: 33 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

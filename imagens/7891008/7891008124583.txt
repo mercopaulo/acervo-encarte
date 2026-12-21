@@ -1,0 +1,6 @@
+descricao: Chocolate Garoto Recheio Amendoim Crocante 25g com 2 Unid
+marca: Garoto
+conteudo: 25 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

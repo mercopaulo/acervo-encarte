@@ -1,0 +1,6 @@
+descricao: Chocolate Nestlé Alpino tablete 80g
+marca: Nestle
+conteudo: 80 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
