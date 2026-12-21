@@ -1,0 +1,6 @@
+descricao: Chocolate Kinder Bueno White 39g
+marca: Kinder
+conteudo: 39 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

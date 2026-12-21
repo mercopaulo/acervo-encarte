@@ -1,0 +1,6 @@
+descricao: Papel Higiênico Folha Dupla Neutro Mimmo C16 30m
+marca: Mimmo
+conteudo: 16 unidades
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
