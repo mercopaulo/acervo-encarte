@@ -1,0 +1,6 @@
+descricao: Molho de Tomate com Pedaços Tradicional Heinz Sachê 240g
+marca: Heinz
+conteudo: 240 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

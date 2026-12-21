@@ -1,0 +1,6 @@
+descricao: Papel Higiênico Mili Folha Simples Neutro 60m com 12 Unidades
+marca: Mili
+conteudo: 12 unidades
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

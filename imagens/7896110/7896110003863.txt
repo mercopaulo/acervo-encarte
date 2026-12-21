@@ -1,0 +1,6 @@
+descricao: Absorvente Sym 360 com Abas 8 unidades
+marca: Sym
+conteudo: 8 unidades
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

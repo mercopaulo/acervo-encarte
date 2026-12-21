@@ -1,0 +1,6 @@
+descricao: Detergente Líquido Coco Ypê 500ml
+marca: Ypê
+conteudo: 500 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

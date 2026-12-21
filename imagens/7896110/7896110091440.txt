@@ -1,0 +1,6 @@
+descricao: Papel Higiênico Folha Simples Personal Neutro 30m Com 4 rolos
+marca: Personal
+conteudo: 4 unidades
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
