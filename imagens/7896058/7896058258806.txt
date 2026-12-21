@@ -1,0 +1,6 @@
+descricao: Biscoito Água e Sal Aymoré Pacote 345g
+marca: Aymoré
+conteudo: 345 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

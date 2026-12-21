@@ -1,0 +1,6 @@
+descricao: Chocolate Granulado Dori 120g
+marca: Dori
+conteudo: 120 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

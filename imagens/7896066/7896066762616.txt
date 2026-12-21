@@ -1,0 +1,6 @@
+descricao: Bombom Bel Sortido 180g
+marca: Bel
+conteudo: 180 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
