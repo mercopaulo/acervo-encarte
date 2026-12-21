@@ -1,0 +1,6 @@
+descricao: Chocolate Meio Amargo 40% Cacau Lacta Amaro Pacote 80g
+marca: Lacta
+conteudo: 80 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

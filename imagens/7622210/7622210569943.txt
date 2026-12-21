@@ -1,0 +1,6 @@
+descricao: Refresco em pó Fresh Uva 15g
+marca: Fresh
+conteudo: 15 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
