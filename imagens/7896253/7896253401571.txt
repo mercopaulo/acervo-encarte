@@ -1,0 +1,6 @@
+descricao: Biscoito Wafer Rancheiro Baunilha 78g
+marca: Rancheiro
+conteudo: 78 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

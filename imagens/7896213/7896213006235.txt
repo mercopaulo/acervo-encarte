@@ -1,0 +1,6 @@
+descricao: Biscoito Cream Cracker Vitarella Amanteigado Tradicional 350g
+marca: Vitarella
+conteudo: 350 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

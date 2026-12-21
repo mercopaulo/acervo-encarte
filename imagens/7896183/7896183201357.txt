@@ -1,0 +1,6 @@
+descricao: Bebida Láctea Quatá Uht Chocolate 1L
+marca: Quatá
+conteudo: 1 L
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

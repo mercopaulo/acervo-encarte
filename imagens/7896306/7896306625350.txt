@@ -1,0 +1,6 @@
+descricao: Chocolate Wafer Trento Maracujá 29g
+marca: Trento
+conteudo: 29 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
