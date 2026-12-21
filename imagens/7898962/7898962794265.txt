@@ -1,0 +1,6 @@
+descricao: Papel Higiênico Folha Tripla Mimmo Leve 12 Pague 11
+marca: Mimmo
+conteudo: 12 unidades
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

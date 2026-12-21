@@ -1,0 +1,6 @@
+descricao: Chocolate Kinder Bueno 43g
+marca: Kinder
+conteudo: 43 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
