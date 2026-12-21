@@ -1,0 +1,6 @@
+descricao: Manteiga Ita 500g
+marca: Ita
+conteudo: 500 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

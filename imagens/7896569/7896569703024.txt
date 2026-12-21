@@ -1,0 +1,6 @@
+descricao: Água Sanitária Marina 2L
+marca: Marina
+conteudo: 2 L
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

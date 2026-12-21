@@ -1,0 +1,6 @@
+descricao: Farofa Pachá Mandioca com Bacon 300g
+marca: Pachá
+conteudo: 300 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
