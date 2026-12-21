@@ -1,0 +1,6 @@
+descricao: Cerveja Amstel Lager Puro Malte Ultra sem Glúten Long Neck 330ml
+marca: Amstel
+conteudo: 330 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

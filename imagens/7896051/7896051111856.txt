@@ -1,0 +1,6 @@
+descricao: Bebida Láctea Itambezinho Chocolate 200ml
+marca: Itambé
+conteudo: 200 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

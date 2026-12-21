@@ -1,0 +1,6 @@
+descricao: Óleo de Soja Liza Pet 900ml
+marca: Liza
+conteudo: 900 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

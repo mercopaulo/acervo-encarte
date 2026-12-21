@@ -1,0 +1,6 @@
+descricao: Cerveja Lager Puro Malte Heineken Ultimate Sem Glúten Long Neck 330ml
+marca: Heineken
+conteudo: 330 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

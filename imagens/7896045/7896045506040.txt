@@ -1,0 +1,6 @@
+descricao: Cerveja Lager Premium Puro Malte Zero Álcool Heineken Garrafa 330ml
+marca: Heineken
+conteudo: 330 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Palito de Dente Gina com 200 Unidades
+marca: Gina
+conteudo: 200 unidades
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
