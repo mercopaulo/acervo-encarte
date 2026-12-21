@@ -832,6 +832,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896122301247,Requeijão Cremoso Porto Alegre 200g,Porto Alegre,200 g,a confirmar,,site Supernosso,imagens/7896122/7896122301247.webp
 7896122301254,Requeijão cremoso Porto Alegre light 200g,Porto Alegre,200 g,a confirmar,,site Supernosso,imagens/7896122/7896122301254.webp
 7896122301308,Requeijão Cremoso Porto Alegre 400g,Porto Alegre,400 g,a confirmar,,Comercial Oliveira,imagens/7896122/7896122301308.webp
+7896122301315,Requeijão Cremoso Porto Alegre Light 400g,Porto Alegre,400 g,a confirmar,,Comercial Oliveira,imagens/7896122/7896122301315.webp
 7896122301520,Cream cheese Porto Alegre 150g,Porto Alegre,150 g,cosmos,,Comercial Oliveira,imagens/7896122/7896122301520.webp
 7896122301605,Iogurte Porto Alegre morango 540g,Porto Alegre,540 g,cosmos,,Comercial Oliveira,imagens/7896122/7896122301605.webp
 7896122301612,Iogurte Porto Alegre coco 540g,Porto Alegre,540 g,cosmos-ampliada,,Comercial Oliveira,imagens/7896122/7896122301612.webp
@@ -839,21 +840,70 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896122302039,Iogurte Porto Alegre morango e coco 540g,Porto Alegre,540 g,cosmos,,Comercial Oliveira,imagens/7896122/7896122302039.webp
 7896122302305,Iogurte natural desnatado Porto Alegre 160g,Porto Alegre,160 g,cosmos,,Comercial Oliveira,imagens/7896122/7896122302305.webp
 7896122302503,Queijo mussarela fatiado Porto Alegre 150g,Porto Alegre,150 g,a confirmar,,Mercopaulo,imagens/7896122/7896122302503.webp
+7896122302510,Queijo Mussarela Porto Alegre Light Fatiado 150g,Porto Alegre,150 g,a confirmar,,Comercial Oliveira,imagens/7896122/7896122302510.webp
+7896122302527,Queijo Mussarela Zero Lactose Fatiado Porto Alegre 150g,Porto Alegre,150 g,a confirmar,,Comercial Oliveira,imagens/7896122/7896122302527.webp
+7896122302534,Queijo Prato Porto Alegre 150g Fatiado,Porto Alegre,150 g,a confirmar,,Comercial Oliveira,imagens/7896122/7896122302534.webp
+7896183201159,Creme de Leite Quatá 200g,Quatá,200 g,a confirmar,,Comercial Oliveira,imagens/7896183/7896183201159.webp
+7896183201357,Bebida Láctea Quatá Uht Chocolate 1L,Quatá,1 L,a confirmar,,Comercial Oliveira,imagens/7896183/7896183201357.webp
 7896183202187,Leite UHT integral Quatá 1L,Quatá,1 L,cosmos-ampliada,,Comercial Oliveira,imagens/7896183/7896183202187.webp
+7896183202194,Leite UHT Quatá Desnatado Caixa 1L,Quatá,1 L,a confirmar,,Comercial Oliveira,imagens/7896183/7896183202194.webp
+7896213005771,Biscoito Cristal Vitarella Delicitá 414g,Vitarella,414 g,a confirmar,,Comercial Oliveira,imagens/7896213/7896213005771.webp
+7896213006235,Biscoito Cream Cracker Vitarella Amanteigado Tradicional 350g,Vitarella,350 g,a confirmar,,Comercial Oliveira,imagens/7896213/7896213006235.webp
+7896253401366,Rosquinha Recheada Rancheiro Baunilha 90g,Rancheiro,90 g,a confirmar,,Comercial Oliveira,imagens/7896253/7896253401366.webp
+7896253401397,Rosquinha Recheada Rancheiro Zero Lactose Chocolate 90g,Rancheiro,90 g,a confirmar,,Comercial Oliveira,imagens/7896253/7896253401397.webp
+7896253401557,Biscoito Wafer Rancheiro Morango 78g,Rancheiro,78 g,a confirmar,,Comercial Oliveira,imagens/7896253/7896253401557.webp
+7896253401564,Biscoito Wafer Vegano Recheio Chocolate Rancheiro Pacote 78g,Rancheiro,78 g,a confirmar,,Comercial Oliveira,imagens/7896253/7896253401564.webp
+7896253401571,Biscoito Wafer Rancheiro Baunilha 78g,Rancheiro,78 g,a confirmar,,Comercial Oliveira,imagens/7896253/7896253401571.webp
+7896253401731,Rosquinha Recheada Rancheiro Morango 90g,Rancheiro,90 g,a confirmar,,Comercial Oliveira,imagens/7896253/7896253401731.webp
+7896253402141,Rosquinha Rancheiro Coco 500g,Rancheiro,500 g,a confirmar,,Comercial Oliveira,imagens/7896253/7896253402141.webp
+7896259410133,Leite em Pó Integral Camponesa Sachê 200g,Camponesa,200 g,a confirmar,,Comercial Oliveira,imagens/7896259/7896259410133.webp
 7896259411628,Creme de leite Camponesa 200g,Camponesa,200 g,cosmos-ampliada,,Comercial Oliveira,imagens/7896259/7896259411628.webp
+7896259412762,Leite Condensado Camponesa Integral Caixa 395g,Camponesa,395 g,a confirmar,,Comercial Oliveira,imagens/7896259/7896259412762.webp
 7896259412861,Leite UHT integral Camponesa 1L,Camponesa,1 L,cosmos,,Comercial Oliveira,imagens/7896259/7896259412861.webp
 7896259412885,Leite UHT desnatado Camponesa 1L,Camponesa,1 L,cosmos,,Comercial Oliveira,imagens/7896259/7896259412885.webp
+7896259416357,Leite UHT Integral Zero Lactose Camponesa Caixa com Tampa 1L,Camponesa,1 L,a confirmar,,Comercial Oliveira,imagens/7896259/7896259416357.webp
+7896259421030,Leite UHT Integral Camponesa Origem Caixa com Tampa 1L,Camponesa,1 L,a confirmar,,Comercial Oliveira,imagens/7896259/7896259421030.webp
+7896273400011,Coalho Líquido Ha-La 200ml,Ha-La,200 ml,a confirmar,,Comercial Oliveira,imagens/7896273/7896273400011.webp
+7896290300011,Arroz Branco Prato Fino Tipo 1 5kg,Prato Fino,5 kg,a confirmar,,Comercial Oliveira,imagens/7896290/7896290300011.webp
+7896290300141,Arroz Branco Prato Fino Tipo 1 Longo Fino 2kg,Prato Fino,2 kg,a confirmar,,Comercial Oliveira,imagens/7896290/7896290300141.webp
+7896290300714,Arroz Integral Prato Fino Parboilizado 1kg,Prato Fino,1 kg,a confirmar,,Comercial Oliveira,imagens/7896290/7896290300714.webp
 7896292300460,Ketchup Predilecta tradicional 400g,Predilecta,400 g,cosmos,,Bluesoft,imagens/7896292/7896292300460.webp
+7896292306806,Passata Rústica Sacciali 300g,Sacciali,300 g,a confirmar,,Comercial Oliveira,imagens/7896292/7896292306806.webp
+7896292330207,Goiabada Predilecta Pacote 500g,Predilecta,500 g,a confirmar,,Comercial Oliveira,imagens/7896292/7896292330207.webp
 7896292333000,Molho de tomate refogado Predilecta sachê 300g,Predilecta,300 g,cosmos-ampliada,,Comercial Oliveira,imagens/7896292/7896292333000.webp
 7896292340503,Milho verde Predilecta lata 170g,Predilecta,170 g,a confirmar,,Mercopaulo,imagens/7896292/7896292340503.webp
+7896292341098,Milho Verde Predilecta 170g Sachê,Predilecta,170 g,a confirmar,,Comercial Oliveira,imagens/7896292/7896292341098.webp
+7896292360433,Maionese Predilecta A Clássica Sachê 200g,Predilecta,200 g,a confirmar,,Comercial Oliveira,imagens/7896292/7896292360433.webp
 7896301802923,Papel higiênico Cotton folha dupla 12 rolos 30m,Cotton,12 rolos de 30 m,cosmos,,Comercial Oliveira,imagens/7896301/7896301802923.webp
+7896306625275,Chocolate Trento Dark 29g,Trento,29 g,a confirmar,,Comercial Oliveira,imagens/7896306/7896306625275.webp
+7896306625350,Chocolate Wafer Trento Maracujá 29g,Trento,29 g,a confirmar,,Comercial Oliveira,imagens/7896306/7896306625350.webp
+7896327513919,Gelatina Apti Zero Morango 12g,Apti,12 g,a confirmar,,Comercial Oliveira,imagens/7896327/7896327513919.webp
+7896327516118,Gelatina Apti Morango 20g,Apti,20 g,a confirmar,,Comercial Oliveira,imagens/7896327/7896327516118.webp
+7896327516125,Gelatina em Pó Apti Uva Caixa 20g,Apti,20 g,a confirmar,,Comercial Oliveira,imagens/7896327/7896327516125.webp
+7896327516132,Gelatina em Pó Apti Abacaxi Caixa 20g,Apti,20 g,a confirmar,,Comercial Oliveira,imagens/7896327/7896327516132.webp
+7896327516149,Gelatina em Pó Apti Limão Caixa 20g,Apti,20 g,a confirmar,,Comercial Oliveira,imagens/7896327/7896327516149.webp
+7896327516156,Gelatina em Pó Apti Cereja Caixa 20g,Apti,20 g,a confirmar,,Comercial Oliveira,imagens/7896327/7896327516156.webp
+7896327516170,Gelatina em Pó Apti Tutti-Frutti Caixa 20g,Apti,20 g,a confirmar,,Comercial Oliveira,imagens/7896327/7896327516170.webp
+7896327516187,Gelatina em Pó Apti Maracujá Caixa 20g,Apti,20 g,a confirmar,,Comercial Oliveira,imagens/7896327/7896327516187.webp
+7896327516231,Gelatina Apti Amora 20g,Apti,20 g,a confirmar,,Comercial Oliveira,imagens/7896327/7896327516231.webp
 7896330531085,Tempero completo Pirata com pimenta 500g,Pirata,500 g,cosmos-ampliada,,Comercial Oliveira,imagens/7896330/7896330531085.webp
 7896330532068,Tempero completo Pirata sem pimenta 300g,Pirata,300 g,cosmos-ampliada,,Comercial Oliveira,imagens/7896330/7896330532068.webp
+7896336800789,"Coquetel de Vinho Cantina da Serra 1,5L",Cantina Da Serra,"1,5 L",a confirmar,,Comercial Oliveira,imagens/7896336/7896336800789.webp
 7896336803216,Bebida mista Syn Lemon Ice 300ml,Syn,300 ml,cosmos-ampliada,,Comercial Oliveira,imagens/7896336/7896336803216.webp
+7896336809973,Vodka Ice Syn Kiwi Pet 300ml,Syn,300 ml,a confirmar,,Comercial Oliveira,imagens/7896336/7896336809973.webp
+7896336810511,Ice Syn Morango Ice 300ml,Syn,300 ml,a confirmar,,Comercial Oliveira,imagens/7896336/7896336810511.webp
 7896336810832,Vinho tinto Cantina da Serra 750ml,Cantina da Serra,750 ml,cosmos-ampliada,,Comercial Oliveira,imagens/7896336/7896336810832.webp
+7896339811133,Papel Higiênico Carinho Plus Neut Folha Simples 60m com 12 Unid,Carinho,12 unidades,a confirmar,,Comercial Oliveira,imagens/7896339/7896339811133.webp
+7896371000021,Cerveja Lager Puro Malte Gold Therezópolis Lata 473ml,Therezópolis,473 ml,a confirmar,,Comercial Oliveira,imagens/7896371/7896371000021.webp
 7896380500734,Ovos caipira Love Eggs (Ovos Solidários) tipo grande cartela 20 unidades,Love Eggs,20 unidades,a confirmar,,Mercopaulo,imagens/7896380/7896380500734.webp
 7896401601914,Creme de leite leve UHT Ibituruna 17% de gordura 200g,Ibituruna,200g,a confirmar,,bot do Telegram (recorte),imagens/7896401/7896401601914.webp
+7896417201047,Farinha De Trigo Vilma Tradicional 1kg,Vilma,1 kg,a confirmar,,Comercial Oliveira,imagens/7896417/7896417201047.webp
+7896417201115,Farinha de Trigo Vilma com Fermento 1kg,Vilma,1 kg,a confirmar,,Comercial Oliveira,imagens/7896417/7896417201115.webp
+7896417202020,Macarrão Espaguete Yara Nº 0 1kg,Yara,1 kg,a confirmar,,Comercial Oliveira,imagens/7896417/7896417202020.webp
+7896417203010,Macarrão Espaguete Vilma Sêmola N8 500g,Vilma,500 g,a confirmar,,Comercial Oliveira,imagens/7896417/7896417203010.webp
 7896417203027,Macarrão espaguete nº 8 Semolão 1kg,Semolão,1 kg,cosmos,,Comercial Oliveira,imagens/7896417/7896417203027.webp
+7896417203195,Massa Ninho Vilma de Sêmola N3 500g,Vilma,500 g,a confirmar,,Comercial Oliveira,imagens/7896417/7896417203195.webp
+7896417203270,Macarrão Caracol Vilma Sêmola 500g,Vilma,500 g,a confirmar,,Comercial Oliveira,imagens/7896417/7896417203270.webp
 7896417203577,Massa para lasanha Vilma sêmola 500g,Vilma,500 g,cosmos-ampliada,,Comercial Oliveira,imagens/7896417/7896417203577.webp
 7896417204017,Macarrão com ovos Vilma Espaguete nº 8 500g,Vilma,500 g,a confirmar,,Mercopaulo,imagens/7896417/7896417204017.webp
 7896417209128,Mistura para bolo Vilma baunilha 400g,Vilma,400 g,a confirmar,,Mercopaulo,imagens/7896417/7896417209128.webp
