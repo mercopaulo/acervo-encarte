@@ -1,0 +1,6 @@
+descricao: Água Sanitária Ypê 1L
+marca: Ypê
+conteudo: 1 L
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
