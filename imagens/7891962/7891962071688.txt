@@ -1,0 +1,6 @@
+descricao: Wafer Maxi Chocolate Bauducco 104g
+marca: Bauducco
+conteudo: 104 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

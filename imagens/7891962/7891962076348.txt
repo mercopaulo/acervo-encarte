@@ -1,0 +1,6 @@
+descricao: Biscoito Amanteigado Banana com Canela Bauducco 354g
+marca: Bauducco
+conteudo: 354 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

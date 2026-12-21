@@ -1,0 +1,6 @@
+descricao: Biscoito Amanteigado Chocolate Bauducco 335g
+marca: Bauducco
+conteudo: 335 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

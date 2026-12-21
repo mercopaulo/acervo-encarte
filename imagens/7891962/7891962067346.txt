@@ -1,0 +1,6 @@
+descricao: Bolinho Chocolate Recheio Baunilha Bauducco 40g
+marca: Bauducco
+conteudo: 40 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
