@@ -1,0 +1,6 @@
+descricao: Extrato de Tomate Elefante em Lata 850g
+marca: Elefante
+conteudo: 850 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

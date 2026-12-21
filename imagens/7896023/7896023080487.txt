@@ -1,0 +1,6 @@
+descricao: Conhaque de Gengibre Presidente Garrafa 900ml
+marca: Presidente
+conteudo: 900 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

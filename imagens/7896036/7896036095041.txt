@@ -1,0 +1,6 @@
+descricao: Extrato de Tomate Elefante Lata 130g
+marca: Elefante
+conteudo: 130 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

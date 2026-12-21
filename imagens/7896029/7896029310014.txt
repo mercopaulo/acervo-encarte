@@ -1,0 +1,6 @@
+descricao: Sal refinado Globo Tradicional Pacote 1kg
+marca: Globo
+conteudo: 1 kg
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

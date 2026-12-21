@@ -1,0 +1,6 @@
+descricao: Cerveja Lager Puro Malte sem Glúten Amstel Ultra Lata 350ml
+marca: Amstel
+conteudo: 350 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
