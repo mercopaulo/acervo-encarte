@@ -1,0 +1,6 @@
+descricao: Cerveja Pilsen Corona Garrafa 330ml
+marca: Corona
+conteudo: 330 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

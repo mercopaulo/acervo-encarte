@@ -1,0 +1,6 @@
+descricao: Cerveja Brahma Zero 355ml Long Neck
+marca: Brahma
+conteudo: 355 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

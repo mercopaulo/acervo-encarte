@@ -1,0 +1,6 @@
+descricao: Iogurte Líquido Batavo 110g Surpresa Morango
+marca: Batavo
+conteudo: 110 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
