@@ -1,0 +1,6 @@
+descricao: Batata Pringles Churrasco 109g
+marca: Pringles
+conteudo: 109 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

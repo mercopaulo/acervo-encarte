@@ -1,0 +1,6 @@
+descricao: Arroz Branco Sepé Tipo1 2kg
+marca: Sepé
+conteudo: 2 kg
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

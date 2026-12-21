@@ -1,0 +1,6 @@
+descricao: Água de Coco Ducoco 200ml
+marca: Ducoco
+conteudo: 200 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

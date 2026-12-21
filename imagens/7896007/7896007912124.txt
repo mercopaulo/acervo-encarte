@@ -1,0 +1,6 @@
+descricao: Fósforo de Segurança Fiat Lux Pinheiro 10 Unidades
+marca: Fiat Lux
+conteudo: 10 unidades
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

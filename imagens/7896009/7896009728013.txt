@@ -1,0 +1,6 @@
+descricao: Pilha Rayovac Alcalina Pequena AA2 com 2Unidades
+marca: Rayovac
+conteudo: 2 unidades
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Suco Dafruta Concentrado Uva 500ml
+marca: Dafruta
+conteudo: 500 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
