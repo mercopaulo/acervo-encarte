@@ -1,0 +1,6 @@
+descricao: Biscoito Marilan Manteiga Pacote 300g
+marca: Marilan
+conteudo: 300 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

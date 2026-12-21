@@ -1,0 +1,6 @@
+descricao: Água De Coco Ducoco 1L
+marca: Ducoco
+conteudo: 1 L
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

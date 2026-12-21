@@ -1,0 +1,6 @@
+descricao: Arroz Branco Tipo 1 Camil 5kg
+marca: Camil
+conteudo: 5 kg
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
