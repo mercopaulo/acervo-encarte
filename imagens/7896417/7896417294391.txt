@@ -1,0 +1,6 @@
+descricao: Biscoito Wafer Vilma Limão 115g
+marca: Vilma
+conteudo: 115 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

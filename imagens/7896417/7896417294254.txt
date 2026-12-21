@@ -1,0 +1,6 @@
+descricao: Biscoito Recheado Vilma Morango 120g
+marca: Vilma
+conteudo: 120 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

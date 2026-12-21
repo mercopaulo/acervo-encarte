@@ -1,0 +1,6 @@
+descricao: Biscoito Wafer Vilma Chocolate 100g
+marca: Vilma
+conteudo: 100 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

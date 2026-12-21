@@ -1,0 +1,6 @@
+descricao: Massa com Ovos Pai Nosso Vilma 500g
+marca: Vilma
+conteudo: 500 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
