@@ -1,0 +1,6 @@
+descricao: Iogurte Líquido Itambé Frutas Vermelhas 1150g
+marca: Itambé
+conteudo: 1150 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
