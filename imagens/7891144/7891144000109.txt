@@ -1,0 +1,6 @@
+descricao: Vinagre de Álcool Toscano 750ml
+marca: Toscano
+conteudo: 750 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

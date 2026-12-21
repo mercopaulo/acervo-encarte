@@ -1,0 +1,6 @@
+descricao: Ketchup Hellmann's Tradicional 380g
+marca: Hellmann's
+conteudo: 380 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

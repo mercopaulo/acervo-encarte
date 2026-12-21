@@ -1,0 +1,6 @@
+descricao: Escova de Roupa Condor V16
+marca: Condor
+conteudo: 1 unidade
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

@@ -1,0 +1,6 @@
+descricao: Caldo de Carne 12 cubos Knorr 114g
+marca: Knorr
+conteudo: 114 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

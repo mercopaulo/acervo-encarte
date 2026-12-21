@@ -1,0 +1,6 @@
+descricao: Cerveja Pilsen Coronita Extra Garrafa 210ml
+marca: Corona
+conteudo: 210 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
