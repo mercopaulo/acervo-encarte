@@ -1,0 +1,6 @@
+descricao: Cerveja Budweiser Lager American Lata 473ml
+marca: Budweiser
+conteudo: 473 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

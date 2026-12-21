@@ -1,0 +1,6 @@
+descricao: Sardinha com Óleo Gomes da Costa 125g
+marca: Gomes da Costa
+conteudo: 125 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

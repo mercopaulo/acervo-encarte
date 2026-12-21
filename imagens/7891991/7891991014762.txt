@@ -1,0 +1,6 @@
+descricao: Cerveja Budweiser Pilsen Long Neck 330ml
+marca: Budweiser
+conteudo: 330 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
