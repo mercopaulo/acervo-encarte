@@ -1,0 +1,6 @@
+descricao: Cerveja Heineken 350mL Lata
+marca: 
+conteudo: 
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
