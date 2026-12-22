@@ -1972,7 +1972,9 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7897384700090,Papel Alumínio Boreda rolo 45cm x 4m,Boreda,1 unidade,a confirmar,,Comercial Oliveira,imagens/7897384/7897384700090.webp
 7897384700397,Filme de PVC Boreda Transparente 28 cm x 30m Rolo,Boreda,1 unidade,a confirmar,,Comercial Oliveira,imagens/7897384/7897384700397.webp
 7897395000882,Cerveja Itaipava Zero 330mL Ln,,,a confirmar,,Comercial Oliveira,imagens/7897395/7897395000882.webp
+7897395020101,Cerveja Itaipava Lata 350mL,,,a confirmar,,Comercial Oliveira,imagens/7897395/7897395020101.webp
 7897395020217,Cerveja Itaipava Pilsen Latão 473ml,Itaipava,473 ml,a confirmar,,Comercial Oliveira,imagens/7897395/7897395020217.webp
+7897395099329,Cerveja Petra Puro Malte 350mL,,,a confirmar,,Comercial Oliveira,imagens/7897395/7897395099329.webp
 7897395099695,Cerveja Petra Puro Malte lata 473ml,Petra,473 ml,a confirmar,,Bluesoft,imagens/7897395/7897395099695.webp
 7897398200302,CLORO GEL MAGICO MAYOR 2LT,,2 L,industria,"Barbalho Alimentos / Mayor Química, banco de imagens para clientes",Rede Valente,imagens/7897398/7897398200302.webp
 7897398200821,LIMP.MAYOR CLEAN 2LT LIMPEZA PROFU.,,2 L,industria,"Barbalho Alimentos / Mayor Química, banco de imagens para clientes",Rede Valente,imagens/7897398/7897398200821.webp
@@ -2006,22 +2008,70 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7898024395232,Creme de Avelã com Cacau Nutella Pote 140g,Nutella,140 g,a confirmar,,Comercial Oliveira,imagens/7898024/7898024395232.webp
 7898024397915,Biscoito Wafer Nutella B-Ready Avelã 22g,Nutella,22 g,a confirmar,,Comercial Oliveira,imagens/7898024/7898024397915.webp
 7898064011659,Bebida Láctea Yobem 15g Proteína Banana Caixa 250ml,Yobem,250 ml,a confirmar,,Comercial Oliveira,imagens/7898064/7898064011659.webp
+7898064011666,Bebida Lactea Yobem Proteina Chocolate 250mL,,,a confirmar,,Comercial Oliveira,imagens/7898064/7898064011666.webp
+7898064011710,Bebida Lactea Yobem Whey Cafe Expresso 250mL,,,a confirmar,,Comercial Oliveira,imagens/7898064/7898064011710.webp
+7898064011727,Bebida Lactea Yobem Whey Coco c Tapioca 250mL,,,a confirmar,,Comercial Oliveira,imagens/7898064/7898064011727.webp
 7898067460058,Polpa de Fruta Frutpres Manga 100g,Frutpres,100 g,a confirmar,,Comercial Oliveira,imagens/7898067/7898067460058.webp
 7898067460065,Polpa De Fruta Frutpres Maracujá 100g,Frutpres,100 g,a confirmar,,Comercial Oliveira,imagens/7898067/7898067460065.webp
 7898080640222,Creme de leite Italac leve 200g,Italac,200 g,a confirmar,,Mercopaulo,imagens/7898080/7898080640222.webp
 7898080640437,Leite condensado Italac semidesnatado 395g,Italac,395 g,a confirmar,,Mercopaulo,imagens/7898080/7898080640437.webp
 7898080640611,Leite Integral UHT Italac 1L,Italac,1 L,a confirmar,,Comercial Oliveira,imagens/7898080/7898080640611.webp
+7898080640628,Leite Italac Semidesnatado 1lt,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080640628.webp
 7898080640635,Leite UHT Italac desnatado 1L,Italac,1 L,a confirmar,,Comercial Oliveira,imagens/7898080/7898080640635.webp
 7898080642370,Leite Integral Italac Zero Lactose 1L,Italac,1 L,a confirmar,,Comercial Oliveira,imagens/7898080/7898080642370.webp
+7898080642646,Leite Cond Italac 395g,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080642646.webp
+7898080643087,Leite Italac Desnatado Zero Lactose 1l,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080643087.webp
 7898080662668,Energético Baly tradicional 2L,Baly,2 L,cosmos-ampliada,,Comercial Oliveira,imagens/7898080/7898080662668.webp
+7898080663733,Energetico Baly Tradicion 473mL,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080663733.webp
+7898080664211,Energetico Baly Frutas Verm 2l Pet,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080664211.webp
+7898080664365,Energetico Baly Coco Acai 2l Pet,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080664365.webp
+7898080664389,Energetico Baly Melancia 2l Pet,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080664389.webp
+7898080664396,Energetico Baly Coco Acai 473mL,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080664396.webp
+7898080664402,Energetico Baly Melancia 473mL,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080664402.webp
+7898080664563,Energetico Baly Maca Verde 2l Pet,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080664563.webp
+7898080664587,Energetico Baly Maca Verde 473mL,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080664587.webp
+7898080664662,Energetico Baly Trad Zero 473mL,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080664662.webp
+7898080664808,Energetico Baly Tropic Zero 473mL,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080664808.webp
+7898080664839,Energetico Baly Melancia sem Acucar 473mL,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080664839.webp
+7898080664884,Energetico Baly Pitaya 473mL,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080664884.webp
+7898080665003,Energetico Baly Mor Pessego 473mL,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080665003.webp
+7898080665010,Energetico Baly Mor Pessego 2l,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080665010.webp
+7898080665065,Energetico Baly Limao Sicil 473mL,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080665065.webp
+7898080665355,Energetico Baly Abacaxi Hortela 2l Pet,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080665355.webp
+7898080665409,Energetico Baly Trad Zero 2l Pet,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080665409.webp
+7898080665805,Energetico Baly Espumante 250mL,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080665805.webp
+7898080666192,Energetico Baly Uva Verde Zero 473mL,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080666192.webp
+7898080666239,Energetico Baly Cereja Zero 473mL,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080666239.webp
+7898080666291,Energetico Baly Cereja Zero 1l,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080666291.webp
+7898080666307,Energetico Baly Amora Hortela Zero 473mL,,,a confirmar,,Comercial Oliveira,imagens/7898080/7898080666307.webp
+7898084090023,Feijao Vermelho Pereira 1kg,,,a confirmar,,Comercial Oliveira,imagens/7898084/7898084090023.webp
+7898084090191,Amendoim Pereira Grao Vermelho 500g,,,a confirmar,,Comercial Oliveira,imagens/7898084/7898084090191.webp
+7898084090214,Milho Pipoca Pereira 500g,,,a confirmar,,Comercial Oliveira,imagens/7898084/7898084090214.webp
+7898084090252,Canjiquinha Pereira 500g,,,a confirmar,,Comercial Oliveira,imagens/7898084/7898084090252.webp
+7898084090528,Amendoim Pereira Torrado Grao 500g,,,a confirmar,,Comercial Oliveira,imagens/7898084/7898084090528.webp
 7898084090535,Amendoim Pereira torrado e moído 500g,Pereira,500 g,a confirmar,,Mercopaulo,imagens/7898084/7898084090535.webp
 7898084091570,Tapioca Pereira 500g,Pereira,500 g,a confirmar,,Mercopaulo,imagens/7898084/7898084091570.webp
+7898084091778,Canjiquinha Pereira 1kg,,,a confirmar,,Comercial Oliveira,imagens/7898084/7898084091778.webp
 7898096610028,Café Santa Cecília Tradicional 500g,Santa Cecília,500 g,a confirmar,,Mercopaulo,imagens/7898096/7898096610028.webp
 7898132847340,Barra de Cereal Trio Morango e Chocolate 20g,Trio,20 g,a confirmar,,Comercial Oliveira,imagens/7898132/7898132847340.webp
 7898142859166,Caixa de Bombom Arcor Bon o Bon Sortidos 165g,Arcor,165 g,a confirmar,,Comercial Oliveira,imagens/7898142/7898142859166.webp
+7898142859173,Bombom Bonobon Brigadeiro 750g,,,a confirmar,,Comercial Oliveira,imagens/7898142/7898142859173.webp
+7898142859180,Bombom Bonobon Beijinho 750g,,,a confirmar,,Comercial Oliveira,imagens/7898142/7898142859180.webp
+7898142862821,Bombom Bonobon Amargo 750g,,,a confirmar,,Comercial Oliveira,imagens/7898142/7898142862821.webp
+7898142863118,Bombom Bonobon Morango 750g,,,a confirmar,,Comercial Oliveira,imagens/7898142/7898142863118.webp
+7898142863835,Choc Arcor Amendoim 80g,,,a confirmar,,Comercial Oliveira,imagens/7898142/7898142863835.webp
+7898142863866,Choc Arcor Amargo 53 Barra 80g,,,a confirmar,,Comercial Oliveira,imagens/7898142/7898142863866.webp
+7898142863873,Choc Arcor Meio Amargo 40 80g,,,a confirmar,,Comercial Oliveira,imagens/7898142/7898142863873.webp
 7898142863903,Chocolate Arcor Amargo 70% Cacau 80g,Arcor,80 g,a confirmar,,Comercial Oliveira,imagens/7898142/7898142863903.webp
+7898142863910,Choc Arcor Brigadeiro 80g,,,a confirmar,,Comercial Oliveira,imagens/7898142/7898142863910.webp
+7898142863934,Choc Arcor Branco 80g Barra,,,a confirmar,,Comercial Oliveira,imagens/7898142/7898142863934.webp
+7898142863972,Choc Arcor Rocklets Pto 80g Barra,,,a confirmar,,Comercial Oliveira,imagens/7898142/7898142863972.webp
 7898142865044,Chocolate Arcor Tortuguita Baunilha 15.5g,Arcor,"15,5 g",a confirmar,,Comercial Oliveira,imagens/7898142/7898142865044.webp
 7898142865082,Chocolate Arcor Tortuguita Brigadeiro 15.5g,Arcor,"15,5 g",a confirmar,,Comercial Oliveira,imagens/7898142/7898142865082.webp
+7898142865730,Choc Arcor Tortuguita B Cookies 80g,,,a confirmar,,Comercial Oliveira,imagens/7898142/7898142865730.webp
+7898142865785,Choc Arcor Tortuguita Leite 80g,,,a confirmar,,Comercial Oliveira,imagens/7898142/7898142865785.webp
+7898142865808,Choc Arcor Tortuguita Confeit 80g,,,a confirmar,,Comercial Oliveira,imagens/7898142/7898142865808.webp
+7898142865983,Choc Arcor Insp 70 Caramelo Mas 80g,,,a confirmar,,Comercial Oliveira,imagens/7898142/7898142865983.webp
 7898142867154,Bombom Arcor Bon o Bon Beijinho 450g,Arcor,450 g,a confirmar,,Comercial Oliveira,imagens/7898142/7898142867154.webp
 7898205923650,Iogurte Verde Campo Lacfree Morango Zero Lactose 500g,Verde Campo,500 g,propria,,Comercial Oliveira,imagens/7898205/7898205923650.webp
 7898205923940,Iogurte Verde Campo Lacfree Banana Maçã e Mamão Zero Lactose 500g,Verde Campo,500 g,propria,,Comercial Oliveira,imagens/7898205/7898205923940.webp
