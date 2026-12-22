@@ -3281,6 +3281,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896235353249,Leite Colonia Original 100mL,,,a confirmar,,Comercial Oliveira,imagens/7896235/7896235353249.webp
 7896253401366,Rosquinha Recheada Rancheiro Baunilha 90g,Rancheiro,90 g,a confirmar,,Comercial Oliveira,imagens/7896253/7896253401366.webp
 7896253401397,Rosquinha Recheada Rancheiro Zero Lactose Chocolate 90g,Rancheiro,90 g,a confirmar,,Comercial Oliveira,imagens/7896253/7896253401397.webp
+7896253401489,Bisc Rancheiro Cream Cracker 300g,,,a confirmar,,Comercial Oliveira,imagens/7896253/7896253401489.webp
 7896253401557,Biscoito Wafer Rancheiro Morango 78g,Rancheiro,78 g,a confirmar,,Comercial Oliveira,imagens/7896253/7896253401557.webp
 7896253401564,Biscoito Wafer Vegano Recheio Chocolate Rancheiro Pacote 78g,Rancheiro,78 g,a confirmar,,Comercial Oliveira,imagens/7896253/7896253401564.webp
 7896253401571,Biscoito Wafer Rancheiro Baunilha 78g,Rancheiro,78 g,a confirmar,,Comercial Oliveira,imagens/7896253/7896253401571.webp
@@ -3300,14 +3301,25 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896259420002,Leite Cond Camponesa Semidesn 395g,,,a confirmar,,Comercial Oliveira,imagens/7896259/7896259420002.webp
 7896259421030,Leite UHT Integral Camponesa Origem Caixa com Tampa 1L,Camponesa,1 L,a confirmar,,Comercial Oliveira,imagens/7896259/7896259421030.webp
 7896259421719,Leite Camponesa Desn Lac Protei 1l,,,a confirmar,,Comercial Oliveira,imagens/7896259/7896259421719.webp
+7896262304351,Drops Mentos Fruit 14 37.5g,,,a confirmar,,Comercial Oliveira,imagens/7896262/7896262304351.webp
 7896273400011,Coalho Líquido Ha-La 200ml,Ha-La,200 ml,a confirmar,,Comercial Oliveira,imagens/7896273/7896273400011.webp
+7896274801312,Desinf Alpes Lavanda 2lts,,,a confirmar,,Comercial Oliveira,imagens/7896274/7896274801312.webp
+7896274801381,Desinf Alpes Floral 2lts,,,a confirmar,,Comercial Oliveira,imagens/7896274/7896274801381.webp
+7896286621267,Bala Ice Kiss Sortida 500g,,,a confirmar,,Comercial Oliveira,imagens/7896286/7896286621267.webp
+7896286621311,Bala Chita Macia Abacaxi 500g,,,a confirmar,,Comercial Oliveira,imagens/7896286/7896286621311.webp
+7896286621328,Bala Chita Macia Sortidas 500g,,,a confirmar,,Comercial Oliveira,imagens/7896286/7896286621328.webp
+7896286622448,Bala Sta Helena Pacoquita 500g,,,a confirmar,,Comercial Oliveira,imagens/7896286/7896286622448.webp
 7896290300011,Arroz Branco Prato Fino Tipo 1 5kg,Prato Fino,5 kg,a confirmar,,Comercial Oliveira,imagens/7896290/7896290300011.webp
 7896290300141,Arroz Branco Prato Fino Tipo 1 Longo Fino 2kg,Prato Fino,2 kg,a confirmar,,Comercial Oliveira,imagens/7896290/7896290300141.webp
 7896290300189,Arroz Prato Fino Tipo 1 1kg,,,a confirmar,,Comercial Oliveira,imagens/7896290/7896290300189.webp
 7896290300332,Arroz Prato Fino Parboilizado 5kg,,,a confirmar,,Comercial Oliveira,imagens/7896290/7896290300332.webp
 7896290300714,Arroz Integral Prato Fino Parboilizado 1kg,Prato Fino,1 kg,a confirmar,,Comercial Oliveira,imagens/7896290/7896290300714.webp
+7896292050020,Suco Magro Zero Uva 8g,,,a confirmar,,Comercial Oliveira,imagens/7896292/7896292050020.webp
+7896292050150,Suco Magro Zero Morango 8g,,,a confirmar,,Comercial Oliveira,imagens/7896292/7896292050150.webp
+7896292050600,Suco Magro Zero Maracuja 8g,,,a confirmar,,Comercial Oliveira,imagens/7896292/7896292050600.webp
 7896292300460,Ketchup Predilecta tradicional 400g,Predilecta,400 g,cosmos,,Bluesoft,imagens/7896292/7896292300460.webp
 7896292301832,Milho Predilecta No Vapor 170g,,,a confirmar,,Comercial Oliveira,imagens/7896292/7896292301832.webp
+7896292306646,Molho Tomate Sacciali 300g Sc,,,a confirmar,,Comercial Oliveira,imagens/7896292/7896292306646.webp
 7896292306806,Passata Rústica Sacciali 300g,Sacciali,300 g,a confirmar,,Comercial Oliveira,imagens/7896292/7896292306806.webp
 7896292307544,Molho Yakissoba Predilecta 300g,,,a confirmar,,Comercial Oliveira,imagens/7896292/7896292307544.webp
 7896292309005,Molho Tomate Predilecta Xadrez 300g,,,a confirmar,,Comercial Oliveira,imagens/7896292/7896292309005.webp
@@ -3334,10 +3346,16 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896292340503,Milho verde Predilecta lata 170g,Predilecta,170 g,a confirmar,,Mercopaulo,imagens/7896292/7896292340503.webp
 7896292341098,Milho Verde Predilecta 170g Sachê,Predilecta,170 g,a confirmar,,Comercial Oliveira,imagens/7896292/7896292341098.webp
 7896292360433,Maionese Predilecta A Clássica Sachê 200g,Predilecta,200 g,a confirmar,,Comercial Oliveira,imagens/7896292/7896292360433.webp
+7896292360464,Ketchup Predilecta Picante 400g,,,a confirmar,,Comercial Oliveira,imagens/7896292/7896292360464.webp
 7896292399839,Molho Salada Predilecta French 235mL,,,a confirmar,,Comercial Oliveira,imagens/7896292/7896292399839.webp
 7896301802923,Papel higiênico Cotton folha dupla 12 rolos 30m,Cotton,12 rolos de 30 m,cosmos,,Comercial Oliveira,imagens/7896301/7896301802923.webp
+7896306625190,Choc Trento Avela 29g,,,a confirmar,,Comercial Oliveira,imagens/7896306/7896306625190.webp
+7896306625237,Choc Trento Choc Ao Leite 29g,,,a confirmar,,Comercial Oliveira,imagens/7896306/7896306625237.webp
+7896306625251,Choc Trento Branco Dark 29g,,,a confirmar,,Comercial Oliveira,imagens/7896306/7896306625251.webp
 7896306625275,Chocolate Trento Dark 29g,Trento,29 g,a confirmar,,Comercial Oliveira,imagens/7896306/7896306625275.webp
+7896306625299,Choc Trento Duo Choc Branco Ao Leite 29g,,,a confirmar,,Comercial Oliveira,imagens/7896306/7896306625299.webp
 7896306625350,Chocolate Wafer Trento Maracujá 29g,Trento,29 g,a confirmar,,Comercial Oliveira,imagens/7896306/7896306625350.webp
+7896306625374,Choc Trento Torta Limao 29g,,,a confirmar,,Comercial Oliveira,imagens/7896306/7896306625374.webp
 7896311708314,Creatina Integralmedica 300g,,,a confirmar,,Comercial Oliveira,imagens/7896311/7896311708314.webp
 7896327511472,Gelatina Apti S Sabor C2 24g,,,a confirmar,,Comercial Oliveira,imagens/7896327/7896327511472.webp
 7896327513919,Gelatina Apti Zero Morango 12g,Apti,12 g,a confirmar,,Comercial Oliveira,imagens/7896327/7896327513919.webp
@@ -3353,6 +3371,8 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896327516231,Gelatina Apti Amora 20g,Apti,20 g,a confirmar,,Comercial Oliveira,imagens/7896327/7896327516231.webp
 7896330531085,Tempero completo Pirata com pimenta 500g,Pirata,500 g,cosmos-ampliada,,Comercial Oliveira,imagens/7896330/7896330531085.webp
 7896330532068,Tempero completo Pirata sem pimenta 300g,Pirata,300 g,cosmos-ampliada,,Comercial Oliveira,imagens/7896330/7896330532068.webp
+7896336002725,Pacoquita Sta Helena Diet 18g,,,a confirmar,,Comercial Oliveira,imagens/7896336/7896336002725.webp
+7896336012830,Pacoquita Sta Helena Trad Quad 18g,,,a confirmar,,Comercial Oliveira,imagens/7896336/7896336012830.webp
 7896336800789,"Coquetel de Vinho Cantina da Serra 1,5L",Cantina Da Serra,"1,5 L",a confirmar,,Comercial Oliveira,imagens/7896336/7896336800789.webp
 7896336803216,Bebida mista Syn Lemon Ice 300ml,Syn,300 ml,cosmos-ampliada,,Comercial Oliveira,imagens/7896336/7896336803216.webp
 7896336809973,Vodka Ice Syn Kiwi Pet 300ml,Syn,300 ml,a confirmar,,Comercial Oliveira,imagens/7896336/7896336809973.webp
@@ -3383,9 +3403,11 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896417203997,Macarrão Parafuso Vilma Sêmola 500g,Vilma,500 g,a confirmar,,Comercial Oliveira,imagens/7896417/7896417203997.webp
 7896417204000,Macarrão Penne Vilma Sêmola 500g,Vilma,500 g,a confirmar,,Comercial Oliveira,imagens/7896417/7896417204000.webp
 7896417204017,Macarrão com ovos Vilma Espaguete nº 8 500g,Vilma,500 g,a confirmar,,Mercopaulo,imagens/7896417/7896417204017.webp
+7896417204192,Mac Vilma C Ovos Ninho 3 500g,,,a confirmar,,Comercial Oliveira,imagens/7896417/7896417204192.webp
 7896417204239,Massa com Ovos Espaguete Linguine Vilma 500g,Vilma,500 g,a confirmar,,Comercial Oliveira,imagens/7896417/7896417204239.webp
 7896417204291,Massa com Ovos Espaguete Vilma n°10 500g,Vilma,500 g,a confirmar,,Comercial Oliveira,imagens/7896417/7896417204291.webp
 7896417204505,Mac Vilma C Ovos Caracol 500g,,,a confirmar,,Comercial Oliveira,imagens/7896417/7896417204505.webp
+7896417204604,Mac Vilma C Ovos Tubetti 500g,,,a confirmar,,Comercial Oliveira,imagens/7896417/7896417204604.webp
 7896417204635,Massa com Ovos Penne Vilma 500g,Vilma,500 g,a confirmar,,Comercial Oliveira,imagens/7896417/7896417204635.webp
 7896417204642,Massa com Ovos Vilma Parafuso 500g,Vilma,500 g,a confirmar,,Comercial Oliveira,imagens/7896417/7896417204642.webp
 7896417204666,Massa para Lasanha com Ovos Vilma Pacote 500g,Vilma,500 g,a confirmar,,Comercial Oliveira,imagens/7896417/7896417204666.webp
@@ -3423,6 +3445,8 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896417214405,Mistura para Bolo Vilma Leite Condensado 400g,Vilma,400 g,a confirmar,,Comercial Oliveira,imagens/7896417/7896417214405.webp
 7896417214436,Mistura para bolo Vilma floresta negra 400g,Vilma,400 g,a confirmar,,Mercopaulo,imagens/7896417/7896417214436.webp
 7896417222066,Macarrão Pai Nosso Semolão 1kg,Semolão,1 kg,cosmos,,Comercial Oliveira,imagens/7896417/7896417222066.webp
+7896417223834,Molho Alho Pirata 150mL,,,a confirmar,,Comercial Oliveira,imagens/7896417/7896417223834.webp
+7896417223865,Molho Pimenta Pirata 150mL,,,a confirmar,,Comercial Oliveira,imagens/7896417/7896417223865.webp
 7896417225142,Mist Bolo Vilma Festa Zero Ac 340g,,,a confirmar,,Comercial Oliveira,imagens/7896417/7896417225142.webp
 7896417294230,Biscoito Recheado Vilma Chocolate 120g,Vilma,120 g,a confirmar,,Comercial Oliveira,imagens/7896417/7896417294230.webp
 7896417294247,Biscoito Recheado Vilma Limão 120g,Vilma,120 g,a confirmar,,Comercial Oliveira,imagens/7896417/7896417294247.webp
@@ -3432,6 +3456,8 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896417294346,Biscoito Maisena Vilma 360g,Vilma,360 g,a confirmar,,Comercial Oliveira,imagens/7896417/7896417294346.webp
 7896417294391,Biscoito Wafer Vilma Limão 115g,Vilma,115 g,a confirmar,,Comercial Oliveira,imagens/7896417/7896417294391.webp
 7896417294858,Biscoito Wafer Vilma Chocolate 100g,Vilma,100 g,a confirmar,,Comercial Oliveira,imagens/7896417/7896417294858.webp
+7896423419276,Pastilhas m Ms Tubo Chocolate 30g,,,a confirmar,,Comercial Oliveira,imagens/7896423/7896423419276.webp
+7896423438772,Choc Mms Ao Leite Pouch 132g,,,a confirmar,,Comercial Oliveira,imagens/7896423/7896423438772.webp
 7896423438994,Chocolate Snickers Original 40g,Snickers,40 g,a confirmar,,Comercial Oliveira,imagens/7896423/7896423438994.webp
 7896423439014,Chocolate Snickers Dark Pacote 40g,Snickers,40 g,a confirmar,,Comercial Oliveira,imagens/7896423/7896423439014.webp
 7896423439038,Chocolate Branco Snickers Pacote 40g,Snickers,40 g,a confirmar,,Comercial Oliveira,imagens/7896423/7896423439038.webp
@@ -3448,20 +3474,36 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896434921133,Leite condensado semidesnatado Triângulo Mineiro TP 395g (foto refeita por IA),Triângulo Mineiro,395 g,a confirmar,,Mercopaulo,imagens/7896434/7896434921133.webp
 7896434921287,Creme de leite leve Triangulo Mineiro 200g,Triangulo Mineiro,200 g,cosmos,,Bluesoft,imagens/7896434/7896434921287.webp
 7896434921478,Creme Avela Triangulo 170g,,,a confirmar,,Comercial Oliveira,imagens/7896434/7896434921478.webp
+7896444210630,Fio Dental Hillo 125m Extra Fino,,,a confirmar,,Comercial Oliveira,imagens/7896444/7896444210630.webp
+7896444211118,Fio Dental Hillo Trad 100m,,,a confirmar,,Comercial Oliveira,imagens/7896444/7896444211118.webp
+7896444211132,Fita Dental Hillo 100m,,,a confirmar,,Comercial Oliveira,imagens/7896444/7896444211132.webp
 7896447508567,Refrigerante Tropical Minas Uva 2L,Tropical,2 L,a confirmar,,Comercial Oliveira,imagens/7896447/7896447508567.webp
 7896486100012,Aperitivo Jurubeba Leão do Norte 600ml,Leão do Norte,600 ml,a confirmar,,Comercial Oliveira,imagens/7896486/7896486100012.webp
+7896490288775,Flocao Dona Clara Premium 500g,,,a confirmar,,Comercial Oliveira,imagens/7896490/7896490288775.webp
 7896505600011,Fubá Anchieta Mimoso 1kg,Anchieta,1 kg,a confirmar,,Comercial Oliveira,imagens/7896505/7896505600011.webp
 7896505600158,Milho para Pipoca Anchieta 500g,Anchieta,500 g,a confirmar,,Comercial Oliveira,imagens/7896505/7896505600158.webp
 7896505600172,Canjiquinha Anchieta 500g,Anchieta,500 g,a confirmar,,Comercial Oliveira,imagens/7896505/7896505600172.webp
+7896505600189,Canjica Branca Anchieta 500g,,,a confirmar,,Comercial Oliveira,imagens/7896505/7896505600189.webp
 7896505600219,Amendoim Anchieta branco 500g,Anchieta,500 g,cosmos-ampliada,,Comercial Oliveira,imagens/7896505/7896505600219.webp
 7896505600325,Amendoim Anchieta Torrado 500g,,,a confirmar,,Comercial Oliveira,imagens/7896505/7896505600325.webp
+7896505600967,Molho Anchieta 3 em 1 400g,,,a confirmar,,Comercial Oliveira,imagens/7896505/7896505600967.webp
+7896512905222,Sabonete Granado Trad 90g,,,a confirmar,,Comercial Oliveira,imagens/7896512/7896512905222.webp
+7896512909732,Sabonete Phebo Amazonian 90g,,,a confirmar,,Comercial Oliveira,imagens/7896512/7896512909732.webp
+7896512909770,Sabonete Phebo Naturelle 90g,,,a confirmar,,Comercial Oliveira,imagens/7896512/7896512909770.webp
 7896512909787,Sabonete Barra Vegetal Odor de Rosas Phebo Envoltório 90g,Phebo,90 g,a confirmar,,Comercial Oliveira,imagens/7896512/7896512909787.webp
+7896512936622,Sabonete Phebo Lima Persia 90g,,,a confirmar,,Comercial Oliveira,imagens/7896512/7896512936622.webp
 7896536500038,Pêssego em calda Schramm 450g,Schramm,450 g,cosmos,,Comercial Oliveira,imagens/7896536/7896536500038.webp
 7896565005078,Gulão Assado Sabor Requeijão 120g,Gulão,120 g,a confirmar,,Comercial Oliveira,imagens/7896565/7896565005078.webp
 7896565005375,Salgadinho Gulão Assado Presunto Fabitos 120g,Gulão,120 g,a confirmar,,Comercial Oliveira,imagens/7896565/7896565005375.webp
 7896565005412,Salgadinho Gulão Cebola e Salsa 120g,Gulão,120 g,a confirmar,,Comercial Oliveira,imagens/7896565/7896565005412.webp
 7896565005603,Salgadinho Concha Sabor Churrasco Gulão Assado Pacote 120g,Gulão,120 g,a confirmar,,Comercial Oliveira,imagens/7896565/7896565005603.webp
+7896565007218,Salg Gulozitos Gulao Queijo N 50g,,,a confirmar,,Comercial Oliveira,imagens/7896565/7896565007218.webp
+7896565007959,Salg Gulozitos Gulao Queijo Nacho 300g,,,a confirmar,,Comercial Oliveira,imagens/7896565/7896565007959.webp
+7896565008956,Salg Gulao Chedar Bacon 120g,,,a confirmar,,Comercial Oliveira,imagens/7896565/7896565008956.webp
+7896569700511,Agua Sanit Marina 5l,,,a confirmar,,Comercial Oliveira,imagens/7896569/7896569700511.webp
 7896569703024,Água Sanitária Marina 2L,Marina,2 L,a confirmar,,Comercial Oliveira,imagens/7896569/7896569703024.webp
+7896569705431,Cloro Marina 2lts,,,a confirmar,,Comercial Oliveira,imagens/7896569/7896569705431.webp
+7896569710169,Amaciante Marina Prazer 2l,,,a confirmar,,Comercial Oliveira,imagens/7896569/7896569710169.webp
 7896581300034,HAMBURGUER PIF PAF CX 672GR BOVINO,Pif Paf,672 g,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,imagens/7896581/7896581300034.webp
 7896581300188,ASA DE FRANGO PIF PAF BJ 1KG,Pif Paf,1 kg,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,imagens/7896581/7896581300188.webp
 7896581300218,CORACAO FRANGO PIF PAF BJ 1KG,Pif Paf,1 kg,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,imagens/7896581/7896581300218.webp
@@ -3520,6 +3562,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896581353863,Apresuntado Pif Paf 180g Fatiado,,,a confirmar,,Comercial Oliveira,imagens/7896581/7896581353863.webp
 7896581354105,FILE DE PEITO PIF PAF IQF 1KG,Pif Paf,1 kg,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,imagens/7896581/7896581354105.webp
 7896581354112,COXINHA ASA PIF PAF IQF 700G S.TEMP,Pif Paf,700 g,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,imagens/7896581/7896581354112.webp
+7896581354129,Sobrecoxa Pif Paf Iqf 1kg,,,a confirmar,,Comercial Oliveira,imagens/7896581/7896581354129.webp
 7896581354150,COXA DE FRANGO PIF PAF IQF 1KG,Pif Paf,1 kg,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,imagens/7896581/7896581354150.webp
 7896581354457,ANEIS DE CEBOLA PIF PAF 400GR,Pif Paf,400 g,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,imagens/7896581/7896581354457.webp
 7896581354907,LING.PIF PAF MINEIRA PORCO 800G PIM,Pif Paf,800 g,industria,"Pif Paf, portal PackShelf para clientes",Rede Valente,imagens/7896581/7896581354907.webp
@@ -3558,11 +3601,15 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896590801256,Leite Cemil Desnatado 1lt,,,a confirmar,,Comercial Oliveira,imagens/7896590/7896590801256.webp
 7896590801263,Bebida Láctea Chocomil Cemil 1L,Cemil,1 L,a confirmar,,Comercial Oliveira,imagens/7896590/7896590801263.webp
 7896590802123,Bebida Láctea Cemil Chocomil Chocolate 200ml,Cemil,200 ml,a confirmar,,Comercial Oliveira,imagens/7896590/7896590802123.webp
+7896590806039,Creme Leite Cemil 200grs,,,a confirmar,,Comercial Oliveira,imagens/7896590/7896590806039.webp
 7896590809023,Vitamina Vitamil Frutas 200ml,Cemil,200 ml,a confirmar,,Comercial Oliveira,imagens/7896590/7896590809023.webp
 7896590809122,Bebida Lactea Morango Cemil 200mL,,,a confirmar,,Comercial Oliveira,imagens/7896590/7896590809122.webp
 7896590817035,Leite Condensado Cemil 395g,Cemil,395 g,a confirmar,,Comercial Oliveira,imagens/7896590/7896590817035.webp
+7896602900021,Amendoim Pacha Graos Vermelho 500g,,,a confirmar,,Comercial Oliveira,imagens/7896602/7896602900021.webp
+7896602900038,Canjica Branca Pacha 500g,,,a confirmar,,Comercial Oliveira,imagens/7896602/7896602900038.webp
 7896602900069,Farinha de Rosca Pachá 500g,Pachá,500 g,a confirmar,,Comercial Oliveira,imagens/7896602/7896602900069.webp
 7896602900076,Farinha De Mandioca Crua Pachá 1kg,Pachá,1 kg,a confirmar,,Comercial Oliveira,imagens/7896602/7896602900076.webp
+7896602900205,Trigo Quibe Pacha 500g,,,a confirmar,,Comercial Oliveira,imagens/7896602/7896602900205.webp
 7896602900212,Milho De Pipoca Tradicional 500g Pacha,Pachá,500 g,a confirmar,,Comercial Oliveira,imagens/7896602/7896602900212.webp
 7896602900236,Farinha de Mandioca Pachá Torrada 1kg,Pachá,1 kg,a confirmar,,Comercial Oliveira,imagens/7896602/7896602900236.webp
 7896602900304,Amendoim Torrado Pachá 500g,Pachá,500 g,a confirmar,,Comercial Oliveira,imagens/7896602/7896602900304.webp
@@ -3571,6 +3618,9 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896602900526,Amendoim Branco Cru Pachá 500g,Pachá,500 g,a confirmar,,Comercial Oliveira,imagens/7896602/7896602900526.webp
 7896602900571,Farofa de Mandioca Temperada Pachá 300g,Pachá,300 g,a confirmar,,Comercial Oliveira,imagens/7896602/7896602900571.webp
 7896602900588,Farofa Pachá de Milho Temperada Pacote 300g,Pachá,300 g,a confirmar,,Comercial Oliveira,imagens/7896602/7896602900588.webp
+7896602901004,Pipoca Micro Pacha Manteiga 100g,,,a confirmar,,Comercial Oliveira,imagens/7896602/7896602901004.webp
+7896602901011,Pipoca Micro Pacha Natural 100g,,,a confirmar,,Comercial Oliveira,imagens/7896602/7896602901011.webp
+7896602901059,Pipoca Micro Pacha Queijo 100g,,,a confirmar,,Comercial Oliveira,imagens/7896602/7896602901059.webp
 7896602902568,Feijão Preto Pachá 1kg,Pachá,1 kg,a confirmar,,Comercial Oliveira,imagens/7896602/7896602902568.webp
 7896602908973,Feijão Carioca Pachá 1kg,Pachá,1 kg,a confirmar,,Comercial Oliveira,imagens/7896602/7896602908973.webp
 7896679226833,Removedor de Esmalte Ideal 100ml Com Acetona,Ideal,100 ml,a confirmar,,Comercial Oliveira,imagens/7896679/7896679226833.webp
