@@ -1,0 +1,6 @@
+descricao: Cerveja Wienbier 58 Vinho 710mL
+marca: 
+conteudo: 
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
