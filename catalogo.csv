@@ -49,6 +49,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 4005808257669,Desod Nivea Roll On Pearl Beaut 50m,,,a confirmar,,Comercial Oliveira,imagens/4005808/4005808257669.webp
 4005808309436,Hid Nivea Milk 200mL,,,a confirmar,,Comercial Oliveira,imagens/4005808/4005808309436.webp
 4005808315697,Hid Nivea Milk 400mL,,,a confirmar,,Comercial Oliveira,imagens/4005808/4005808315697.webp
+4005808808281,Sabonete Liq Nivea Oleo Banho 200mL,,,a confirmar,,Comercial Oliveira,imagens/4005808/4005808808281.webp
 4005808837311,Desod Nivea Aero Pearl Beauty 150mL,,,a confirmar,,Comercial Oliveira,imagens/4005808/4005808837311.webp
 4005900036704,Desod Nivea Roll On Fem B White 50,,,a confirmar,,Comercial Oliveira,imagens/4005900/4005900036704.webp
 4005900036759,Desod Nivea Roll On m Invisible 50m,,,a confirmar,,Comercial Oliveira,imagens/4005900/4005900036759.webp
@@ -69,6 +70,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 4005900807854,Sabonete Nivea Pure Milk Sensitive 90g,,,a confirmar,,Comercial Oliveira,imagens/4005900/4005900807854.webp
 4005900807861,Sabonete Nivea Pure Milk Fresh 90g,,,a confirmar,,Comercial Oliveira,imagens/4005900/4005900807861.webp
 4005900916129,Sabonete Nivea 3em1 Antibact 85g,,,a confirmar,,Comercial Oliveira,imagens/4005900/4005900916129.webp
+4006000181943,Desod Nivea Roll On Uniformiza 50mL,,,a confirmar,,Comercial Oliveira,imagens/4006000/4006000181943.webp
 5000265001335,Whisky White Horse 1000mL,,,a confirmar,,Comercial Oliveira,imagens/5000265/5000265001335.webp
 5000265101042,Whisky White Horse 500mL,,,a confirmar,,Comercial Oliveira,imagens/5000265/5000265101042.webp
 5000267013602,Whisky Red Label 1lt,,,a confirmar,,Comercial Oliveira,imagens/5000267/5000267013602.webp
@@ -100,8 +102,11 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7500435107761,Esc Dental Oral B Indic 2x1 40 Mc,,,a confirmar,,Comercial Oliveira,imagens/7500435/7500435107761.webp
 7500435113823,Esc Dental Oral B Clean Color Familia C4,,,a confirmar,,Comercial Oliveira,imagens/7500435/7500435113823.webp
 7500435122764,Cr Dental Oral B 4em1 70g,,,a confirmar,,Comercial Oliveira,imagens/7500435/7500435122764.webp
+7500435125307,Cond Pantene Brilho Extremo 175mL,,,a confirmar,,Comercial Oliveira,imagens/7500435/7500435125307.webp
 7500435125383,Sh Pantene Hidratacao 175mL,,,a confirmar,,Comercial Oliveira,imagens/7500435/7500435125383.webp
 7500435125413,Cond Pantene Liso Extremo 175mL,,,a confirmar,,Comercial Oliveira,imagens/7500435/7500435125413.webp
+7500435125420,Sh Pantene Liso Extremo 175mL,,,a confirmar,,Comercial Oliveira,imagens/7500435/7500435125420.webp
+7500435125451,Cond Pantene Restauracao 175mL,,,a confirmar,,Comercial Oliveira,imagens/7500435/7500435125451.webp
 7500435127226,Absorv Always Sp Seca C Abas C8,,,a confirmar,,Comercial Oliveira,imagens/7500435/7500435127226.webp
 7500435127240,Absorv Always Sp Suave C Abas C8,,,a confirmar,,Comercial Oliveira,imagens/7500435/7500435127240.webp
 7500435127271,Absorv Always Sp Suave S Abas C8,,,a confirmar,,Comercial Oliveira,imagens/7500435/7500435127271.webp
@@ -121,6 +126,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7500435160087,Amaciante Downy Conc Mistico 450mL,,,a confirmar,,Comercial Oliveira,imagens/7500435/7500435160087.webp
 7500435171083,Esc Dental Oral B Advanced 5 Acoes Carvao Macia C2,,,a confirmar,,Comercial Oliveira,imagens/7500435/7500435171083.webp
 7500435190633,Absorv Always Sp Suave C Abas C10,,,a confirmar,,Comercial Oliveira,imagens/7500435/7500435190633.webp
+7500435196994,Cond Pantene Colageno 150mL,,,a confirmar,,Comercial Oliveira,imagens/7500435/7500435196994.webp
 7500435201285,Amaciante Downy Conc Brisa Intenso 1l,,,a confirmar,,Comercial Oliveira,imagens/7500435/7500435201285.webp
 7500435201292,Amaciante Downy Conc Brisa Verao 500mL,,,a confirmar,,Comercial Oliveira,imagens/7500435/7500435201292.webp
 7500435204415,Esc Dental Oral B Indicator B 2x1,,,a confirmar,,Comercial Oliveira,imagens/7500435/7500435204415.webp
@@ -132,12 +138,14 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7501001104191,Esc Dental Oral B 40 Macia 3x2,,,a confirmar,,Comercial Oliveira,imagens/7501001/7501001104191.webp
 7501007413105,Cond Pantene Hidratacao 400mL,,,a confirmar,,Comercial Oliveira,imagens/7501007/7501007413105.webp
 7501007413921,Sh Pantene Hidratacao 400mL,,,a confirmar,,Comercial Oliveira,imagens/7501007/7501007413921.webp
+7501007457789,Sh Pantene Brilho Extremo 200mL,,,a confirmar,,Comercial Oliveira,imagens/7501007/7501007457789.webp
 75058845,Desod Rexona Roll On Antibac I 50mL,,,a confirmar,,Comercial Oliveira,imagens/7505884/75058845.webp
 75058852,Desod Rexona Roll On m Antib I 50mL,,,a confirmar,,Comercial Oliveira,imagens/7505885/75058852.webp
 7506195143834,Amaciante Downy Conc Brisa V 500mL,,,a confirmar,,Comercial Oliveira,imagens/7506195/7506195143834.webp
 7506195143858,Amaciante Downy Conc Lirios 500mL,,,a confirmar,,Comercial Oliveira,imagens/7506195/7506195143858.webp
 7506195143872,Amaciante Downy concentrado Frescor da Primavera 500ml,Downy,500 ml,a confirmar,,Mercopaulo,imagens/7506195/7506195143872.webp
 7506295388487,Cr Dental Oral B 3dwhite 70g,,,a confirmar,,Comercial Oliveira,imagens/7506295/7506295388487.webp
+7506306214972,Desod Rexona Aero Clinical Clean 91,,,a confirmar,,Comercial Oliveira,imagens/7506306/7506306214972.webp
 7506306214989,Desod Rexona Aero Clinical Classic 91g,,,a confirmar,,Comercial Oliveira,imagens/7506306/7506306214989.webp
 7506306241183,Desodorante Aerossol Dove Original 87g,Dove,87 g,a confirmar,,Comercial Oliveira,imagens/7506306/7506306241183.webp
 7506306244184,Desod Rexona Aero Men Ant Invis 90g,,,a confirmar,,Comercial Oliveira,imagens/7506306/7506306244184.webp
@@ -163,6 +171,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7509546700434,Cr Dental Colgate Luminous White 70g,,,a confirmar,,Comercial Oliveira,imagens/7509546/7509546700434.webp
 7509546701059,Cr Dental Sorriso Kilynos 90g,,,a confirmar,,Comercial Oliveira,imagens/7509546/7509546701059.webp
 7509546702605,Creme Dental Colgate Total Prevenção Ativa Original Mint 90g,Colgate,90 g,a confirmar,,Comercial Oliveira,imagens/7509546/7509546702605.webp
+7509546703404,Enx Bucal Colgate Plax Melancia 500mL,,,a confirmar,,Comercial Oliveira,imagens/7509546/7509546703404.webp
 7622202281488,"Trident Gamers Acid Berry 48,3g",,,a confirmar,,Comercial Oliveira,imagens/7622202/7622202281488.webp
 7622202288913,Choc Lacta Recheados Ao Leite Caramelo 104g,,,a confirmar,,Comercial Oliveira,imagens/7622202/7622202288913.webp
 7622202288937,Choc Lacta Recheados Laka Caramelo 104g,,,a confirmar,,Comercial Oliveira,imagens/7622202/7622202288937.webp
@@ -190,6 +199,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7622210570086,Bombom Sonho Valsa Crocante 25g,,,a confirmar,,Comercial Oliveira,imagens/7622210/7622210570086.webp
 7622210570116,Bombom Ouro Branco Crocante 25g,,,a confirmar,,Comercial Oliveira,imagens/7622210/7622210570116.webp
 7622210570376,Trident Senses Melancia Mint 54g 28un,,,a confirmar,,Comercial Oliveira,imagens/7622210/7622210570376.webp
+7622210570406,Trident Senses Morango Lime 54g C28,,,a confirmar,,Comercial Oliveira,imagens/7622210/7622210570406.webp
 7622210571496,Refresco em Pó Goiaba Tang Pacote 18g,Tang,18 g,a confirmar,,Comercial Oliveira,imagens/7622210/7622210571496.webp
 7622210571526,Suco em Pó Tang Manga 18g,Tang,18 g,a confirmar,,Comercial Oliveira,imagens/7622210/7622210571526.webp
 7622210571540,Suco em Pó Tang Limão 18g,Tang,18 g,a confirmar,,Comercial Oliveira,imagens/7622210/7622210571540.webp
@@ -238,6 +248,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7622300989408,Bisc Oreo Milkshake Morango 90g,,,a confirmar,,Comercial Oliveira,imagens/7622300/7622300989408.webp
 7622300990701,Biscoito salgado Club Social Original 144g,Club Social,144 g,a confirmar,,Comercial Oliveira,imagens/7622300/7622300990701.webp
 7622300992293,Bisc Club Social Int Tradic 144g,,,a confirmar,,Comercial Oliveira,imagens/7622300/7622300992293.webp
+7702018037865,Carga Gillette Mach 3 Sensitive C2,,,a confirmar,,Comercial Oliveira,imagens/7702018/7702018037865.webp
 7702035833808,Listerine Cuidado Total 500mL,,,a confirmar,,Comercial Oliveira,imagens/7702035/7702035833808.webp
 7790070218216,Azeite de Oliva Extra Virgem Cocinero Pet 500ml,Cocinero,500 ml,a confirmar,,Comercial Oliveira,imagens/7790070/7790070218216.webp
 7790070225580,Azeite Cocinero Extra Virgem 250mL,,,a confirmar,,Comercial Oliveira,imagens/7790070/7790070225580.webp
@@ -286,6 +297,8 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7861002900117,Bombom Ferrero Rocher 100g Caixa,,,a confirmar,,Comercial Oliveira,imagens/7861002/7861002900117.webp
 78905351,Cerveja Antarctica Original 600mL Garrafa,,,a confirmar,,Comercial Oliveira,imagens/7890535/78905351.webp
 78905498,Cerveja Heineken 600mL Garrafa,,,a confirmar,,Comercial Oliveira,imagens/7890549/78905498.webp
+7890704808131,Sabonete Liq Intimo Nivea Nat 250mL,,,a confirmar,,Comercial Oliveira,imagens/7890704/7890704808131.webp
+7890704810516,Sabonete Liq Intimo Nivea Sua 250mL,,,a confirmar,,Comercial Oliveira,imagens/7890704/7890704810516.webp
 78907850,Locao Hid Paixao Inspiradora 200mL,,,a confirmar,,Comercial Oliveira,imagens/7890785/78907850.webp
 78908901,Refrigerante Coca-Cola Garrafa 200ml,Coca-Cola,200 ml,a confirmar,,Comercial Oliveira,imagens/7890890/78908901.webp
 78909434,Bombom Ferrero Rocher C3,,,a confirmar,,Comercial Oliveira,imagens/7890943/78909434.webp
@@ -293,9 +306,11 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891000003404,Leite Po Ninho Fases 3+ 400g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000003404.webp
 7891000011294,Mucilon Milho 400g Lata,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000011294.webp
 7891000029329,Cafe Sol Nescafe Tradicao 100g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000029329.webp
+7891000040898,Mucilon Aveia Arroz Lata 400g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000040898.webp
 7891000050880,Matinal Snow Flakes Nestle 120g Sac,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000050880.webp
 7891000051436,Bisc Passatempo Leite 150g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000051436.webp
 7891000062661,Leite Po Ninho Fases 1+ 800g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000062661.webp
+7891000062760,Nestogeno Nestle 2 800g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000062760.webp
 7891000065440,Leite Cond Moca Nestle Caixa 395g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000065440.webp
 7891000070444,Leite Ferm Nestle Chamyto 450g C6,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000070444.webp
 7891000070673,Matinal Nestle Nescau 120g Sache,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000070673.webp
@@ -310,6 +325,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891000099032,Farinha Lactea Nestle 210g Sache,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000099032.webp
 7891000100103,Leite Condensado Integral Moça Lata 395g,Nestlé,395 g,a confirmar,,Comercial Oliveira,imagens/7891000/7891000100103.webp
 7891000101506,Leite Po Molico Desnatado 280g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000101506.webp
+7891000101674,Neston Nestle Maca Banan Mamao 210g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000101674.webp
 7891000102626,Aveia Flocos Finos Nestle 170g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000102626.webp
 7891000102640,Aveia Flocos Nestle 170g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000102640.webp
 7891000103852,Iogurte Nestle Ninho Maca B 170g Ga,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000103852.webp
@@ -353,12 +369,15 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891000285848,Caldo Maggi Galinha Po 35g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000285848.webp
 7891000289709,Bisc Nesfit Cacau Avela 140g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000289709.webp
 7891000289747,Bisc Nesfit Maca Canela 140g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000289747.webp
+7891000304020,Creme Cebola C Bacon Maggi 61g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000304020.webp
 7891000304556,Bisc Nesfit Cacau Cereais 160g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000304556.webp
 7891000305775,Iogurte Nestle Molico Desn Mor 850g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000305775.webp
 7891000305812,Iogurte Nestle Molico 0 Lact 170g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000305812.webp
 7891000307083,Nescafe Tradicao Forte Sache 40g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000307083.webp
+7891000307120,Nescafe Original Ext Forte Sac 40g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000307120.webp
 7891000317396,Leite condensado Moça zero lactose 395g,Moça,395 g,a confirmar,,Comercial Oliveira,imagens/7891000/7891000317396.webp
 7891000319505,Mucilon Multicereais 180g Sache,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000319505.webp
+7891000319543,Mucilon Arroz e Aveia Integral 180g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000319543.webp
 7891000319581,Mucilon Milho 180g Sache,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000319581.webp
 7891000319628,Mucilon Arroz Sache 180g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000319628.webp
 7891000325858,Leite Pó Ninho Integral Lata 380g,Nestlé,380 g,a confirmar,,Comercial Oliveira,imagens/7891000/7891000325858.webp
@@ -389,6 +408,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891000368992,Choc Nestle Classic Duo Choc 80g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000368992.webp
 7891000369098,Choc Nestle Classic Leite 80g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000369098.webp
 7891000369340,Farinha Lactea Nestle 160g Sache,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000369340.webp
+7891000372043,Matinal Nestle Extra Cacau 170g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000372043.webp
 7891000372548,Wafer Nestle Galak 110g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000372548.webp
 7891000372586,Wafer Bono Nestle Chocolate 110g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000372586.webp
 7891000376768,Biscoito recheado Negresco chocolate com recheio baunilha Nestlé 90g,Nestlé,90g,a confirmar,,Diego,imagens/7891000/7891000376768.webp
@@ -408,6 +428,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891000395943,Leite Po Ninho Integral 575g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000395943.webp
 7891000395981,Leite Po Ninho Integral Instantaneo 575g Sache,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000395981.webp
 7891000396599,Leite Po Ninho Integral 350g Sache,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000396599.webp
+7891000396919,Matinal Nestle Kitkat 90g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000396919.webp
 7891000410707,Chocolate Nestlé Alpino tablete 80g,Nestle,80 g,a confirmar,,Comercial Oliveira,imagens/7891000/7891000410707.webp
 7891000412855,Achocolatado Pó Nescau Lata 350g,Nescau,350 g,a confirmar,,Comercial Oliveira,imagens/7891000/7891000412855.webp
 7891000422083,Choc Nestle Chocotrio Avela 90g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000422083.webp
@@ -429,6 +450,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891000502303,Amaciante Carne Maggi 120g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000502303.webp
 7891000530603,Sopa Maggi Cebola 68g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000530603.webp
 7891000538500,Creme Cebola Maggi 68g,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000538500.webp
+7891000582008,Sopao Maggi Galinha 200grs,,,a confirmar,,Comercial Oliveira,imagens/7891000/7891000582008.webp
 78910041,Pastilha Garoto Hortelã 17g,Garoto,17 g,a confirmar,,Comercial Oliveira,imagens/7891004/78910041.webp
 7891008114126,Bombom Serenata 825g,,,a confirmar,,Comercial Oliveira,imagens/7891008/7891008114126.webp
 7891008121193,Bombom Garoto Caribe 28g,Garoto,28 g,a confirmar,,Comercial Oliveira,imagens/7891008/7891008121193.webp
@@ -471,6 +493,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891010973483,Absorv S Livre Adapt C Abas Pg7lv8,,,a confirmar,,Comercial Oliveira,imagens/7891010/7891010973483.webp
 7891010973902,Listerine Zero Alcool 250mL,,,a confirmar,,Comercial Oliveira,imagens/7891010/7891010973902.webp
 7891010974312,Listerine Cool Mint Suave Zero 500m,,,a confirmar,,Comercial Oliveira,imagens/7891010/7891010974312.webp
+7891010987770,Listerine Zero Alcool Anticaries 250mL,,,a confirmar,,Comercial Oliveira,imagens/7891010/7891010987770.webp
 7891021001885,Filtro de Papel Original Melitta 102 Caixa 30 Unidades,Melitta,30 unidades,a confirmar,,Comercial Oliveira,imagens/7891021/7891021001885.webp
 7891021001946,Filtro de Papel Original Melitta 103 Caixa 30 Unidades,Melitta,30 unidades,a confirmar,,Comercial Oliveira,imagens/7891021/7891021001946.webp
 7891021005043,Café Melitta Tradicional 500g,Melitta,500 g,a confirmar,,Comercial Oliveira,imagens/7891021/7891021005043.webp
@@ -496,10 +519,12 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891024034828,Sabonete em Barra Palmolive Naturals Toque Nutritivo Framboesa e Amora 85g,Palmolive,85 g,a confirmar,,Comercial Oliveira,imagens/7891024/7891024034828.webp
 7891024034880,Sabonete Palmolive Naturals Esfoliacao Delicada 85g,Palmolive,85 g,cosmos,,Bluesoft,imagens/7891024/7891024034880.webp
 7891024034910,Sabonete Protex Aveia Prebiotico 85g,,,a confirmar,,Comercial Oliveira,imagens/7891024/7891024034910.webp
+7891024034941,Sabonete Protex Suave 85g,,,a confirmar,,Comercial Oliveira,imagens/7891024/7891024034941.webp
 7891024034996,Sabonete Protex Balance Saudavel 85g,,,a confirmar,,Comercial Oliveira,imagens/7891024/7891024034996.webp
 7891024035047,Sabonete Protex Limp Profunda 85g,,,a confirmar,,Comercial Oliveira,imagens/7891024/7891024035047.webp
 7891024035078,Sabonete Protex Cream 85g,,,a confirmar,,Comercial Oliveira,imagens/7891024/7891024035078.webp
 7891024035139,Sabonete Protex Nutri Glicerina Vitamina e 85g,,,a confirmar,,Comercial Oliveira,imagens/7891024/7891024035139.webp
+7891024035191,Sabonete Protex Complete 85g,,,a confirmar,,Comercial Oliveira,imagens/7891024/7891024035191.webp
 7891024035207,Sabonete em Barra Protex Antibacteriano Ômega 3 85g,Protex,85 g,a confirmar,,Comercial Oliveira,imagens/7891024/7891024035207.webp
 7891024035214,Sabonete em Barra Protex Antibacteriano Macadâmia 85g,Protex,85 g,a confirmar,,Comercial Oliveira,imagens/7891024/7891024035214.webp
 7891024035580,Sabonete em Barra Palmolive Naturals Nutrição Esfoliante Jasmim e Manteiga de Cacau 150g,Palmolive,150 g,a confirmar,,Comercial Oliveira,imagens/7891024/7891024035580.webp
@@ -523,7 +548,10 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891024135020,Creme Dental Colgate Total 12 Whitening 90g,Colgate,90 g,a confirmar,,Comercial Oliveira,imagens/7891024/7891024135020.webp
 7891024135310,Creme Dental Colgate Total 12 Advanced Fresh 90g,Colgate,90 g,a confirmar,,Comercial Oliveira,imagens/7891024/7891024135310.webp
 7891024171639,Sh Palmolive Maciez Prol 350mL,,,a confirmar,,Comercial Oliveira,imagens/7891024/7891024171639.webp
+7891024174036,Sh Palmolive Anti Armado 350mL,,,a confirmar,,Comercial Oliveira,imagens/7891024/7891024174036.webp
+7891024174135,Sh Palmolive Kids Todos Tipos 350mL,,,a confirmar,,Comercial Oliveira,imagens/7891024/7891024174135.webp
 7891024174210,Sh Palmolive Ceramidas 350mL,,,a confirmar,,Comercial Oliveira,imagens/7891024/7891024174210.webp
+7891024174715,Cond Palmolive Ceramidas 350mL,,,a confirmar,,Comercial Oliveira,imagens/7891024/7891024174715.webp
 7891024184509,Esc Dental Colgate Classic C Macia,,,a confirmar,,Comercial Oliveira,imagens/7891024/7891024184509.webp
 7891024184608,Esc Dental Colgate Classic Clean Md,,,a confirmar,,Comercial Oliveira,imagens/7891024/7891024184608.webp
 7891024193006,Desinf Pinho Sol Lavanda 500mL,,,a confirmar,,Comercial Oliveira,imagens/7891024/7891024193006.webp
@@ -554,11 +582,13 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891025200680,Sobremesa Danone Danette Chocolate Branco 360g,,,a confirmar,,Comercial Oliveira,imagens/7891025/7891025200680.webp
 7891031409404,Ketchup Hemmer Trad 320g,,,a confirmar,,Comercial Oliveira,imagens/7891031/7891031409404.webp
 7891032012207,Ervilha Ole Lata 170grs,,,a confirmar,,Comercial Oliveira,imagens/7891032/7891032012207.webp
+7891032016403,Figo Calda Ole 450grs,,,a confirmar,,Comercial Oliveira,imagens/7891032/7891032016403.webp
 7891032018353,Marmelada Ole 700grs,,,a confirmar,,Comercial Oliveira,imagens/7891032/7891032018353.webp
 7891033545957,Kit Siage Sh Cond Hair Plastia 375mL,,,a confirmar,,Comercial Oliveira,imagens/7891033/7891033545957.webp
 7891033545964,Kit Siage Sh Cond Liso Intenso 375mL,,,a confirmar,,Comercial Oliveira,imagens/7891033/7891033545964.webp
 7891033545995,Kit Siage Sh Cond Glow Expert 375mL,,,a confirmar,,Comercial Oliveira,imagens/7891033/7891033545995.webp
 7891035001413,Veja Multi Uso Banheiro Ant 500mL,,,a confirmar,,Comercial Oliveira,imagens/7891035/7891035001413.webp
+7891035002458,Inset Aero Sbp Anti Aedes Aegypti 360mL,,,a confirmar,,Comercial Oliveira,imagens/7891035/7891035002458.webp
 7891035002540,Veja Limpeza Pesada Fusion Limao 500mL,,,a confirmar,,Comercial Oliveira,imagens/7891035/7891035002540.webp
 7891035002670,Inset Aero Sbp Magnetica 360mL,,,a confirmar,,Comercial Oliveira,imagens/7891035/7891035002670.webp
 7891035002793,Veja Multi Uso Marcante Envo 500mL,,,a confirmar,,Comercial Oliveira,imagens/7891035/7891035002793.webp
@@ -584,9 +614,11 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891035990557,Veja Multi Uso Power Fusion Laranja 500mL,,,a confirmar,,Comercial Oliveira,imagens/7891035/7891035990557.webp
 7891035990571,Veja Multi Uso Power Fusion Limao 500mL,,,a confirmar,,Comercial Oliveira,imagens/7891035/7891035990571.webp
 7891035990922,Inset Aero Sbp Argypti 450mL,,,a confirmar,,Comercial Oliveira,imagens/7891035/7891035990922.webp
+7891035991134,Bom Ar Wick Aroma Sen Romance 360mL,,,a confirmar,,Comercial Oliveira,imagens/7891035/7891035991134.webp
 7891037000322,Cr Pentear Seda Cachos Comp 300mL,,,a confirmar,,Comercial Oliveira,imagens/7891037/7891037000322.webp
 7891037006324,Gel Dental Closeup Eucalyptus 90g,,,a confirmar,,Comercial Oliveira,imagens/7891037/7891037006324.webp
 7891037010048,Cr Pentear Seda Liso Perfeito 300mL,,,a confirmar,,Comercial Oliveira,imagens/7891037/7891037010048.webp
+7891037144705,Cr Pentear Seda Ceramidas 300ml,,,a confirmar,,Comercial Oliveira,imagens/7891037/7891037144705.webp
 7891037744257,Creme dental Close Up Menthol Paradise 90g,Close Up,90 g,a confirmar,,bot de encarte,imagens/7891037/7891037744257.webp
 7891037744356,Gel Dental Closeup Red Hot 90g,,,a confirmar,,Comercial Oliveira,imagens/7891037/7891037744356.webp
 7891037744509,Gel Dental Closeup Liqfresh Ice 100g,,,a confirmar,,Comercial Oliveira,imagens/7891037/7891037744509.webp
@@ -603,21 +635,27 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891048085936,Gelatina Dr Oetker Fine Tubes Morango e Nata 20g,,,a confirmar,,Comercial Oliveira,imagens/7891048/7891048085936.webp
 7891050000903,Vodka 5x Destilada Orloff Garrafa 1L,Orloff,1 L,a confirmar,,Comercial Oliveira,imagens/7891050/7891050000903.webp
 7891050002259,Vodka Orloff Gin 1l,,,a confirmar,,Comercial Oliveira,imagens/7891050/7891050002259.webp
+7891050004208,Rum Montilla Carta Ouro 1lt,,,a confirmar,,Comercial Oliveira,imagens/7891050/7891050004208.webp
 7891051015210,Lamina Wilkinson C 3,,,a confirmar,,Comercial Oliveira,imagens/7891051/7891051015210.webp
 7891051037618,Esc Dental Oral B 30 Indicator,,,a confirmar,,Comercial Oliveira,imagens/7891051/7891051037618.webp
+7891055003084,Vassoura Condor Uso Externo V52,,,a confirmar,,Comercial Oliveira,imagens/7891055/7891055003084.webp
 7891055003589,Vassoura Varre Facil Condor V-35,,,a confirmar,,Comercial Oliveira,imagens/7891055/7891055003589.webp
 7891055006771,Vassoura Varre Muito Condor V-9,,,a confirmar,,Comercial Oliveira,imagens/7891055/7891055006771.webp
 7891055111604,Escova de Roupa Condor V16,Condor,1 unidade,a confirmar,,Comercial Oliveira,imagens/7891055/7891055111604.webp
+7891055128602,Rodo Condor Duplo 40cm 1127,,,a confirmar,,Comercial Oliveira,imagens/7891055/7891055128602.webp
 7891055228401,Esponja Condor Multiuso Pesada com 1 Unid,Condor,1 unidade,a confirmar,,Comercial Oliveira,imagens/7891055/7891055228401.webp
 7891055323601,Esc Dental Condor Trip Macia C1 32360,,,a confirmar,,Comercial Oliveira,imagens/7891055/7891055323601.webp
+7891055324059,Esc Dental Condor Tr Kids Macia C1,,,a confirmar,,Comercial Oliveira,imagens/7891055/7891055324059.webp
 7891055324073,Esc Dental Condor Barbie,,,a confirmar,,Comercial Oliveira,imagens/7891055/7891055324073.webp
 7891055324080,Esc Dental Condor Hotweeels,,,a confirmar,,Comercial Oliveira,imagens/7891055/7891055324080.webp
 7891055324202,Esc Dental Condor Classic,,,a confirmar,,Comercial Oliveira,imagens/7891055/7891055324202.webp
 7891055326206,Esc Dental Condor Agile Macia Suave Soft C1 32620,,,a confirmar,,Comercial Oliveira,imagens/7891055/7891055326206.webp
 7891055326213,Esc Dental Condor Agile Media 32621,,,a confirmar,,Comercial Oliveira,imagens/7891055/7891055326213.webp
 7891055326237,Esc Dental Condor Agile Ex Macia C1 32623,,,a confirmar,,Comercial Oliveira,imagens/7891055/7891055326237.webp
+7891055394236,Cr Dental Condor Bubble Gum Barbie 100g,,,a confirmar,,Comercial Oliveira,imagens/7891055/7891055394236.webp
 7891055500903,Esc Unhas Condor Und,,,a confirmar,,Comercial Oliveira,imagens/7891055/7891055500903.webp
 7891055520017,Esc Banho Condor 6090 C1,,,a confirmar,,Comercial Oliveira,imagens/7891055/7891055520017.webp
+7891055539217,Fio Dental Condor Menta 50m,,,a confirmar,,Comercial Oliveira,imagens/7891055/7891055539217.webp
 7891055605806,Esponja Multiuso Condor Leve 4 Pague 3 Unid,Condor,4 unidades,a confirmar,,Comercial Oliveira,imagens/7891055/7891055605806.webp
 7891055635209,Esc Cabelo Condor Fashion 6893,,,a confirmar,,Comercial Oliveira,imagens/7891055/7891055635209.webp
 7891055678220,Esc Cabelo Condor Baby Pent 6782,,,a confirmar,,Comercial Oliveira,imagens/7891055/7891055678220.webp
@@ -679,6 +717,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891089444877,Champignons La Violetera 90g,,,a confirmar,,Comercial Oliveira,imagens/7891089/7891089444877.webp
 7891089447939,Azeitona La Violetera Verde sem Caroço Doypack 120g,La Violetera,120 g,a confirmar,,Comercial Oliveira,imagens/7891089/7891089447939.webp
 7891089447953,Azeitona La Violetera Fatiadas 120g,,,a confirmar,,Comercial Oliveira,imagens/7891089/7891089447953.webp
+7891089447960,Nozes La Violetera S Casca 100g,,,a confirmar,,Comercial Oliveira,imagens/7891089/7891089447960.webp
 7891089450878,Azeitona verde com caroço La Violetera sachê 500g,La Violetera,500 g,cosmos-ampliada,,Comercial Oliveira,imagens/7891089/7891089450878.webp
 7891089451776,Azeitona La Violetera Menos So 500g,,,a confirmar,,Comercial Oliveira,imagens/7891089/7891089451776.webp
 7891089453671,Pepino La Violetera Agridoce Fatiado 360g,,,a confirmar,,Comercial Oliveira,imagens/7891089/7891089453671.webp
@@ -746,6 +785,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891098040893,Cha Natural Tea Pessego 450mL,,,a confirmar,,Comercial Oliveira,imagens/7891098/7891098040893.webp
 7891098040909,Cha Gelado Icetea Leao Pessego 1.5l,,,a confirmar,,Comercial Oliveira,imagens/7891098/7891098040909.webp
 7891098041418,Cha Leao Gelado Verde G Limao 25g,,,a confirmar,,Comercial Oliveira,imagens/7891098/7891098041418.webp
+7891098041630,Cha Gelado Icetea Leao com Gas 290mL,,,a confirmar,,Comercial Oliveira,imagens/7891098/7891098041630.webp
 7891098041746,Cha Leao Funcional Relaxa 10x1.6g,,,a confirmar,,Comercial Oliveira,imagens/7891098/7891098041746.webp
 7891098041814,Refri Guarana Power Acai 450mL,,,a confirmar,,Comercial Oliveira,imagens/7891098/7891098041814.webp
 7891098042392,Cha Leao Morango Hortela 20g C10,,,a confirmar,,Comercial Oliveira,imagens/7891098/7891098042392.webp
@@ -755,6 +795,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891118026326,Bala Butter Toffees Intense cacau sabor trufa 90g,Arcor,90 g,cosmos,,Bluesoft,imagens/7891118/7891118026326.webp
 7891118027170,Bala Butter Toffees Chocolate 90g,,,a confirmar,,Comercial Oliveira,imagens/7891118/7891118027170.webp
 7891118027187,Bala Butter Toffees Leite 90g,,,a confirmar,,Comercial Oliveira,imagens/7891118/7891118027187.webp
+7891118027224,Bala Butter Toffees Maracuja 90g,,,a confirmar,,Comercial Oliveira,imagens/7891118/7891118027224.webp
 7891118027286,Bala Butter Toffes 53 Trufa 400g,,,a confirmar,,Comercial Oliveira,imagens/7891118/7891118027286.webp
 7891118027668,Bala Arcor Mogul Manga 61g,,,a confirmar,,Comercial Oliveira,imagens/7891118/7891118027668.webp
 7891132000012,Temp Receita da Casa Caseiro 450g,,,a confirmar,,Comercial Oliveira,imagens/7891132/7891132000012.webp
@@ -810,6 +851,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891149200504,Cerveja Skol 350mL Lata,,,a confirmar,,Comercial Oliveira,imagens/7891149/7891149200504.webp
 7891149201006,Cerveja Skol Pilsen lata 473ml,Skol,473 ml,a confirmar,,Mercopaulo,imagens/7891149/7891149201006.webp
 7891149210503,Cerveja Stout Caracu Lata 350ml,Caracu,350 ml,a confirmar,,Comercial Oliveira,imagens/7891149/7891149210503.webp
+7891150001077,Sh Clear Queda Control 200mL,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150001077.webp
 7891150001183,Sh Clear Anticaspa Ice Mentho 400mL,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150001183.webp
 7891150001268,Sh Clear Anticaspa Men Queda Control 400mL,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150001268.webp
 7891150008151,Sh Clear Hidrat Intensa 200mL,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150008151.webp
@@ -873,6 +915,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891150060302,Sabonete Lírio Azul Lux Botanicals Envoltório 125g,Lux,125 g,a confirmar,,Comercial Oliveira,imagens/7891150/7891150060302.webp
 7891150062153,Limp Cif Cremoso Original 450mL,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150062153.webp
 7891150063075,Gel Closeup Liquifresh Red Hot 100g,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150063075.webp
+7891150064300,Desod Rexona Aero Clinical Extra Dry 91g,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150064300.webp
 7891150064317,Sabao Omo Lavagem Perfeita 800g Cx,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150064317.webp
 7891150064676,Sabao Omo Puro Cuidado 1.6kg,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150064676.webp
 7891150064935,Sabao Liq Omo Puro Cuidado 900mL,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150064935.webp
@@ -884,6 +927,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891150065536,Amaciante Comfort Prof Suave 5l,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150065536.webp
 7891150066106,Maizena 500g,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150066106.webp
 7891150066519,Sabao Brilhante Liq L Total 900mL,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150066519.webp
+7891150068728,Desod Rexona Aero Clinical sem Perfume 91g,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150068728.webp
 7891150069602,Sabonete Lux Bot Capim Limao 85g,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150069602.webp
 7891150070967,Amaciante Comfort Puro Cuidado 1.8l,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150070967.webp
 7891150070974,Amaciante Comfort Explosao Az 1.8l,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150070974.webp
@@ -898,6 +942,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891150079892,Maionese Hellmanns Verde 335g Pet,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150079892.webp
 7891150079908,Maionese Hellmanns Apimentada 335g,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150079908.webp
 7891150080546,Maionese Hellmanns Supreme 330g Sqz,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150080546.webp
+7891150081611,Sh Clear Anticaspa Anticocei 200mL,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150081611.webp
 7891150086432,Sabao Brilhante Limpeza T 800g Sc,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150086432.webp
 7891150086524,Sabao Brilhante Limpeza T 800g,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150086524.webp
 7891150086531,"Lava Roupas em Pó Brilhante Caixa Limpeza Total 2,2kg",Brilhante,"2,2 kg",a confirmar,,Comercial Oliveira,imagens/7891150/7891150086531.webp
@@ -923,6 +968,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891150101586,Cond Seda Colageno Toque Seda 250mL,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150101586.webp
 7891150101616,Sh Seda Toque Seda 300mL,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150101616.webp
 7891150101692,Sh Seda Colageno Vita C 300mL,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150101692.webp
+7891150101715,Cond Seda Colageno Vitamina C 250mL,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150101715.webp
 7891150101791,Sabonete em Barra Glicerinado Lux Botanicals Orquídea Negra Envoltório 125g,Lux,125 g,a confirmar,,Comercial Oliveira,imagens/7891150/7891150101791.webp
 7891150102637,Sh Dove Reconstrucao Aminoacido 370mL,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150102637.webp
 7891150102705,Cond Dove Reconstrucao Aminoacido 370mL,,,a confirmar,,Comercial Oliveira,imagens/7891150/7891150102705.webp
@@ -939,6 +985,8 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891151043502,Pirulito Pop Mania Cherry Chic 500g,,,a confirmar,,Comercial Oliveira,imagens/7891151/7891151043502.webp
 7891152801378,Wafer Rischester Amori Escureto 80g,,,a confirmar,,Comercial Oliveira,imagens/7891152/7891152801378.webp
 7891153073224,Massinha Modelar Acrilex C12 180g,,,a confirmar,,Comercial Oliveira,imagens/7891153/7891153073224.webp
+7891155002437,Copo Vidro Nadir Whisky 265mL,,,a confirmar,,Comercial Oliveira,imagens/7891155/7891155002437.webp
+7891155003731,Copo Vidro Nadir Munich Chopinho 200mL,,,a confirmar,,Comercial Oliveira,imagens/7891155/7891155003731.webp
 7891155003885,Copo Vidro Nadir Paulista 250mL,,,a confirmar,,Comercial Oliveira,imagens/7891155/7891155003885.webp
 7891155006060,Taça de vidro para champanhe Nadir 180ml,Nadir,180 ml,cosmos-ampliada,,Comercial Oliveira,imagens/7891155/7891155006060.webp
 7891155023104,Copo Vidro Americano Mini Und,,,a confirmar,,Comercial Oliveira,imagens/7891155/7891155023104.webp
@@ -951,6 +999,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891155047322,Tigela de vidro Nadir Americana 600ml,Nadir,600 ml,cosmos-ampliada,,Comercial Oliveira,imagens/7891155/7891155047322.webp
 7891155054801,Tigela Vidro Nadir Americana 350mL,,,a confirmar,,Comercial Oliveira,imagens/7891155/7891155054801.webp
 7891155059721,Taca Sm Casual Agua 260mL,,,a confirmar,,Comercial Oliveira,imagens/7891155/7891155059721.webp
+7891155061021,Copo Sm Manchester Long 310mL,,,a confirmar,,Comercial Oliveira,imagens/7891155/7891155061021.webp
 7891155074779,Tigela Vidro Nadir Americana 1l,,,a confirmar,,Comercial Oliveira,imagens/7891155/7891155074779.webp
 7891156001040,Pack Leite Fermentado Desnatado Yakult Frasco 480g 6 Unidades,Yakult,480 g,a confirmar,,Comercial Oliveira,imagens/7891156/7891156001040.webp
 7891156002030,Leite Ferm Yakult 40 480g C6,,,a confirmar,,Comercial Oliveira,imagens/7891156/7891156002030.webp
@@ -995,6 +1044,7 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7891172523472,Papel Hig Ft Neve Supreme C12 20mt,,,a confirmar,,Comercial Oliveira,imagens/7891172/7891172523472.webp
 7891172523649,Papel Hig Fd Floral C12 20m,,,a confirmar,,Comercial Oliveira,imagens/7891172/7891172523649.webp
 7891173021793,Papel Chamequinho Brnco C100,,,a confirmar,,Comercial Oliveira,imagens/7891173/7891173021793.webp
+7891176111088,Cond Neutrox 500mL,,,a confirmar,,Comercial Oliveira,imagens/7891176/7891176111088.webp
 7891176117349,Sabonete Barra Jasmim Francis Intenso Envoltório 85g,Francis,85 g,a confirmar,,Comercial Oliveira,imagens/7891176/7891176117349.webp
 7891176117479,Sabonete Francis Intenso Frutas Vermelhas 85g,Francis,85 g,a confirmar,,Comercial Oliveira,imagens/7891176/7891176117479.webp
 7891176117486,Sabonete Barra Lírio d'Água Francis Intenso Envoltório 85g,Francis,85 g,a confirmar,,Comercial Oliveira,imagens/7891176/7891176117486.webp
