@@ -1351,8 +1351,12 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896051168942,Iogurte Desnatado Itambé Zero Lactose Ameixa Frasco 170g,Itambé,170 g,a confirmar,,Comercial Oliveira,imagens/7896051/7896051168942.webp
 7896051169017,Bebida Lactea Itambe Whey Banana 250mL,,,a confirmar,,Comercial Oliveira,imagens/7896051/7896051169017.webp
 7896051169178,Iogurte Itambe Fit Pedaco Frutas Amarelas 450g,,,a confirmar,,Comercial Oliveira,imagens/7896051/7896051169178.webp
+7896051169185,Leite Itambe Triple Zero 1l,,,a confirmar,,Comercial Oliveira,imagens/7896051/7896051169185.webp
+7896051169253,Leite Po Itambe Natural Milk 500g,,,a confirmar,,Comercial Oliveira,imagens/7896051/7896051169253.webp
 7896051169581,Iogurte Itambé Kids Looney Tunes Morango 100g,Itambé,100 g,a confirmar,,Comercial Oliveira,imagens/7896051/7896051169581.webp
 7896051169604,Petit Suisse Itambé Kids Morango Looney Tunes Bandeja 320g com 8 Unidades,Itambé,320 g,a confirmar,,Comercial Oliveira,imagens/7896051/7896051169604.webp
+7896051169826,Iogurte Itambe Fit Maracuja 1150g,,,a confirmar,,Comercial Oliveira,imagens/7896051/7896051169826.webp
+7896051169833,Iogurte Itambe Fit Maracuja 170g,,,a confirmar,,Comercial Oliveira,imagens/7896051/7896051169833.webp
 7896051169956,Bebida Láctea Itambé Goody Looney Tunes Sabor Morango 480g,Itambé,480 g,a confirmar,,Comercial Oliveira,imagens/7896051/7896051169956.webp
 7896051169987,Bebida Láctea Itambé Goody Looney Tunes Sabor Coco e Morango 480g,Itambé,480 g,a confirmar,,Comercial Oliveira,imagens/7896051/7896051169987.webp
 7896056407077,Sabão em Barra Coco Ufe 180g,UFE,180 g,a confirmar,,Comercial Oliveira,imagens/7896056/7896056407077.webp
@@ -1360,7 +1364,9 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896058200300,Biscoito wafer Aymoré chocolate 105g,Aymoré,105 g,a confirmar,,Mercopaulo,imagens/7896058/7896058200300.webp
 7896058200317,Biscoito Wafer Aymore Morango 105g,Aymoré,105 g,a confirmar,,Comercial Oliveira,imagens/7896058/7896058200317.webp
 7896058200324,Biscoito Wafer Recheio Limão Aymoré Pacote 105g,Aymoré,105 g,a confirmar,,Comercial Oliveira,imagens/7896058/7896058200324.webp
+7896058204902,Bisc Aymore Coco 200g,,,a confirmar,,Comercial Oliveira,imagens/7896058/7896058204902.webp
 7896058217889,Biscoito Salgado Tradicional Aymoré Salpet Pacote 200g,Aymoré,200 g,a confirmar,,Comercial Oliveira,imagens/7896058/7896058217889.webp
+7896058256413,Bisc Aymore Salpet 100g,,,a confirmar,,Comercial Oliveira,imagens/7896058/7896058256413.webp
 7896058257267,Biscoito Recheio Morango Esquadrão D Danix Pacote 130g,Danix,130 g,a confirmar,,Comercial Oliveira,imagens/7896058/7896058257267.webp
 7896058257274,Biscoito Recheado Danix Choco Choco 130g,Danix,130 g,a confirmar,,Comercial Oliveira,imagens/7896058/7896058257274.webp
 7896058257281,Biscoito Recheado Danix Chocolate 130g,Danix,130 g,a confirmar,,Comercial Oliveira,imagens/7896058/7896058257281.webp
@@ -1368,7 +1374,9 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896058257618,Biscoito Aymoré Tortini chocolate 90g,Aymoré,90 g,a confirmar,,site Supernosso,imagens/7896058/7896058257618.webp
 7896058257625,Biscoito Aymoré Tortini morango 90g,Aymoré,90 g,a confirmar,,site Supernosso,imagens/7896058/7896058257625.webp
 7896058257632,Biscoito Aymoré Tortini Trufa 90g,Aymoré,90 g,a confirmar,,Mercopaulo,imagens/7896058/7896058257632.webp
+7896058258349,Bisc Aymore Cereal Mix Cacau C 135g,,,a confirmar,,Comercial Oliveira,imagens/7896058/7896058258349.webp
 7896058258356,Biscoito Cereal Mix Banana e Canela 135g,Aymoré,135 g,a confirmar,,Comercial Oliveira,imagens/7896058/7896058258356.webp
+7896058258363,Bisc Aymore Cereal Mix Aveia Mel 135g,,,a confirmar,,Comercial Oliveira,imagens/7896058/7896058258363.webp
 7896058258523,Biscoito Aymoré Maizena 345g,Aymoré,345 g,cosmos-ampliada,,Comercial Oliveira,imagens/7896058/7896058258523.webp
 7896058258547,Biscoito Aymoré leite 345g,Aymoré,345 g,cosmos-ampliada,,Comercial Oliveira,imagens/7896058/7896058258547.webp
 7896058258691,Biscoito Água e Sal Aymoré Pacote 164g,Aymoré,164 g,a confirmar,,Comercial Oliveira,imagens/7896058/7896058258691.webp
@@ -1378,37 +1386,79 @@ ean,descricao,marca,conteudo,origem,autorizacao,enviado_por,imagem
 7896058258813,Biscoito Cream Cracker Aymoré Pacote 345g 3 Unidades,Aymoré,345 g,a confirmar,,Comercial Oliveira,imagens/7896058/7896058258813.webp
 7896058258820,Biscoito Cracker Manteiga Aymoré Pacote 345g 3 Unidades,Aymoré,345 g,a confirmar,,Comercial Oliveira,imagens/7896058/7896058258820.webp
 7896058259049,"Biscoito Amanteigado com Gotas de Chocolate Leite Aymoré 248g 3 Unidades de 82,7g Cada",Aymoré,248 g,a confirmar,,Comercial Oliveira,imagens/7896058/7896058259049.webp
+7896058259056,Bisc Aymore Amant Leite 248g,,,a confirmar,,Comercial Oliveira,imagens/7896058/7896058259056.webp
+7896058259070,Bisc Aymore Amant Chocolate 248g,,,a confirmar,,Comercial Oliveira,imagens/7896058/7896058259070.webp
+7896058259087,Bisc Aymore Maria 185g,,,a confirmar,,Comercial Oliveira,imagens/7896058/7896058259087.webp
 7896058259094,Biscoito Maizena Aymoré Pacote 170g,Aymoré,170 g,a confirmar,,Comercial Oliveira,imagens/7896058/7896058259094.webp
 7896058259148,Biscoito Maizena Aymoré Chocolate 345g,Aymoré,345 g,a confirmar,,Comercial Oliveira,imagens/7896058/7896058259148.webp
 7896058259162,Biscoito Aymoré Maizena chocolate 170g,Aymoré,170 g,cosmos-ampliada,,Comercial Oliveira,imagens/7896058/7896058259162.webp
 7896058259322,Biscoito Maizena Aymoré Manteiga 345g,Aymoré,345 g,a confirmar,,Comercial Oliveira,imagens/7896058/7896058259322.webp
+7896058259339,Bisc Aymore Maizena Manteiga 170g,,,a confirmar,,Comercial Oliveira,imagens/7896058/7896058259339.webp
 7896058259865,Biscoito recheado Aymoré chocolate 86g,Aymoré,86 g,a confirmar,,Mercopaulo,imagens/7896058/7896058259865.webp
 7896058259872,Biscoito recheado Aymoré chococreme 86g,Aymoré,86 g,a confirmar,,site Supernosso,imagens/7896058/7896058259872.webp
 7896058259889,Biscoito recheado Aymoré morango 86g,Aymoré,86 g,a confirmar,,site Supernosso,imagens/7896058/7896058259889.webp
 7896058259896,Biscoito recheado Aymoré brigadeiro 86g,Aymoré,86 g,a confirmar,,site Supernosso,imagens/7896058/7896058259896.webp
+7896058503524,Amendoim Pettiz Queijo Brie 120g,,,a confirmar,,Comercial Oliveira,imagens/7896058/7896058503524.webp
+7896058503531,Amendoim Pettiz Parrila Argentina 120g,,,a confirmar,,Comercial Oliveira,imagens/7896058/7896058503531.webp
+7896058503548,Amendoim Pettiz Sour Cream 120g,,,a confirmar,,Comercial Oliveira,imagens/7896058/7896058503548.webp
 7896058503760,Amendoim crocante Pettiz natural 500g,Dori,500 g,cosmos-ampliada,,Comercial Oliveira,imagens/7896058/7896058503760.webp
 7896058503791,Amendoim crocante Pettiz cebola e salsa 500g,Dori,500 g,cosmos,,Comercial Oliveira,imagens/7896058/7896058503791.webp
 7896058503845,Amendoim crocante Pettiz pimenta vermelha 500g,Dori,500 g,cosmos,,Comercial Oliveira,imagens/7896058/7896058503845.webp
+7896058503852,Amendoim Pettiz Pimenta Verm 150g,,,a confirmar,,Comercial Oliveira,imagens/7896058/7896058503852.webp
 7896058506099,Bala de Goma Dori Gomets Americana Iogurte com Frutas 32g,Dori,8 unidades,a confirmar,,Comercial Oliveira,imagens/7896058/7896058506099.webp
 7896058506105,Goma Dori Tubo Frutas 32g,Dori,8 unidades,a confirmar,,Comercial Oliveira,imagens/7896058/7896058506105.webp
 7896058555004,Amendoim japonês Pettiz 500g,Dori,500 g,cosmos,,Comercial Oliveira,imagens/7896058/7896058555004.webp
+7896058593150,Amendoim Pettiz Pimenta Verm 50g,,,a confirmar,,Comercial Oliveira,imagens/7896058/7896058593150.webp
+7896058593167,Amendoim Pettiz Cebola Salsa 50g,,,a confirmar,,Comercial Oliveira,imagens/7896058/7896058593167.webp
+7896058593174,Amendoim Pettiz Natural 50g,,,a confirmar,,Comercial Oliveira,imagens/7896058/7896058593174.webp
 7896058595420,Bala Dori Pescoço de Girafa Iogurte de Morango 30g,Dori,30 g,a confirmar,,Comercial Oliveira,imagens/7896058/7896058595420.webp
 7896058595468,Bala Dori Pescoço de Girafa Morango 30g,Dori,30 g,a confirmar,,Comercial Oliveira,imagens/7896058/7896058595468.webp
 7896058596748,Bala Dori Pescoço de Girafa Framboesa 30g,Dori,30 g,a confirmar,,Comercial Oliveira,imagens/7896058/7896058596748.webp
 7896058599473,Chocolate Granulado Dori 120g,Dori,120 g,a confirmar,,Comercial Oliveira,imagens/7896058/7896058599473.webp
+7896058599794,Amendoim Pettiz Cebola Salsa 120g,,,a confirmar,,Comercial Oliveira,imagens/7896058/7896058599794.webp
+7896058599817,Amendoim Pettiz Ao Forno Special 120g,,,a confirmar,,Comercial Oliveira,imagens/7896058/7896058599817.webp
+7896058599831,Amendoim Pettiz Natural 120g,,,a confirmar,,Comercial Oliveira,imagens/7896058/7896058599831.webp
+7896058599848,Amendoim Pettiz Pimenta Verm 120g,,,a confirmar,,Comercial Oliveira,imagens/7896058/7896058599848.webp
 7896061300189,Biscoito Din Crackers Queijo Tucs Pacote 100g,Tucs,100 g,a confirmar,,Comercial Oliveira,imagens/7896061/7896061300189.webp
 7896061301865,Biscoito Din Crackers Pizza Tucs Pacote 100g,Tucs,100 g,a confirmar,,Comercial Oliveira,imagens/7896061/7896061301865.webp
 7896061302251,Biscoito Din Crackers Churrasco Tucs Pacote 100g,Tucs,100 g,a confirmar,,Comercial Oliveira,imagens/7896061/7896061302251.webp
 7896062400079,Ketchup Colonial Tradicional 400g,Colonial,400 g,a confirmar,,Comercial Oliveira,imagens/7896062/7896062400079.webp
+7896066301129,Pao Hamburguer Wickbold Maxi G 320g,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066301129.webp
+7896066301136,Pao Forma Wickbold 5 Zeros 350g,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066301136.webp
 7896066301143,Pão de forma Wickbold 5 Zeros fibras 400g,Wickbold,400 g,cosmos,,Comercial Oliveira,imagens/7896066/7896066301143.webp
+7896066301228,Pao Forma Wickbold Teff Avela 350g,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066301228.webp
+7896066301235,Pao Forma Wickbold 100 I Trad 350g,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066301235.webp
+7896066301242,Pao Forma Wickbold Freekeh Noz 350g,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066301242.webp
+7896066301297,Pao Forma Wickbold Cast Quinoa 350g,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066301297.webp
+7896066301396,Pao Forma Wickbold S Gluten Ori 300,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066301396.webp
+7896066301402,Pao Wickbold sem Gluten Mult Gr 300,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066301402.webp
+7896066301419,Pao Forma Wickbold Forno Orig 500g,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066301419.webp
 7896066301457,Pão de Forma Wickbold do Forno 100% Integral 500g,Wickbold,500 g,a confirmar,,Comercial Oliveira,imagens/7896066/7896066301457.webp
 7896066301464,Pão de forma Wickbold Do Forno Australiano 500g,Wickbold,500 g,cosmos,,Comercial Oliveira,imagens/7896066/7896066301464.webp
+7896066301488,Pao Wickbold Brioche Forno 450g,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066301488.webp
+7896066301693,Pao Wickbold Chia Linha 5zeros 400g,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066301693.webp
+7896066301747,Pao Forma Wickbold Forno Chapa 500g,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066301747.webp
+7896066301877,Pao Mel Wickbold 35g,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066301877.webp
+7896066303185,Tortilha Wickbold Original 270g,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066303185.webp
 7896066303192,Tortilha Wickbold integral 270g,Wickbold,270 g,cosmos,,Comercial Oliveira,imagens/7896066/7896066303192.webp
+7896066303208,Tortilha Wickbold Proteina 270g,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066303208.webp
+7896066303680,Pao Forma Wickbold Chia Macada 400g,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066303680.webp
 7896066304571,"Pão Integral Maçã, Canela e Passas Wickbold Grão Sabor Pacote 450g",Wickbold,450 g,a confirmar,,Comercial Oliveira,imagens/7896066/7896066304571.webp
+7896066304595,Pao Forma Wickbold 18 Graos 450g,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066304595.webp
+7896066305615,Pao Forma Wickbold S Casca Trad 450,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066305615.webp
+7896066310701,Pao Forma Wickbold e Leve Fibra 400,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066310701.webp
+7896066310862,Pao Hot Dog Wickbold 200g,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066310862.webp
+7896066310923,Pao Hamburguer Wickbold 200g,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066310923.webp
+7896066314495,Pao Forma Wickbold e Leve Trad 300g,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066314495.webp
+7896066336626,Pao Forma Wickbold Ze Ceno Iog 370g,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066336626.webp
+7896066343242,Pao Forma Wickbold Castanha Qu 450g,,,a confirmar,,Comercial Oliveira,imagens/7896066/7896066343242.webp
 7896066762616,Bombom Bel Sortido 180g,Bel,180 g,a confirmar,,Comercial Oliveira,imagens/7896066/7896066762616.webp
 7896071024822,Biscoito Recheado Toddy Baunilha 100g,Toddy,100 g,a confirmar,,Comercial Oliveira,imagens/7896071/7896071024822.webp
 7896071025638,Rosquinha de Coco Mabel 600g,Mabel,600 g,a confirmar,,Comercial Oliveira,imagens/7896071/7896071025638.webp
+7896071025645,Rosquinha Mabel Leite 600g,,,a confirmar,,Comercial Oliveira,imagens/7896071/7896071025645.webp
 7896072050035,Gelatina Pó sem Sabor Bretzke Pacote 24g 2 Unidades,Bretzke,24 g,a confirmar,,Comercial Oliveira,imagens/7896072/7896072050035.webp
+7896074604496,Lasanha Forno Minas Bolonhesa 600g,,,a confirmar,,Comercial Oliveira,imagens/7896074/7896074604496.webp
+7896074605318,Lasanha Forno Minas 4 Queijos 600g,,,a confirmar,,Comercial Oliveira,imagens/7896074/7896074605318.webp
 7896075990727,Amaciante Baby Soft Toque de Carinho 2L,Baby Soft,2 L,a confirmar,,Mercopaulo,imagens/7896075/7896075990727.webp
 7896089011357,Café Torrado e Moído a Vácuo Tradicional Pilão Pacote 500g,Pilão,500 g,a confirmar,,Comercial Oliveira,imagens/7896089/7896089011357.webp
 7896089012880,Café Torrado e Moído a Vácuo Intenso Pilão Pacote 500g,Pilão,500 g,a confirmar,,Comercial Oliveira,imagens/7896089/7896089012880.webp
