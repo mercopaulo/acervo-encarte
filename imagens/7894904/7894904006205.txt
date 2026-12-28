@@ -1,6 +1,6 @@
-descricao: Bacon Seara Cubos 140g
-marca: 
-conteudo: 
+descricao: Bacon em cubos Seara Gourmet 140g
+marca: Seara
+conteudo: 140 g
 origem: a confirmar
 autorizacao: 
 enviado_por: Comercial Oliveira
