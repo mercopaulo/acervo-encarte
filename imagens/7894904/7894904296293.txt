@@ -1,6 +1,6 @@
-descricao: Panelinhas Seara Fricasse Frango 300g
-marca: 
-conteudo: 
+descricao: Panelinhas Seara Fricassê de Frango 300g
+marca: Seara
+conteudo: 300 g
 origem: a confirmar
 autorizacao: 
 enviado_por: Comercial Oliveira
