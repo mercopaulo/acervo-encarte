@@ -1,0 +1,6 @@
+descricao: Folhado de Presunto e Queijo Forno de Minas 240g
+marca: Forno de Minas
+conteudo: 240 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
