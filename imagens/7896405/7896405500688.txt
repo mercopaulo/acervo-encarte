@@ -1,0 +1,6 @@
+descricao: Carvão Valente eucalipto 3kg
+marca: Valente
+conteudo: 3kg
+origem: a confirmar
+autorizacao: 
+enviado_por: Diego
