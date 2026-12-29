@@ -1,4 +1,4 @@
-nome: Frango à passarinho
-apelidos: Frango a Passarinho Kg
+nome: Frango a passarinho
+apelidos: 
 origem: a confirmar
-enviado_por: site Tenda Atacado
+enviado_por: Diego
