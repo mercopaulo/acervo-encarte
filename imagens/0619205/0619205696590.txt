@@ -1,0 +1,6 @@
+descricao: Pão de queijo tradicional
+marca: Mineira Alimentos
+conteudo: 1kg
+origem: propria
+autorizacao: 
+enviado_por: Comercial Oliveira
