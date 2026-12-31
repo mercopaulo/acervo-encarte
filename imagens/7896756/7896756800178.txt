@@ -1,0 +1,6 @@
+descricao: Espumante Terranova Tropical Moscatel Branco 750ml
+marca: Terranova
+conteudo: 750 ml
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
