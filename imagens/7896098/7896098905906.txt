@@ -1,6 +1,6 @@
-descricao: Sabao Ype Barra Neutro C5 900g
-marca: 
-conteudo: 
+descricao: Sabão em Barra Ypê Neutro 900g com 5
+marca: Ypê
+conteudo: 900 g
 origem: a confirmar
 autorizacao: 
 enviado_por: Comercial Oliveira
