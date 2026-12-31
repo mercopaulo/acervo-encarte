@@ -1,0 +1,6 @@
+descricao: Biscoito Passatempo Recheado Chocolate 130g
+marca: Passatempo
+conteudo: 130 g
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
