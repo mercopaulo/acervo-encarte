@@ -1,0 +1,6 @@
+descricao: Água Sanitária Clorolar 2L
+marca: Clorolar
+conteudo: 2 L
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira

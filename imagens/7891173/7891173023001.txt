@@ -1,0 +1,6 @@
+descricao: Papel Chamex A4 500 Folhas
+marca: Chamex
+conteudo: 500 folhas
+origem: a confirmar
+autorizacao: 
+enviado_por: Comercial Oliveira
